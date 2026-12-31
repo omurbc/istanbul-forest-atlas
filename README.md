@@ -112,7 +112,7 @@ stateDiagram-v2
     Disturbed --> Regrown: tree cover again in 2026
     Disturbed --> Unclear: neither of the two
     Forest --> Kept: still forest in 2026
-    Lost --> [*]: year = first low summer
+    Lost --> [*]: year = first summer that meets the rule
     Regrown --> [*]
     Unclear --> [*]
     Kept --> [*]
