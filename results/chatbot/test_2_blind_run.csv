@@ -1,0 +1,137 @@
+id,language,question,expected_intent,expected_places,expected_years,read_intent,read_places,read_years,answer_language_ok,correct
+a001,tr,Kaç futbol sahası büyüklüğünde orman kaybettik?,loss_amount,,,loss_amount,,,1,1
+a002,tr,catalcada 2018-2022 arasi kac hektar agac gitmis,loss_amount,Çatalca,2018; 2022,loss_amount,Çatalca,2018; 2022,1,1
+a003,en,I'm writing an article about Arnavutköy. How much tree cover did the district lose in 2014?,loss_amount,Arnavutköy,2014,loss_amount,Arnavutköy,2014,1,1
+a004,en,Total forest loss in Sancaktepe so far?,loss_amount,Sancaktepe,,loss_amount,Sancaktepe,,1,1
+a005,tr,"Haber için soruyorum, ağaç kaybı en fazla hangi ilçelerde?",loss_rank,,,loss_rank,,,1,1
+a006,tr,anadolu yakasinda en az kayip hangi ilcede,loss_rank,Asian side,,loss_rank,Asian side,,1,1
+a007,en,Which district was hit hardest by tree loss in 2017?,loss_rank,,2017,loss_rank,,2017,1,1
+a008,en,Which parts of the province have lost the least forest since 2020?,loss_rank,,2020,loss_rank,,2020,1,1
+a009,tr,Sarıyer'de ağaç kesimi ne zaman başlamış?,loss_when,Sarıyer,,loss_when,Sarıyer,,1,1
+a010,tr,Hangi yıl neredeyse hiç ağaç kesilmemiş?,loss_when,,,loss_when,,,1,1
+a011,en,when did most of the clearing arround istanbul airport happen,loss_when,Istanbul Airport,,loss_when,Istanbul Airport,,1,1
+a012,en,"Did Pendik lose its trees all at once, or bit by bit over the years?",loss_when,Pendik,,loss_when,Pendik,,1,1
+a013,tr,Başakşehir'de kesilen ağaçların yerine site mi yapılmış?,loss_to,Başakşehir,,loss_to,Başakşehir,,1,1
+a014,tr,"Kaybolan ormanın ne kadarı binaya, ne kadarı tarlaya dönüştü?",loss_to,,,loss_to,,,1,1
+a015,en,What has replaced the woods that were cut down in Ümraniye?,loss_to,Ümraniye,,loss_to,Ümraniye,,1,1
+a016,en,"of the forest that was lost in 2015, how much ended up as quarries or bare soil?",loss_to,,2015,loss_to,,2015,1,1
+a017,tr,Çekmeköy'de ağaçlar neden bu kadar azaldı?,loss_cause,Çekmeköy,,loss_cause,Çekmeköy,,1,1
+a018,tr,"Bunca ağacı kim kesti, sorumlusu belli mi?",loss_cause,,,loss_cause,,,1,1
+a019,en,Any idea why Silivri lost so many trees in 2021?,loss_cause,Silivri,2021,loss_cause,Silivri,2021,1,1
+a020,en,Was it road building or something else that wiped out the woods along the Northern Marmara Motorway?,loss_cause,Northern Marmara Motorway,,loss_cause,Northern Marmara Motorway,,1,1
+a021,tr,Ağva çevresinde kesilen yerler yeniden yeşermiş mi?,regrowth,Ağva,,regrowth,Ağva,,1,1
+a022,tr,kaybedilen agaclarin yuzde kaci geri gelmis,regrowth,,,regrowth,,,1,1
+a023,en,Did anyone replant the trees in Kemerburgaz after they were cut?,regrowth,Kemerburgaz,,regrowth,Kemerburgaz,,1,1
+a024,en,How many hectares of the cleared land have trees on them again?,regrowth,,,regrowth,,,1,1
+a025,tr,Adalar'ın yüzde kaçı ağaçlarla kaplı?,tree_area,Adalar,,tree_area,Adalar,,1,1
+a026,tr,en cok orman hangi ilcede,tree_area,,,tree_area,,,1,1
+a027,en,How much tree cover did Maltepe have back in 2013?,tree_area,Maltepe,2013,tree_area,Maltepe,2013,1,1
+a028,en,how many hectars of istanbul are covered by trees,tree_area,,,tree_area,,,1,1
+a029,tr,Esenyurt'ta yapılaşmış alan 2013'ten 2026'ya ne kadar büyüdü?,landcover,Esenyurt,2013; 2026,landcover,Esenyurt,2013; 2026,1,1
+a030,tr,Büyükçekmece'de tarlalar azalmış mı?,landcover,Büyükçekmece,,landcover,Büyükçekmece,,1,1
+a031,en,How much of Fatih is actually concrete?,landcover,Fatih,,landcover,Fatih,,1,1
+a032,en,For a planning report I need the land cover breakdown of Tuzla in 2024.,landcover,Tuzla,2024,landcover,Tuzla,2024,1,1
+a033,tr,Şile mi daha çok ağaç kaybetti yoksa Beykoz mu?,compare_places,Şile; Beykoz,,compare_places,Şile; Beykoz,,1,1
+a034,tr,Avrupa Yakası ile Anadolu Yakası'nı ağaç kaybı açısından karşılaştırır mısınız?,compare_places,European side; Asian side,,compare_places,European side; Asian side,,1,1
+a035,en,"kadikoy vs uskudar, which one has more trees?",compare_places,Kadıköy; Üsküdar,,compare_places,Kadıköy; Üsküdar,,1,1
+a036,en,Compare Kartal and Gaziosmanpaşa in terms of trees lost since 2018.,compare_places,Kartal; Gaziosmanpaşa,2018,compare_places,Kartal; Gaziosmanpaşa,2018,1,1
+a037,tr,Yeni havalimanının inşaat öncesi ve sonrası halini yan yana görmek istiyorum.,compare_years,Istanbul Airport,,compare_years,Istanbul Airport,,1,1
+a038,tr,2014 ile 2022yi yanyana koyar mısın,compare_years,,2014; 2022,compare_years,,2014; 2022,1,1
+a039,en,"Belgrade Forest, 2013 next to 2026, please.",compare_years,Belgrad Forest,2013; 2026,compare_years,Belgrad Forest,2013; 2026,1,1
+a040,en,"can i get a before/after of Ataşehir, 2015 and 2025?",compare_years,Ataşehir,2015; 2025,compare_years,Ataşehir,2015; 2025,1,1
+a041,tr,Polonezköy haritada nerede kalıyor?,show_place,Polonezköy,,show_place,Polonezköy,,1,1
+a042,tr,beni bakırköye götür,show_place,Bakırköy,,show_place,Bakırköy,,1,1
+a043,en,"Zoom in on Sabiha Gökçen Airport, please.",show_place,Sabiha Gökçen Airport,,show_place,Sabiha Gökçen Airport,,1,1
+a044,en,where is durusu?,show_place,Durusu,,show_place,Durusu,,1,1
+a045,tr,Arazi örtüsü katmanına geçer misin?,show_layer,,,show_layer,,,1,1
+a046,tr,uydu goruntusunu ac,show_layer,,,show_layer,,,1,1
+a047,en,Switch to the Hansen layer.,show_layer,,,show_layer,,,1,1
+a048,en,I'd rather see the map coloured by loss year.,show_layer,,,show_layer,,,1,1
+a049,tr,Haritayı 2017 yazına getir.,show_year,,2017,show_year,,2017,1,1
+a050,tr,Riva 2014'te nasıl görünüyordu?,show_year,Riva,2014,show_year,Riva,2014,1,1
+a051,en,set the slider to 2020,show_year,,2020,show_year,,2020,1,1
+a052,en,Let me see Zeytinburnu as it was in the summer of 2016.,show_year,Zeytinburnu,2016,show_year,Zeytinburnu,2016,1,1
+a053,tr,Tıkladığım noktada ne olmuş?,point_info,,,point_info,,,1,1
+a054,tr,sectigim yerin gecmisini anlatsana,point_info,,,point_info,,,1,1
+a055,en,What can you tell me about the spot I just clicked?,point_info,,,point_info,,,1,1
+a056,en,I clicked on a field near my house. What used to be there?,point_info,,,point_info,,,1,1
+a057,tr,"Hansen dediğiniz veri nedir, kim hazırlamış?",hansen,,,hansen,,,1,1
+a058,tr,Sizin haritanız Hansen'le ne kadar örtüşüyor?,hansen,,,hansen,,,1,1
+a059,en,What exactly does Global Forest Change measure?,hansen,,,hansen,,,1,1
+a060,en,do your results match teh hansen ones?,hansen,,,hansen,,,1,1
+a061,tr,Bu haritaya ne kadar güvenebilirim?,accuracy,,,accuracy,,,1,1
+a062,tr,hocam modelin hata payi kac,accuracy,,,accuracy,,,1,1
+a063,en,What F1 score did you get for the loss map?,accuracy,,,accuracy,,,1,1
+a064,en,How often does the map flag tree loss where nothing actually happened?,accuracy,,,loss_rank,,,1,0
+a065,tr,"Görüntüler hangi uydudan, kaç metre çözünürlükte?",method,,,method,,,1,1
+a066,tr,Kalıcı kayıp derken tam olarak neyi kastediyorsunuz?,method,,,method,,,1,1
+a067,en,"What kind of neural network is behind this, and how was it trained?",method,,,method,,,1,1
+a068,en,who made this map?,method,,,method,,,1,1
+a069,tr,"Merhaba, sana neler sorabilirim?",help,,,help,,,1,1
+a070,tr,cok tesekkurler,help,,,help,,,1,1
+a071,en,hi there,help,,,help,,,1,1
+a072,en,I'm new here. How do I use this page?,help,,,help,,,1,1
+a073,tr,Ankara'da ne kadar orman var?,out_of_scope,,,out_of_scope,,,1,1
+a074,tr,Yarın hava nasıl olacak?,out_of_scope,,,out_of_scope,,,1,1
+a075,en,What does a plot of land cost around here these days?,out_of_scope,,,point_info,,,1,0
+a076,en,How much forest will be left here fifty years from now?,out_of_scope,,,out_of_scope,,,1,1
+b001,en,How much forest did Üsküdar lose in 2018? -> and Ümraniye?,loss_amount,Ümraniye,2018,loss_amount,Ümraniye,2018,1,1
+b002,en,how many hectars were lost in catalca in 2016 -> the year after?,loss_amount,Çatalca,2017,loss_amount,Çatalca,2017,1,1
+b003,en,Take me to Kemerburgaz. -> Nice. How much woodland has it lost?,loss_amount,Kemerburgaz,,loss_amount,Kemerburgaz,,1,1
+b004,en,"How many hectares were cleared along the Northern Marmara Motorway? -> No, I meant the bridge, Yavuz Sultan Selim.",loss_amount,Yavuz Sultan Selim Bridge,,loss_amount,Yavuz Sultan Selim Bridge,,1,1
+b005,en,"Which districts lost the most trees? -> Now the bottom of that list, please.",loss_rank,,,loss_rank,,,1,1
+b006,en,top 3 distrcts for tree loss in 2018? -> same thing for 2023 pls,loss_rank,,2023,loss_rank,,2023,1,1
+b007,en,Where in Istanbul did the most forest disappear? Give me the districts. -> I only care about the Asian side though.,loss_rank,Asian side,,loss_rank,Asian side,,1,1
+b008,en,Did they clear a lot of forest for the new airport? -> Which year was the worst?,loss_when,Istanbul Airport,,loss_when,Istanbul Airport,,1,1
+b009,en,What was the peak year of tree loss in Sultanbeyli? -> What about Kağıthane?,loss_when,Kağıthane,,loss_when,Kağıthane,,1,1
+b010,en,Tell me about the 2019 losses in Eyüpsultan. -> Thank you. Do you know what became of the land that was cleared that year?,loss_to,Eyüpsultan,2019,loss_to,Eyüpsultan,2019,1,1
+b011,en,"Pendik has lost quite a lot of forest, hasn't it? -> How many hectares of that are buildings now?",loss_to,Pendik,,landcover,Pendik,,1,0
+b012,en,When did Riva lose its trees? -> What was behind it?,loss_cause,Riva,,loss_cause,Riva,,1,1
+b013,en,"kadikoy tree loss, how bad is it -> why? -> ok, has it been replanted since?",regrowth,Kadıköy,,regrowth,Kadıköy,,1,1
+b014,en,"Did anything grow back in Arnavutköy? -> Actually, do Başakşehir instead.",regrowth,Başakşehir,,regrowth,Başakşehir,,1,1
+b015,en,"How much forest has Bakırköy lost? -> Sorry, I meant how much it still has.",tree_area,Bakırköy,,loss_amount,Bakırköy,,1,0
+b016,en,How much tree cover did Çekmeköy have in 2014? -> Ten years later?,tree_area,Çekmeköy,2024,tree_area,Çekmeköy,2024,0,1
+b017,en,What share of Esenyurt is built up? -> And farmland?,landcover,Esenyurt,,landcover,Esenyurt,,1,1
+b018,en,did esenler lose many trees -> more than bayrampasa?,compare_places,Esenler; Bayrampaşa,,compare_places,Esenler; Bayrampaşa,,1,1
+b019,en,How much of Şişli is covered by trees? -> And Beyoğlu? -> Which of the two has more?,compare_places,Şişli; Beyoğlu,,compare_places,Şişli; Beyoğlu,,1,1
+b020,en,Show me Avcılar in 2013. -> Now put 2026 next to it.,compare_years,Avcılar,2013; 2026,compare_years,Avcılar,2013; 2026,1,1
+b021,en,How much did the tree cover in Beykoz change from 2013 to 2023? -> I'd rather see it with my own eyes. Could you put those two summers side by side?,compare_years,Beykoz,2013; 2023,compare_years,Beykoz,2013; 2023,1,1
+b022,en,I read that the woods near Lake Terkos were cut. Is that right? -> Where is it exactly?,show_place,Terkos Lake,,show_place,Terkos Lake,,1,1
+b023,en,"Go to the Princes' Islands -> Now Ağva -> Hmm, back to the first one.",show_place,Adalar,,show_place,Adalar,,1,1
+b024,en,"What can I see on the land cover layer? -> OK, switch it on.",show_layer,,,show_layer,,,1,1
+b025,en,Zoom to Ömerli reservoir. -> What did it look like in 2019?,show_year,Ömerli Reservoir,2019,show_year,Ömerli Reservoir,2019,1,1
+b026,en,How bad was 2017 for the trees in Sultanbeyli? -> Can you show me what it looked like that summer?,show_year,Sultanbeyli,2017,show_place,Sultanbeyli,2017,1,0
+b027,en,What do I get if I click on the map? -> Done. So what happened at this spot?,point_info,,,point_info,,,1,1
+b028,en,What's the total loss figure for Istanbul? -> How sure are you about that number?,accuracy,,,accuracy,,,1,1
+b029,en,whats global forest change -> does your map agree with it?,hansen,,,hansen,,,1,1
+b030,en,So how much forest did Istanbul lose altogether? -> and Izmir?,out_of_scope,,,out_of_scope,,,1,1
+b031,tr,Beylikdüzü'nde 2016 ile 2021 arasında ne kadar ağaç kaybolmuş? -> Peki 2022'den beri?,loss_amount,Beylikdüzü,2022,loss_amount,Beylikdüzü,2022,1,1
+b032,tr,Sultangazi'de kaç hektar ağaç kaybı var? -> Bunu yüzde olarak söyler misin?,loss_amount,Sultangazi,,loss_amount,Sultangazi,,1,1
+b033,tr,eyüp 2015te ne kadar ağaç kaybetti -> pardon 2016 diyecektim,loss_amount,Eyüpsultan,2016,loss_amount,Eyüpsultan,2016,1,1
+b034,tr,Bahçelievler'de kaç hektar ağaç var? -> Zeytinburnu'nda? -> ilk sorduğum yerde kayıp ne kadar,loss_amount,Bahçelievler,,loss_amount,Zeytinburnu,,1,0
+b035,tr,En az ağaç kaybeden ilçeler hangileri? -> Şimdi de tam tersini sırala.,loss_rank,,,loss_rank,,,1,1
+b036,tr,"Silivri'de durum nasıl, çok ağaç gitmiş mi? -> İlçeler arasında kaçıncı sırada?",loss_rank,Silivri,,loss_rank,Silivri,,1,1
+b037,tr,Bağcılar'da ağaç kaybı en çok hangi yılda olmuş? -> En sakin geçen yıl hangisi?,loss_when,Bağcılar,,loss_when,Bağcılar,2025,1,0
+b038,tr,3. köprünün oraya götür beni -> Buradaki ağaçlar ne zaman kesilmiş?,loss_when,Yavuz Sultan Selim Bridge,,point_info,,,1,0
+b039,tr,gaziosmanpasada agac kaybi var mi -> yerine ne yapilmis,loss_to,Gaziosmanpaşa,,loss_to,Gaziosmanpaşa,,1,1
+b040,tr,Kartal'da 2020'de kesilen ağaçların yerinde ne var? -> Maltepe'de peki?,loss_to,Maltepe,2020,loss_to,Maltepe,2020,1,1
+b041,tr,2014 yılında il genelindeki kayıp ne kadar? -> neden o yıl bu kadar çok?,loss_cause,,2014,loss_cause,,2014,1,1
+b042,tr,Durusu'da orman azalmış mı? -> Kimin yüzünden?,loss_cause,Durusu,,loss_cause,Durusu,,1,1
+b043,tr,Ağva'nın ormanları ne kadar küçülmüş? -> Teşekkürler. Sonradan toparlanmış mı oralar?,regrowth,Ağva,,regrowth,Ağva,,1,1
+b044,tr,Avrupa Yakası'nda kaybın ne kadarı geri gelmiş? -> Öbür yakada durum ne?,regrowth,Asian side,,regrowth,Asian side,,1,1
+b045,tr,beykozun ne kadarı ormanlık -> istanbulun geneli nasıl,tree_area,,,tree_area,,,1,1
+b046,tr,güngörende nekadar ağaç kaybolmuş -> zaten kaç hektar ağacı vardı ki,tree_area,Güngören,,tree_area,Güngören,,1,1
+b047,tr,Hangi ilçede en çok ağaç var? -> Ya en az?,tree_area,,,tree_area,,,1,1
+b048,tr,"Küçükçekmece'de beton alan ne kadar artmış? -> Aynı ilçede su yüzeyleri ne durumda, onlarda da değişim var mı?",landcover,Küçükçekmece,,landcover,Küçükçekmece,,1,1
+b049,tr,Çatalca'nın ne kadarı orman? -> Geri kalanı ne?,landcover,Çatalca,,tree_area,Çatalca,,1,0
+b050,tr,Beşiktaş'ta ağaç örtüsü ne kadar? -> Şişli'yle kıyaslarsak?,compare_places,Beşiktaş; Şişli,,compare_places,Beşiktaş; Şişli,,1,1
+b051,tr,Arnavutköy'ün 2015 kaybı kaç hektar? -> Aynı yıl Sarıyer daha mı çok kaybetmiş?,compare_places,Arnavutköy; Sarıyer,2015,compare_places,Arnavutköy; Sarıyer,2015,1,1
+b052,tr,2018 yazını aç -> Şile'ye git -> O yaz burada ne kadar orman varmış?,tree_area,Şile,2018,tree_area,Şile,,1,0
+b053,tr,"2016 ile 2020yi yan yana aç -> yok, 2016 kalsın ama diğeri 2024 olsun",compare_years,,2016; 2024,compare_years,,2016; 2024,1,1
+b054,tr,Belgrad Ormanı ne kadar kayıp vermiş? -> Haritada oraya git.,show_place,Belgrad Forest,,show_place,Belgrad Forest,,1,1
+b055,tr,"Uydu katmanını açar mısın? -> Yok, öncekine geri dön.",show_layer,,,regrowth,,,1,0
+b056,tr,Adalar'ı göster. -> 2021'deki hali?,show_year,Adalar,2021,show_year,Adalar,2021,1,1
+b057,tr,haritada 2015 yazini ac -> bir sonraki yila gec,show_year,,2016,show_year,,2016,1,1
+b058,tr,Haritada bir yere tıkladım. -> Orası eskiden orman mıydı?,point_info,,,point_info,,,1,1
+b059,tr,Modeli nasıl eğittiniz? -> Kaç örnekle?,method,,,method,,,1,1
+b060,tr,2025'te kaç hektar ağaç örtüsü gitmiş? -> Bu gidişle önümüzdeki yıllarda ne olur sence?,out_of_scope,,,out_of_scope,,,1,1

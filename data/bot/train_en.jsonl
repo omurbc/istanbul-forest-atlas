@@ -1,0 +1,1468 @@
+{"q": "How many hectares of tree cover has Istanbul lost since 2013?", "intent": "loss_amount"}
+{"q": "sile loss", "intent": "loss_amount"}
+{"q": "What is the total loss for Beykoz between 2014 and 2025?", "intent": "loss_amount"}
+{"q": "how much forest did catalca lose", "intent": "loss_amount"}
+{"q": "Give me the figure for trees cut in Arnavutköy in 2016.", "intent": "loss_amount"}
+{"q": "What percentage of Sarıyer's woodland is gone?", "intent": "loss_amount"}
+{"q": "Tuzla tree loss in hectares", "intent": "loss_amount"}
+{"q": "I'm writing a piece on Pendik for a local paper. Could you tell me how big the cleared area has been since 2013?", "intent": "loss_amount"}
+{"q": "Did Silivri lose a lot of trees or only a few?", "intent": "loss_amount"}
+{"q": "How much canopy disappeared around Lake Terkos?", "intent": "loss_amount"}
+{"q": "total deforestation in the province please", "intent": "loss_amount"}
+{"q": "In plain numbers, how bad is the tree loss at the Istanbul Airport site?", "intent": "loss_amount"}
+{"q": "How large an area of woodland was removed along the Northern Marmara Motorway?", "intent": "loss_amount"}
+{"q": "Loss in 2019?", "intent": "loss_amount"}
+{"q": "loss 2014-2018 eyupsultan", "intent": "loss_amount"}
+{"q": "I need the hectares lost in Çekmeköy in 2021 for a table in my thesis.", "intent": "loss_amount"}
+{"q": "Is it true that more than 10,000 hectares of forest were lost overall?", "intent": "loss_amount"}
+{"q": "Kadıköy hardly has any woods, but did it lose some of them?", "intent": "loss_amount"}
+{"q": "How many football fields of trees vanished from Belgrad Forest?", "intent": "loss_amount"}
+{"q": "Sum up the tree loss of the last five years.", "intent": "loss_amount"}
+{"q": "What share of the trees that stood in Başakşehir in 2013 has been lost?", "intent": "loss_amount"}
+{"q": "Quantify the forest loss in Riva for me.", "intent": "loss_amount"}
+{"q": "What did Sultangazi lose in 2017, in hectares?", "intent": "loss_amount"}
+{"q": "Roughly how many trees were chopped down for the third bridge?", "intent": "loss_amount"}
+{"q": "annual loss figure, Ağva, 2022", "intent": "loss_amount"}
+{"q": "Can you put a number on the clearing near Ömerli Reservoir?", "intent": "loss_amount"}
+{"q": "Büyükçekmece: lost tree cover, percent", "intent": "loss_amount"}
+{"q": "how much tree is lost in Kartal from 2015 to 2020", "intent": "loss_amount"}
+{"q": "Our planning office needs the loss total for Ümraniye, both in hectares and as a percentage.", "intent": "loss_amount"}
+{"q": "Did Maltepe lose anything in 2023?", "intent": "loss_amount"}
+{"q": "how mcuh forest was lost in polonezkoy", "intent": "loss_amount"}
+{"q": "What does the loss add up to on the European side?", "intent": "loss_amount"}
+{"q": "Tell me how much was cut in Kemerburgaz after 2018.", "intent": "loss_amount"}
+{"q": "Of all the trees Şile once had, what fraction has been felled?", "intent": "loss_amount"}
+{"q": "Extent of forest loss in Esenyurt?", "intent": "loss_amount"}
+{"q": "What is the average yearly loss for the province?", "intent": "loss_amount"}
+{"q": "how big is the loss in zekeriyakoy", "intent": "loss_amount"}
+{"q": "Was the loss in Sancaktepe above 100 hectares?", "intent": "loss_amount"}
+{"q": "How much woodland has been wiped out in Durusu since the start of the record?", "intent": "loss_amount"}
+{"q": "forest loss istanbul 2013 2026 total ha", "intent": "loss_amount"}
+{"q": "I read that two million trees were cut for the new airport. What area does your map give?", "intent": "loss_amount"}
+{"q": "Cumulative loss up to 2020, province-wide", "intent": "loss_amount"}
+{"q": "adalar lost how much", "intent": "loss_amount"}
+{"q": "Let me know the loss rate in Hadımköy, in percent.", "intent": "loss_amount"}
+{"q": "Has Beylikdüzü lost more than 5 percent of its trees?", "intent": "loss_amount"}
+{"q": "What was lost in Üsküdar, area-wise?", "intent": "loss_amount"}
+{"q": "Bakırköy 2018 loss ha", "intent": "loss_amount"}
+{"q": "Could you give me an exact figure for the tree cover lost at Ağaçlı between 2014 and 2016?", "intent": "loss_amount"}
+{"q": "I'm not asking about the year, just the size: how much has Sultanbeyli lost?", "intent": "loss_amount"}
+{"q": "No ranking needed, only the amount of loss in Avcılar.", "intent": "loss_amount"}
+{"q": "How much forest went in 2014 alone?", "intent": "loss_amount"}
+{"q": "atasehir how many hectare of trees lost until today", "intent": "loss_amount"}
+{"q": "My daughter has a school project: how much forest did the city lose in the last ten years?", "intent": "loss_amount"}
+{"q": "How severe is the loss at Karaburun, measured in hectares?", "intent": "loss_amount"}
+{"q": "What proportion of Istanbul's forests was lost in 2016?", "intent": "loss_amount"}
+{"q": "trees gone in yenikoy near the airport, how many ha", "intent": "loss_amount"}
+{"q": "What is the size of the deforested area along the Black Sea coast?", "intent": "loss_amount"}
+{"q": "My editor wants one number: tree cover lost in Istanbul since 2013.", "intent": "loss_amount"}
+{"q": "How much loss does the map count for Gaziosmanpaşa?", "intent": "loss_amount"}
+{"q": "Loss figures for Fatih, please", "intent": "loss_amount"}
+{"q": "do you have tree loss of Bağcılar in hectare", "intent": "loss_amount"}
+{"q": "Between 2020 and 2025, how much canopy was cut in Kağıthane?", "intent": "loss_amount"}
+{"q": "how many hectars did göktürk lost in 2015", "intent": "loss_amount"}
+{"q": "Küçükçekmece, 2013 to 2026, tree cover lost?", "intent": "loss_amount"}
+{"q": "How much have we lost so far?", "intent": "loss_amount"}
+{"q": "Report the deforested area of Bahçeköy.", "intent": "loss_amount"}
+{"q": "Was there any tree loss in Beşiktaş last year?", "intent": "loss_amount"}
+{"q": "How many hectares of trees were removed around Sabiha Gökçen?", "intent": "loss_amount"}
+{"q": "tree loss pendik 2024 ?", "intent": "loss_amount"}
+{"q": "What has the construction boom cost Çatalca in hectares of forest?", "intent": "loss_amount"}
+{"q": "Show me how much forest Esenler lost, if any.", "intent": "loss_amount"}
+{"q": "say me the lost forest area of whole istanbul", "intent": "loss_amount"}
+{"q": "What do twelve years of cutting add up to in Eyüp?", "intent": "loss_amount"}
+{"q": "Can you calculate the loss between 2016 and 2022 for Zeytinburnu?", "intent": "loss_amount"}
+{"q": "whats the damage in sariyer in ha", "intent": "loss_amount"}
+{"q": "Is the loss in Şişli big or negligible?", "intent": "loss_amount"}
+{"q": "Hi! How many hectares did Beykoz lose during the pandemic years?", "intent": "loss_amount"}
+{"q": "What do the losses in Alemdağ come to?", "intent": "loss_amount"}
+{"q": "percent of forest lost in tayakadin", "intent": "loss_amount"}
+{"q": "How many trees did we lose?", "intent": "loss_amount"}
+{"q": "Total area of loss marked on the map?", "intent": "loss_amount"}
+{"q": "how much forest was destroyed by 2020", "intent": "loss_amount"}
+{"q": "What is the loss for 2025?", "intent": "loss_amount"}
+{"q": "HOW MUCH DID WE LOSE IN TOTAL", "intent": "loss_amount"}
+{"q": "How much tree cover went missing around the Alibeyköy dam?", "intent": "loss_amount"}
+{"q": "Give me one line I can quote: hectares lost at Yalıköy, 2014 to 2025.", "intent": "loss_amount"}
+{"q": "Did the losses at Işıklar stay under 50 hectares?", "intent": "loss_amount"}
+{"q": "Was the 2019 loss under a thousand hectares?", "intent": "loss_amount"}
+{"q": "pls tell how many ha lost in tuzla after 2020", "intent": "loss_amount"}
+{"q": "Which district lost the most trees?", "intent": "loss_rank"}
+{"q": "worst hit district", "intent": "loss_rank"}
+{"q": "Rank the districts by hectares of forest lost.", "intent": "loss_rank"}
+{"q": "top 5 deforested places in istanbul", "intent": "loss_rank"}
+{"q": "Where has the loss been heaviest?", "intent": "loss_rank"}
+{"q": "Which part of the province got away with the least loss?", "intent": "loss_rank"}
+{"q": "What are the three districts with the highest share of woodland lost?", "intent": "loss_rank"}
+{"q": "Relative to its size, who lost the most forest?", "intent": "loss_rank"}
+{"q": "Is Arnavutköy really number one in tree loss?", "intent": "loss_rank"}
+{"q": "Where does Beykoz stand in the list of losses?", "intent": "loss_rank"}
+{"q": "In 2016, which district was hit hardest?", "intent": "loss_rank"}
+{"q": "list all 39 districts by loss", "intent": "loss_rank"}
+{"q": "Name the district that lost the fewest trees.", "intent": "loss_rank"}
+{"q": "biggest hotspot of tree loss?", "intent": "loss_rank"}
+{"q": "I have to pick a case study area for my dissertation. Which district shows the most severe loss?", "intent": "loss_rank"}
+{"q": "Who holds the top spot for loss on the Asian side?", "intent": "loss_rank"}
+{"q": "which ilce has the most loss", "intent": "loss_rank"}
+{"q": "Did any district lose more than Çatalca?", "intent": "loss_rank"}
+{"q": "Which districts make the top ten by percentage lost?", "intent": "loss_rank"}
+{"q": "Where were most trees cut between 2014 and 2018?", "intent": "loss_rank"}
+{"q": "most affected neighbourhood", "intent": "loss_rank"}
+{"q": "Show me a league table of district losses.", "intent": "loss_rank"}
+{"q": "What place suffered the most from deforestation?", "intent": "loss_rank"}
+{"q": "Is Şile among the top three for tree loss?", "intent": "loss_rank"}
+{"q": "By share of its own forest, which district comes first?", "intent": "loss_rank"}
+{"q": "lowest loss district", "intent": "loss_rank"}
+{"q": "Which of the 39 districts did best at keeping its trees?", "intent": "loss_rank"}
+{"q": "Order the Anatolian districts from most to least loss.", "intent": "loss_rank"}
+{"q": "Which spot has the largest single clearing?", "intent": "loss_rank"}
+{"q": "Where did the chainsaws work hardest?", "intent": "loss_rank"}
+{"q": "After Arnavutköy, which district comes second for forest loss?", "intent": "loss_rank"}
+{"q": "which disrict has lost the most tree cover", "intent": "loss_rank"}
+{"q": "wich area lost least", "intent": "loss_rank"}
+{"q": "We want to spend our replanting money wisely. In which districts is the loss most serious?", "intent": "loss_rank"}
+{"q": "Give me the five smallest losses by district.", "intent": "loss_rank"}
+{"q": "Which European-side district had the greatest decline in woodland?", "intent": "loss_rank"}
+{"q": "Which districts lost practically nothing?", "intent": "loss_rank"}
+{"q": "Sort the districts by percentage lost, not by hectares.", "intent": "loss_rank"}
+{"q": "Who tops the loss list for 2020?", "intent": "loss_rank"}
+{"q": "What's the rank of Pendik in terms of hectares lost?", "intent": "loss_rank"}
+{"q": "most trees cut where", "intent": "loss_rank"}
+{"q": "Near Lake Terkos, which village paid the highest price in trees?", "intent": "loss_rank"}
+{"q": "districts ranked by tree loss pls", "intent": "loss_rank"}
+{"q": "Where in Istanbul is deforestation most concentrated?", "intent": "loss_rank"}
+{"q": "I'd like to know the least affected district, if there is one.", "intent": "loss_rank"}
+{"q": "which district is loosing most forest per year", "intent": "loss_rank"}
+{"q": "Which district accounts for the biggest slice of the total loss?", "intent": "loss_rank"}
+{"q": "Name and shame: who's at the top of the deforestation list?", "intent": "loss_rank"}
+{"q": "highest tree loss 2019 which district", "intent": "loss_rank"}
+{"q": "Is there any district that lost more than a third of its trees?", "intent": "loss_rank"}
+{"q": "Which Black Sea village fared worst?", "intent": "loss_rank"}
+{"q": "Can you tell me the runner-up in forest loss?", "intent": "loss_rank"}
+{"q": "When it comes to vanishing woods, which places should worry us most?", "intent": "loss_rank"}
+{"q": "bottom three districts for tree loss", "intent": "loss_rank"}
+{"q": "Do any of the inner-city districts make the top ten for loss?", "intent": "loss_rank"}
+{"q": "Put the districts in descending order of loss.", "intent": "loss_rank"}
+{"q": "What is the most deforested corner of the city?", "intent": "loss_rank"}
+{"q": "Where did the loss bite hardest in percent rather than in hectares?", "intent": "loss_rank"}
+{"q": "For a newspaper graphic I need the ten worst districts.", "intent": "loss_rank"}
+{"q": "where is tree loss the biggest", "intent": "loss_rank"}
+{"q": "Whose loss is the largest?", "intent": "loss_rank"}
+{"q": "Does Silivri rank high or low for loss?", "intent": "loss_rank"}
+{"q": "Within Eyüpsultan, where was the cutting most extreme?", "intent": "loss_rank"}
+{"q": "What district had the worst 2022?", "intent": "loss_rank"}
+{"q": "Which parts of Istanbul were spared?", "intent": "loss_rank"}
+{"q": "the most lost district in asian side is which one", "intent": "loss_rank"}
+{"q": "How far down the loss table is Tuzla?", "intent": "loss_rank"}
+{"q": "Along the Northern Marmara Motorway, which section lost the most trees?", "intent": "loss_rank"}
+{"q": "Of the districts around Ömerli Reservoir, which is the worst case for tree loss?", "intent": "loss_rank"}
+{"q": "Is the airport the single worst spot, or is there something bigger?", "intent": "loss_rank"}
+{"q": "Worst to best, all districts, share of trees lost", "intent": "loss_rank"}
+{"q": "sancaktepe is on which place in loss ranking", "intent": "loss_rank"}
+{"q": "Good morning, which district has the worst record on trees?", "intent": "loss_rank"}
+{"q": "Which municipality is the champion of tree cutting?", "intent": "loss_rank"}
+{"q": "Which forest was damaged the most?", "intent": "loss_rank"}
+{"q": "Was Kadıköy one of the least affected districts?", "intent": "loss_rank"}
+{"q": "top10 loss ilce list", "intent": "loss_rank"}
+{"q": "Inside Sarıyer, which neighbourhood came off worst?", "intent": "loss_rank"}
+{"q": "Is Riva one of the hotspots?", "intent": "loss_rank"}
+{"q": "in İstanbul which ilçe lost more tree", "intent": "loss_rank"}
+{"q": "WHERE IS THE MOST LOSS", "intent": "loss_rank"}
+{"q": "Does Kemerburgaz belong to the worst hit areas?", "intent": "loss_rank"}
+{"q": "How does the ranking change if I only look at 2020 to 2025?", "intent": "loss_rank"}
+{"q": "If I wanted to photograph the five most heavily cut spots, which would they be?", "intent": "loss_rank"}
+{"q": "In which year was tree loss highest?", "intent": "loss_when"}
+{"q": "worst year", "intent": "loss_when"}
+{"q": "When did Arnavutköy lose most of its forest?", "intent": "loss_when"}
+{"q": "What year was the peak?", "intent": "loss_when"}
+{"q": "when were the trees at the airport site cut", "intent": "loss_when"}
+{"q": "Was 2014 a worse year than 2016 for tree loss?", "intent": "loss_when"}
+{"q": "Which summer saw the heaviest cutting around Kemerburgaz?", "intent": "loss_when"}
+{"q": "peak year catalca", "intent": "loss_when"}
+{"q": "Since when has the loss been slowing down?", "intent": "loss_when"}
+{"q": "In what year did the clearing for the Yavuz Sultan Selim Bridge start?", "intent": "loss_when"}
+{"q": "Which year had the least loss?", "intent": "loss_when"}
+{"q": "Give me the year with the biggest drop in Şile.", "intent": "loss_when"}
+{"q": "when did it happen in riva", "intent": "loss_when"}
+{"q": "I'm trying to line up the loss with the construction calendar, so when exactly did the trees near Yeniköy disappear?", "intent": "loss_when"}
+{"q": "Do you know the date when the woods by Ömerli were cleared?", "intent": "loss_when"}
+{"q": "quietest year for tree loss?", "intent": "loss_when"}
+{"q": "Beykoz: year of maximum loss", "intent": "loss_when"}
+{"q": "Was most of the loss before or after 2018?", "intent": "loss_when"}
+{"q": "Did most of the cutting in Sarıyer happen early or late in the period?", "intent": "loss_when"}
+{"q": "How long ago did Göktürk lose its trees?", "intent": "loss_when"}
+{"q": "Year by year, when was it worst?", "intent": "loss_when"}
+{"q": "Which years stand out in Silivri?", "intent": "loss_when"}
+{"q": "Since when has Başakşehir been losing woodland?", "intent": "loss_when"}
+{"q": "When did deforestation in Çekmeköy reach its maximum?", "intent": "loss_when"}
+{"q": "which yr most trees gone", "intent": "loss_when"}
+{"q": "Tell me the year Ağaçlı was stripped.", "intent": "loss_when"}
+{"q": "What year was the turning point, after which losses went down?", "intent": "loss_when"}
+{"q": "at what time the forest of pendik was lost", "intent": "loss_when"}
+{"q": "Did the big losses come before the pandemic or during it?", "intent": "loss_when"}
+{"q": "Was it 2015 or 2016 when the motorway corridor was cleared?", "intent": "loss_when"}
+{"q": "First year with loss in Polonezköy?", "intent": "loss_when"}
+{"q": "When was the last time Belgrad Forest lost a noticeable area?", "intent": "loss_when"}
+{"q": "Not how much, only when: the loss at Durusu.", "intent": "loss_when"}
+{"q": "Where is the spike on the timeline?", "intent": "loss_when"}
+{"q": "timeline of loss for Tuzla", "intent": "loss_when"}
+{"q": "In which period did Sultanbeyli see its heaviest losses?", "intent": "loss_when"}
+{"q": "The year of the highest loss for the entire province, please.", "intent": "loss_when"}
+{"q": "Has any year been worse than 2014?", "intent": "loss_when"}
+{"q": "When did things start to go downhill for the trees in Esenyurt?", "intent": "loss_when"}
+{"q": "Could you date the clear-cuts north of Ağva?", "intent": "loss_when"}
+{"q": "Trees near Sabiha Gökçen: removed in which year?", "intent": "loss_when"}
+{"q": "in what year the loss is max for eyupsultan", "intent": "loss_when"}
+{"q": "My students ask when the building boom took the trees in Sancaktepe. What year does the map say?", "intent": "loss_when"}
+{"q": "Did Büyükçekmece lose its trees all at once or bit by bit over the years?", "intent": "loss_when"}
+{"q": "which sumer was the wrost", "intent": "loss_when"}
+{"q": "Year with the second-highest loss?", "intent": "loss_when"}
+{"q": "When did the loss peak on the Asian side?", "intent": "loss_when"}
+{"q": "How early did Maltepe start losing trees?", "intent": "loss_when"}
+{"q": "How recent is the clearing at Karaburun?", "intent": "loss_when"}
+{"q": "Point me to the year when Zekeriyaköy lost the most.", "intent": "loss_when"}
+{"q": "Was the record year for Çatalca the same as for the whole province?", "intent": "loss_when"}
+{"q": "kartal loss when", "intent": "loss_when"}
+{"q": "After which year do the losses in Ümraniye calm down?", "intent": "loss_when"}
+{"q": "In the chart of annual losses, which bar is the tallest?", "intent": "loss_when"}
+{"q": "Was 2025 a bad year for the forests compared with earlier ones?", "intent": "loss_when"}
+{"q": "when was terkos shore cleared", "intent": "loss_when"}
+{"q": "During which years did the Northern Marmara Motorway eat into the forest?", "intent": "loss_when"}
+{"q": "In which years did Adalar lose any trees at all?", "intent": "loss_when"}
+{"q": "Of the twelve counted years, which one was the mildest?", "intent": "loss_when"}
+{"q": "loss by year when is the top", "intent": "loss_when"}
+{"q": "When did they cut down the forest for the third airport?", "intent": "loss_when"}
+{"q": "Is the worst behind us, or did the loss peak only recently?", "intent": "loss_when"}
+{"q": "Do you have the year of loss for Hadımköy?", "intent": "loss_when"}
+{"q": "hey what year did istanbul lose the most trees", "intent": "loss_when"}
+{"q": "At what point did Üsküdar lose its last bigger grove?", "intent": "loss_when"}
+{"q": "When was the biggest loss?", "intent": "loss_when"}
+{"q": "Which year was hardest on Tuzla's forests?", "intent": "loss_when"}
+{"q": "year of deforestation kilyos", "intent": "loss_when"}
+{"q": "Had the trees at Tayakadın already gone by 2016, or did that come later?", "intent": "loss_when"}
+{"q": "When did the cutting stop around Poyrazköy?", "intent": "loss_when"}
+{"q": "What replaced the forest in Arnavutköy?", "intent": "loss_to"}
+{"q": "whats there now instead of the trees they cut", "intent": "loss_to"}
+{"q": "What is on the cleared land today?", "intent": "loss_to"}
+{"q": "How much of the lost forest became buildings?", "intent": "loss_to"}
+{"q": "Share of the loss that turned into cropland?", "intent": "loss_to"}
+{"q": "Lost trees: built-up or bare ground now?", "intent": "loss_to"}
+{"q": "What did the woods around Göktürk turn into?", "intent": "loss_to"}
+{"q": "Did the cut areas in Beykoz end up as housing?", "intent": "loss_to"}
+{"q": "after the trees went what came in sile", "intent": "loss_to"}
+{"q": "Into which land cover class did most of the lost trees go?", "intent": "loss_to"}
+{"q": "What was built where the trees used to be in Çekmeköy?", "intent": "loss_to"}
+{"q": "For a planning report on land conversion: which kinds of land took over from tree cover in Çatalca?", "intent": "loss_to"}
+{"q": "are the deforested areas now roads, mines or houses", "intent": "loss_to"}
+{"q": "What stands today on the land that was forest near Yeniköy?", "intent": "loss_to"}
+{"q": "Break down the loss by what followed it.", "intent": "loss_to"}
+{"q": "loss by new land cover", "intent": "loss_to"}
+{"q": "How many hectares of lost woodland are under concrete now?", "intent": "loss_to"}
+{"q": "forest to urban conversion pendik", "intent": "loss_to"}
+{"q": "Did the forest by Lake Terkos give way to mines?", "intent": "loss_to"}
+{"q": "What's become of the land that lost its trees in Silivri?", "intent": "loss_to"}
+{"q": "What is the current use of the clear-cut plots in Sarıyer?", "intent": "loss_to"}
+{"q": "How much forest has been converted to bare land?", "intent": "loss_to"}
+{"q": "In Riva, were the trees swapped for villas?", "intent": "loss_to"}
+{"q": "What took the place of the trees at the airport?", "intent": "loss_to"}
+{"q": "Which class replaced tree cover most often?", "intent": "loss_to"}
+{"q": "Does lost forest mostly end up as grass or as buildings?", "intent": "loss_to"}
+{"q": "Is the former woodland in Tuzla farmed now?", "intent": "loss_to"}
+{"q": "What do we find now where Sancaktepe's trees were?", "intent": "loss_to"}
+{"q": "trees became what in eyupsultan", "intent": "loss_to"}
+{"q": "After clearing, what is the land used for around Ömerli Reservoir?", "intent": "loss_to"}
+{"q": "I'd like to know which uses the lost forest went to, in percent.", "intent": "loss_to"}
+{"q": "the lost forest turned into what", "intent": "loss_to"}
+{"q": "Has any of the lost forest been flooded, I mean turned into water?", "intent": "loss_to"}
+{"q": "How much of the loss went to mines and quarries near Ağaçlı?", "intent": "loss_to"}
+{"q": "Of the trees lost in Başakşehir, how many hectares are built-up today?", "intent": "loss_to"}
+{"q": "Not the whole city, only the part that used to be forest: how much of it was built on?", "intent": "loss_to"}
+{"q": "What's sitting on top of the old forest in Kemerburgaz?", "intent": "loss_to"}
+{"q": "New land use after tree loss in Polonezköy", "intent": "loss_to"}
+{"q": "What has the woodland along the Northern Marmara Motorway been transformed into?", "intent": "loss_to"}
+{"q": "Where trees were removed in Esenyurt, is it all apartment blocks today?", "intent": "loss_to"}
+{"q": "forest changed to which land cover class between 2013 and 2026", "intent": "loss_to"}
+{"q": "Did shrub or grass take over after the cutting in Ağva?", "intent": "loss_to"}
+{"q": "What happened to the land once the trees were cut in Kartal?", "intent": "loss_to"}
+{"q": "what is now on the land where trees was cut", "intent": "loss_to"}
+{"q": "Proportion of cleared forest that is now paved", "intent": "loss_to"}
+{"q": "How is the land used now that the trees at Durusu are gone?", "intent": "loss_to"}
+{"q": "Was the forest at Karaburun replaced by fields?", "intent": "loss_to"}
+{"q": "Which type of land gained the most from the forest loss?", "intent": "loss_to"}
+{"q": "Give me the breakdown: lost trees to buildings, to crops, to grass, to bare soil.", "intent": "loss_to"}
+{"q": "For my article, did the lost woodland mostly end up under asphalt or did it stay green in some other form?", "intent": "loss_to"}
+{"q": "what got built over the lost woods in umraniye", "intent": "loss_to"}
+{"q": "lost forst now what class", "intent": "loss_to"}
+{"q": "Are warehouses sitting on the old forest near Hadımköy?", "intent": "loss_to"}
+{"q": "When trees vanish in Büyükçekmece, what usually comes next?", "intent": "loss_to"}
+{"q": "In Sultangazi, did the trees lose out to buildings or to farmland?", "intent": "loss_to"}
+{"q": "Final land cover of the pixels that lost trees", "intent": "loss_to"}
+{"q": "What was the lost tree cover in Maltepe converted into?", "intent": "loss_to"}
+{"q": "What is the bigger successor of lost forest, built-up land or bare ground?", "intent": "loss_to"}
+{"q": "Were the cleared slopes of Aydos turned over to housing?", "intent": "loss_to"}
+{"q": "What do the lost areas consist of now?", "intent": "loss_to"}
+{"q": "airport area trees replaced with what", "intent": "loss_to"}
+{"q": "I own a small farm in Şile and wonder: does cut forest usually turn into fields like mine?", "intent": "loss_to"}
+{"q": "What's the fate of deforested land on the Asian side?", "intent": "loss_to"}
+{"q": "did the forest turn into city in kayabasi", "intent": "loss_to"}
+{"q": "Thanks. And what came in place of those trees?", "intent": "loss_to"}
+{"q": "There was forest near the third bridge and now there isn't. What is there instead?", "intent": "loss_to"}
+{"q": "Is the lost part of Belgrad Forest grassland now?", "intent": "loss_to"}
+{"q": "what came after the forest", "intent": "loss_to"}
+{"q": "What kind of surface covers the lost woodland at Garipçe?", "intent": "loss_to"}
+{"q": "Near Rumeli Feneri, did the missing trees make room for a road or for fields?", "intent": "loss_to"}
+{"q": "Why did Arnavutköy lose so many trees?", "intent": "loss_cause"}
+{"q": "What caused the loss in 2016?", "intent": "loss_cause"}
+{"q": "reason for tree loss in silivri", "intent": "loss_cause"}
+{"q": "Who is responsible for the deforestation?", "intent": "loss_cause"}
+{"q": "Was it fire or logging?", "intent": "loss_cause"}
+{"q": "What's behind the drop in tree cover around Riva?", "intent": "loss_cause"}
+{"q": "Is the new airport to blame?", "intent": "loss_cause"}
+{"q": "main drivers of deforestation in Istanbul", "intent": "loss_cause"}
+{"q": "why they cut the trees in Kemerburgaz", "intent": "loss_cause"}
+{"q": "Did mining play a role in the loss near Ağaçlı?", "intent": "loss_cause"}
+{"q": "I keep reading that mega projects ate the northern forests. Is that really the reason?", "intent": "loss_cause"}
+{"q": "How come Çekmeköy lost so much woodland?", "intent": "loss_cause"}
+{"q": "What led to the clearing near Ömerli?", "intent": "loss_cause"}
+{"q": "Did the Yavuz Sultan Selim Bridge cause forest loss?", "intent": "loss_cause"}
+{"q": "Explain the reasons behind the losses in Çatalca.", "intent": "loss_cause"}
+{"q": "trees cut because of what in sile", "intent": "loss_cause"}
+{"q": "Which projects are linked to the tree loss?", "intent": "loss_cause"}
+{"q": "Is urban growth the main reason in Pendik?", "intent": "loss_cause"}
+{"q": "Were forest fires a factor in the loss on the Princes' Islands?", "intent": "loss_cause"}
+{"q": "Who cut down the trees in Göktürk?", "intent": "loss_cause"}
+{"q": "Can the loss along the corridor be blamed on the Northern Marmara Motorway?", "intent": "loss_cause"}
+{"q": "why is belgrad forest shrinking", "intent": "loss_cause"}
+{"q": "What human activities explain the missing trees in Tuzla?", "intent": "loss_cause"}
+{"q": "What's the story behind the big 2014 loss?", "intent": "loss_cause"}
+{"q": "cause of loss beykoz", "intent": "loss_cause"}
+{"q": "For a zoning appeal I need to know what triggered the tree loss in Zekeriyaköy.", "intent": "loss_cause"}
+{"q": "Does normal forestry account for the losses in Şile, for example scheduled cutting?", "intent": "loss_cause"}
+{"q": "Was farming the motive for clearing woods in Büyükçekmece?", "intent": "loss_cause"}
+{"q": "What made the loss so high in Eyüpsultan?", "intent": "loss_cause"}
+{"q": "whose fault is it that the trees are gone", "intent": "loss_cause"}
+{"q": "Is it the state or private developers that did the cutting?", "intent": "loss_cause"}
+{"q": "what are the reasons of tree loss in istanbul", "intent": "loss_cause"}
+{"q": "The loss in Başakşehir: construction or something else?", "intent": "loss_cause"}
+{"q": "Why was 2015 so bad?", "intent": "loss_cause"}
+{"q": "Is drought killing the trees, or is it people?", "intent": "loss_cause"}
+{"q": "Could insects or disease explain the loss around Polonezköy?", "intent": "loss_cause"}
+{"q": "what is the reason for all that loss near the black sea coast", "intent": "loss_cause"}
+{"q": "Give me an explanation for the loss at Durusu.", "intent": "loss_cause"}
+{"q": "Why have so many trees gone from Sancaktepe since 2013?", "intent": "loss_cause"}
+{"q": "why so much loss", "intent": "loss_cause"}
+{"q": "How do you explain the sudden jump in losses in 2019?", "intent": "loss_cause"}
+{"q": "What pressures are destroying the woodland near Lake Terkos?", "intent": "loss_cause"}
+{"q": "Are quarries the culprit?", "intent": "loss_cause"}
+{"q": "What were the trees in Esenyurt cut for?", "intent": "loss_cause"}
+{"q": "Which activity destroyed more forest, mining or construction?", "intent": "loss_cause"}
+{"q": "Was the woodland at Yeniköy sacrificed for the runways?", "intent": "loss_cause"}
+{"q": "sariyer trees why gone", "intent": "loss_cause"}
+{"q": "Was illegal logging involved in the loss at Bahçeköy?", "intent": "loss_cause"}
+{"q": "I live in Ağva and our hills look bare these days. What is driving that?", "intent": "loss_cause"}
+{"q": "What factors contributed to the decline of tree cover in Sultanbeyli?", "intent": "loss_cause"}
+{"q": "deforestation reasons pls", "intent": "loss_cause"}
+{"q": "On whose orders were the trees near Karaburun removed?", "intent": "loss_cause"}
+{"q": "Storm damage or bulldozers: what took the trees in Kartal?", "intent": "loss_cause"}
+{"q": "Why is the north of the city losing its forest while the south isn't?", "intent": "loss_cause"}
+{"q": "To what do you attribute the loss in Maltepe?", "intent": "loss_cause"}
+{"q": "Can population growth account for the loss in Ümraniye?", "intent": "loss_cause"}
+{"q": "Is there a natural cause behind the loss or is it all man-made?", "intent": "loss_cause"}
+{"q": "what happend in hadimkoy in 2020 that so many trees were lost", "intent": "loss_cause"}
+{"q": "Who should be held accountable for the forest lost at Istanbul Airport?", "intent": "loss_cause"}
+{"q": "Is tourism behind the tree loss at Kilyos?", "intent": "loss_cause"}
+{"q": "Our class debate is about who killed the northern forest: road builders, miners or housing firms. What does your evidence say?", "intent": "loss_cause"}
+{"q": "reason of 2018 loss in avcilar", "intent": "loss_cause"}
+{"q": "Hello, I'm a journalist. Who or what is behind the forest loss north of the city?", "intent": "loss_cause"}
+{"q": "What is the main cause of the tree loss?", "intent": "loss_cause"}
+{"q": "is it because of construction", "intent": "loss_cause"}
+{"q": "Is redevelopment the reason Kadıköy lost trees?", "intent": "loss_cause"}
+{"q": "What explains the loss on the Asian side?", "intent": "loss_cause"}
+{"q": "Is the loss related to Kanal Istanbul?", "intent": "loss_cause"}
+{"q": "why did they destroy the forest", "intent": "loss_cause"}
+{"q": "Does the map say why the trees at Kısırkaya were cut?", "intent": "loss_cause"}
+{"q": "Fires, disease, construction, logging: what share does each have in the loss?", "intent": "loss_cause"}
+{"q": "How come the woods around Mahmutşevketpaşa got thinner?", "intent": "loss_cause"}
+{"q": "Which company cleared the land at Akpınar?", "intent": "loss_cause"}
+{"q": "Is the loss at Ağva due to fires?", "intent": "loss_cause"}
+{"q": "Is the tree loss a result of new housing?", "intent": "loss_cause"}
+{"q": "What's the root cause?", "intent": "loss_cause"}
+{"q": "what is killing istanbul forests", "intent": "loss_cause"}
+{"q": "Which of the big construction projects did the most harm to the forest?", "intent": "loss_cause"}
+{"q": "Did the trees grow back in Şile?", "intent": "regrowth"}
+{"q": "How much of the loss was only temporary?", "intent": "regrowth"}
+{"q": "temporary vs permanent loss in hectares", "intent": "regrowth"}
+{"q": "Has any of the cut forest recovered?", "intent": "regrowth"}
+{"q": "Is any replanting visible around the airport?", "intent": "regrowth"}
+{"q": "What share of the lost area has trees again today?", "intent": "regrowth"}
+{"q": "regrowth in arnavutkoy", "intent": "regrowth"}
+{"q": "How many hectares came back after being cut?", "intent": "regrowth"}
+{"q": "Were the clear-cuts in Çatalca replanted?", "intent": "regrowth"}
+{"q": "Is the loss in Beykoz mostly permanent or mostly temporary?", "intent": "regrowth"}
+{"q": "how much is gone for good", "intent": "regrowth"}
+{"q": "did they plant new trees in riva", "intent": "regrowth"}
+{"q": "Which part of the loss never recovered?", "intent": "regrowth"}
+{"q": "Tree cover gain since 2013, in hectares", "intent": "regrowth"}
+{"q": "Any new forest in Silivri?", "intent": "regrowth"}
+{"q": "Do we see young trees where the old mines were near Ağaçlı?", "intent": "regrowth"}
+{"q": "Foresters say cutting is always followed by regrowth. Do your numbers confirm this for Pendik?", "intent": "regrowth"}
+{"q": "In Çekmeköy, how much of what was felled has returned?", "intent": "regrowth"}
+{"q": "Are there places where the forest is coming back?", "intent": "regrowth"}
+{"q": "The ministry says it planted millions of trees to make up for the airport. Can any of that be seen?", "intent": "regrowth"}
+{"q": "recovered area 2026", "intent": "regrowth"}
+{"q": "Give me the ratio of temporary cuts to permanent losses in Tuzla.", "intent": "regrowth"}
+{"q": "have the trees regrown by now in kemerburgaz", "intent": "regrowth"}
+{"q": "how many hectare of loss is permanent", "intent": "regrowth"}
+{"q": "Has the woodland along the Northern Marmara Motorway been restored?", "intent": "regrowth"}
+{"q": "After the cutting at Durusu, did anything grow again?", "intent": "regrowth"}
+{"q": "Which districts show the most recovery?", "intent": "regrowth"}
+{"q": "reforestation", "intent": "regrowth"}
+{"q": "Did the thinned parts of Belgrad Forest fill in again?", "intent": "regrowth"}
+{"q": "How quickly does cut forest return around Ağva?", "intent": "regrowth"}
+{"q": "How much of the loss was just rotation cutting that later regrew?", "intent": "regrowth"}
+{"q": "Permanent part of the loss, Eyüpsultan", "intent": "regrowth"}
+{"q": "Any sign of afforestation in Başakşehir?", "intent": "regrowth"}
+{"q": "Of the trees lost in Sarıyer, how many hectares carry trees again in 2026?", "intent": "regrowth"}
+{"q": "did forest came back after 2016 cutting", "intent": "regrowth"}
+{"q": "trees growing back yes or no", "intent": "regrowth"}
+{"q": "Some good news please: how much new tree cover appeared in Istanbul?", "intent": "regrowth"}
+{"q": "Have the quarries near Yeniköy been planted over with trees?", "intent": "regrowth"}
+{"q": "How much of the loss has been reversed so far?", "intent": "regrowth"}
+{"q": "Was the loss in Göktürk made up for by new trees?", "intent": "regrowth"}
+{"q": "New plantations in Büyükçekmece?", "intent": "regrowth"}
+{"q": "I run a tree nursery and wonder whether replanting after clear-cuts works in Istanbul. What does the map show?", "intent": "regrowth"}
+{"q": "Has the tree cover around Lake Terkos bounced back?", "intent": "regrowth"}
+{"q": "On my last hike the cut areas near Ömerli looked green again. Does your data show recovery there?", "intent": "regrowth"}
+{"q": "Which portion of the deforested land stayed treeless until 2026?", "intent": "regrowth"}
+{"q": "forest gain catalca", "intent": "regrowth"}
+{"q": "did the tress grow back in polonezkoy", "intent": "regrowth"}
+{"q": "How much of the lost land is still treeless, and how much has trees again?", "intent": "regrowth"}
+{"q": "Are the trees planted in Sancaktepe showing up yet?", "intent": "regrowth"}
+{"q": "area replanted since 2013", "intent": "regrowth"}
+{"q": "Is the cut forest at Karaburun lost forever or just harvested for a while?", "intent": "regrowth"}
+{"q": "did esenyurt gain any tree", "intent": "regrowth"}
+{"q": "How many hectares were bare for a few years only and then returned to forest?", "intent": "regrowth"}
+{"q": "For my carbon budget I must separate permanent deforestation from harvest that regrows. What are the two figures?", "intent": "regrowth"}
+{"q": "Has the burnt hillside on Heybeliada recovered?", "intent": "regrowth"}
+{"q": "regrown forest percentage", "intent": "regrowth"}
+{"q": "Do felled stands usually come back within the study period?", "intent": "regrowth"}
+{"q": "Were saplings planted after the road works in Sultanbeyli, and can you see them from space?", "intent": "regrowth"}
+{"q": "Have some clearings closed up again?", "intent": "regrowth"}
+{"q": "trees lost vs trees regained in kartal", "intent": "regrowth"}
+{"q": "Was it a one-way loss in Ümraniye or did some forest return?", "intent": "regrowth"}
+{"q": "How successful was the replanting at Hadımköy?", "intent": "regrowth"}
+{"q": "Does Maltepe show more permanent loss than temporary cutting?", "intent": "regrowth"}
+{"q": "is there trees coming back near the third bridge", "intent": "regrowth"}
+{"q": "hi, is the loss permanent", "intent": "regrowth"}
+{"q": "What percentage of the loss is permanent?", "intent": "regrowth"}
+{"q": "Is the forest regenerating by itself anywhere?", "intent": "regrowth"}
+{"q": "Is Gümüşdere getting its trees back?", "intent": "regrowth"}
+{"q": "How much of the 2016 loss had recovered by 2026?", "intent": "regrowth"}
+{"q": "young forest visible in tuzla", "intent": "regrowth"}
+{"q": "Are the old quarries at Akpınar turning green again?", "intent": "regrowth"}
+{"q": "Which clearings are only temporary?", "intent": "regrowth"}
+{"q": "After the logging near Teke, did the forest service plant again?", "intent": "regrowth"}
+{"q": "How much forest does Istanbul have today?", "intent": "tree_area"}
+{"q": "How many hectares of tree cover were there in 2013?", "intent": "tree_area"}
+{"q": "forest area of sile", "intent": "tree_area"}
+{"q": "What share of Sarıyer is covered by trees?", "intent": "tree_area"}
+{"q": "Is Istanbul greener now than it was in 2013?", "intent": "tree_area"}
+{"q": "Has the total tree cover grown or shrunk overall?", "intent": "tree_area"}
+{"q": "current tree cover arnavutkoy", "intent": "tree_area"}
+{"q": "Is there any woodland left in Esenyurt?", "intent": "tree_area"}
+{"q": "how much forest remains", "intent": "tree_area"}
+{"q": "Tree cover in Beykoz, summer 2026, hectares", "intent": "tree_area"}
+{"q": "Which district has the most forest today?", "intent": "tree_area"}
+{"q": "What percentage of the province is wooded?", "intent": "tree_area"}
+{"q": "How big is Belgrad Forest at the moment?", "intent": "tree_area"}
+{"q": "Overall, is there more or less forest than in 2013?", "intent": "tree_area"}
+{"q": "Net change in forest area, please.", "intent": "tree_area"}
+{"q": "After all the cutting, how many hectares are still standing in Çatalca?", "intent": "tree_area"}
+{"q": "I'm preparing a lecture on urban ecology. What was the forest area of the province at the start and at the end of the period?", "intent": "tree_area"}
+{"q": "Not the loss, the remaining forest: how much is there in Çekmeköy?", "intent": "tree_area"}
+{"q": "total trees in pendik now", "intent": "tree_area"}
+{"q": "How wooded is Polonezköy?", "intent": "tree_area"}
+{"q": "how many tree are there in istanbul", "intent": "tree_area"}
+{"q": "What fraction of Tuzla still has trees?", "intent": "tree_area"}
+{"q": "woodland hectares, Kemerburgaz, 2020", "intent": "tree_area"}
+{"q": "Do we have more trees than thirteen years ago?", "intent": "tree_area"}
+{"q": "Extent of tree cover around Lake Terkos?", "intent": "tree_area"}
+{"q": "What's the tree canopy percentage in Kadıköy?", "intent": "tree_area"}
+{"q": "Least forested district?", "intent": "tree_area"}
+{"q": "Did the forested area of Silivri go up or down since 2013?", "intent": "tree_area"}
+{"q": "Give me the tree cover of Eyüpsultan in hectares, once for 2013 and once for 2026.", "intent": "tree_area"}
+{"q": "how green is uskudar", "intent": "tree_area"}
+{"q": "How much forest was there in 2013 where Istanbul Airport stands today?", "intent": "tree_area"}
+{"q": "How much tree cover does the map find in Ümraniye this year?", "intent": "tree_area"}
+{"q": "forest cover percent of each district", "intent": "tree_area"}
+{"q": "Does Zeytinburnu have any trees?", "intent": "tree_area"}
+{"q": "remaining forest on the asian side", "intent": "tree_area"}
+{"q": "On balance, is the province's forest expanding or contracting?", "intent": "tree_area"}
+{"q": "By 2026, how much woodland was left in Başakşehir?", "intent": "tree_area"}
+{"q": "We are comparing big cities by tree cover. What percentage should I write for Istanbul?", "intent": "tree_area"}
+{"q": "tree cover 2013 ha", "intent": "tree_area"}
+{"q": "how much of sancaktepe is forest", "intent": "tree_area"}
+{"q": "What does the tree cover of Göktürk amount to?", "intent": "tree_area"}
+{"q": "How much forest did Riva have before the cutting started?", "intent": "tree_area"}
+{"q": "Tell me the area under trees in Sultangazi.", "intent": "tree_area"}
+{"q": "Is the forest around Ömerli Reservoir larger or smaller than it used to be?", "intent": "tree_area"}
+{"q": "Are there still big forests near Durusu?", "intent": "tree_area"}
+{"q": "How large is the tree-covered part of Adalar?", "intent": "tree_area"}
+{"q": "Current size of all the woods in the province", "intent": "tree_area"}
+{"q": "Has Ağva more forest in 2026 than in 2013?", "intent": "tree_area"}
+{"q": "Am I right that almost half of Istanbul is forest?", "intent": "tree_area"}
+{"q": "forrest area in bahcekoy now", "intent": "tree_area"}
+{"q": "Can you state the total tree-covered area for 2018?", "intent": "tree_area"}
+{"q": "How many hectares of trees in Bakırköy?", "intent": "tree_area"}
+{"q": "In terms of surface, how much of Büyükçekmece is under canopy?", "intent": "tree_area"}
+{"q": "what is left of the trees in sultanbeyli", "intent": "tree_area"}
+{"q": "Over the whole period, did Hadımköy end up with more or less tree cover?", "intent": "tree_area"}
+{"q": "How much of the land on either side of the Northern Marmara Motorway is still forest?", "intent": "tree_area"}
+{"q": "Kartal tree cover in ha, 2013 and now", "intent": "tree_area"}
+{"q": "What's the forest stock of Istanbul?", "intent": "tree_area"}
+{"q": "I was told Şişli has no forest whatsoever. Is that so?", "intent": "tree_area"}
+{"q": "amount of trees at the moment in Maltepe", "intent": "tree_area"}
+{"q": "In hectares, how large is the forest that survives at Karaburun?", "intent": "tree_area"}
+{"q": "sum of tree covered land 2026 istanbul", "intent": "tree_area"}
+{"q": "Hello! How much forest is left in Pendik?", "intent": "tree_area"}
+{"q": "Is Istanbul's forest getting smaller overall?", "intent": "tree_area"}
+{"q": "Which district is the greenest?", "intent": "tree_area"}
+{"q": "What was the forest area in 2016?", "intent": "tree_area"}
+{"q": "List the total tree cover for every summer from 2013 to 2026.", "intent": "tree_area"}
+{"q": "How much of Avcılar is still green?", "intent": "tree_area"}
+{"q": "İstanbul forest now how many hectare", "intent": "tree_area"}
+{"q": "Is Rumeli Feneri still surrounded by forest?", "intent": "tree_area"}
+{"q": "total forest hectares", "intent": "tree_area"}
+{"q": "Which part of the province has the biggest remaining forest?", "intent": "tree_area"}
+{"q": "How many hectares is the grove at Validebağ?", "intent": "tree_area"}
+{"q": "Is more than half of Beykoz forest?", "intent": "tree_area"}
+{"q": "tree cover percentage basaksehir", "intent": "tree_area"}
+{"q": "How much built-up area is there in Istanbul?", "intent": "landcover"}
+{"q": "Did cropland shrink in Silivri?", "intent": "landcover"}
+{"q": "water area of lake terkos", "intent": "landcover"}
+{"q": "How many hectares are built up in Esenyurt?", "intent": "landcover"}
+{"q": "urban growth arnavutkoy 2013-2026", "intent": "landcover"}
+{"q": "How much farmland does Çatalca have?", "intent": "landcover"}
+{"q": "Has the area of mines grown near Ağaçlı?", "intent": "landcover"}
+{"q": "bare ground in tuzla", "intent": "landcover"}
+{"q": "What percentage of Pendik is concrete?", "intent": "landcover"}
+{"q": "By how many hectares did the built-up area expand since 2013?", "intent": "landcover"}
+{"q": "Is the water surface of Ömerli Reservoir smaller than before?", "intent": "landcover"}
+{"q": "Shrub and grass cover in Şile, please.", "intent": "landcover"}
+{"q": "How much agricultural land was lost in Büyükçekmece?", "intent": "landcover"}
+{"q": "What are the land cover shares in Beykoz?", "intent": "landcover"}
+{"q": "cropland 2026", "intent": "landcover"}
+{"q": "The buildings class: how much did it gain in Başakşehir?", "intent": "landcover"}
+{"q": "Are fields disappearing around Hadımköy?", "intent": "landcover"}
+{"q": "how much water is there in the province", "intent": "landcover"}
+{"q": "I study food security and need the area of cropland on the European side in 2013 and 2026.", "intent": "landcover"}
+{"q": "How much of Kadıköy is built up?", "intent": "landcover"}
+{"q": "Did grassland increase around Göktürk?", "intent": "landcover"}
+{"q": "Area of quarries and bare land in Eyüpsultan", "intent": "landcover"}
+{"q": "How many hectares of built-up land are there at Istanbul Airport?", "intent": "landcover"}
+{"q": "Which district has the largest built-up area?", "intent": "landcover"}
+{"q": "is sancaktepe getting more urban", "intent": "landcover"}
+{"q": "Where did the city grow most?", "intent": "landcover"}
+{"q": "Give the hectares for each land cover class.", "intent": "landcover"}
+{"q": "How many hectares of farmland disappeared between 2013 and 2026?", "intent": "landcover"}
+{"q": "bulit up area kartal", "intent": "landcover"}
+{"q": "Has Küçükçekmece Lake shrunk?", "intent": "landcover"}
+{"q": "How much scrubland does the map show in Ağva?", "intent": "landcover"}
+{"q": "After trees, which class covers most of the province?", "intent": "landcover"}
+{"q": "What's the extent of open pits near Kemerburgaz?", "intent": "landcover"}
+{"q": "How far did buildings spread in Çekmeköy?", "intent": "landcover"}
+{"q": "karaburun cropland hectare", "intent": "landcover"}
+{"q": "Put urban sprawl in Sultanbeyli into numbers for me.", "intent": "landcover"}
+{"q": "Not forest this time: how much arable land is there around Durusu?", "intent": "landcover"}
+{"q": "how many percent of istanbul is urban area", "intent": "landcover"}
+{"q": "Is there any agricultural land left in Avcılar?", "intent": "landcover"}
+{"q": "Did the reservoirs get bigger or smaller since 2013?", "intent": "landcover"}
+{"q": "change in shrub/grass area, whole province", "intent": "landcover"}
+{"q": "Bare soil around Yeniköy: up or down after 2014?", "intent": "landcover"}
+{"q": "Settlement area of Riva in 2026", "intent": "landcover"}
+{"q": "Is Zekeriyaköy more built up now than in 2013?", "intent": "landcover"}
+{"q": "What portion of Sarıyer is water?", "intent": "landcover"}
+{"q": "How much ground do mines take up in the north?", "intent": "landcover"}
+{"q": "We need built-up figures for Ümraniye for a zoning plan.", "intent": "landcover"}
+{"q": "size of the city footprint in 2013", "intent": "landcover"}
+{"q": "How much land do roads and houses take up in Polonezköy?", "intent": "landcover"}
+{"q": "total area of lakes and dams pls", "intent": "landcover"}
+{"q": "How many hectares of pasture or grass are there in Sultangazi?", "intent": "landcover"}
+{"q": "Is there more built-up land or more cropland in the province?", "intent": "landcover"}
+{"q": "did built area double in bahcesehir", "intent": "landcover"}
+{"q": "Land cover statistics for Maltepe", "intent": "landcover"}
+{"q": "How much of Adalar is neither trees nor buildings?", "intent": "landcover"}
+{"q": "how much bare land at the airport in 2015", "intent": "landcover"}
+{"q": "Which class grew the most between 2013 and 2026?", "intent": "landcover"}
+{"q": "How much built-up land surrounds the Yavuz Sultan Selim Bridge now?", "intent": "landcover"}
+{"q": "Farmland trend on the Asian side since 2013", "intent": "landcover"}
+{"q": "Did the Northern Marmara Motorway bring new built-up land with it?", "intent": "landcover"}
+{"q": "My thesis is on quarry restoration. How many hectares of bare ground or mines does the province have?", "intent": "landcover"}
+{"q": "Is there open grass or scrub inside Belgrad Forest, and how much?", "intent": "landcover"}
+{"q": "Hi, I need the built-up area of Bağcılar", "intent": "landcover"}
+{"q": "how much has the city grown since 2013", "intent": "landcover"}
+{"q": "Is the city still spreading outwards?", "intent": "landcover"}
+{"q": "How has cropland changed over the years?", "intent": "landcover"}
+{"q": "Which district still has the most farmland?", "intent": "landcover"}
+{"q": "lake surface in hectares, 2013 vs 2026", "intent": "landcover"}
+{"q": "What share do water, crops and buildings each have?", "intent": "landcover"}
+{"q": "meadow area in yalikoy", "intent": "landcover"}
+{"q": "Built-up area of Selimpaşa, then and now, in hectares", "intent": "landcover"}
+{"q": "How large is the water surface behind the Sazlıdere dam?", "intent": "landcover"}
+{"q": "Compare tree loss in Şile and Çatalca.", "intent": "compare_places"}
+{"q": "Who lost more, Beykoz or Sarıyer?", "intent": "compare_places"}
+{"q": "arnavutkoy vs eyupsultan", "intent": "compare_places"}
+{"q": "Pendik or Tuzla, where was the loss bigger?", "intent": "compare_places"}
+{"q": "Is the loss in Riva larger than in Ağva?", "intent": "compare_places"}
+{"q": "Put Çekmeköy and Sancaktepe next to each other for forest loss.", "intent": "compare_places"}
+{"q": "difference between silivri and catalca loss", "intent": "compare_places"}
+{"q": "How does Göktürk compare with Kemerburgaz?", "intent": "compare_places"}
+{"q": "Did Başakşehir lose more trees than Esenyurt did?", "intent": "compare_places"}
+{"q": "Which of these two was hit harder: Ümraniye or Ataşehir?", "intent": "compare_places"}
+{"q": "I'm weighing two field sites, Durusu and Karaburun. Which one lost more woodland?", "intent": "compare_places"}
+{"q": "beykoz sile compare", "intent": "compare_places"}
+{"q": "European side versus Asian side: where is the damage to the forest greater?", "intent": "compare_places"}
+{"q": "Contrast Kartal with Maltepe in terms of tree loss.", "intent": "compare_places"}
+{"q": "Loss at the airport against loss along the Northern Marmara Motorway?", "intent": "compare_places"}
+{"q": "Does Sultanbeyli have a higher loss rate than Sultangazi?", "intent": "compare_places"}
+{"q": "How much more did Arnavutköy lose than Başakşehir?", "intent": "compare_places"}
+{"q": "Between Polonezköy and Zekeriyaköy, which one held on to more of its trees?", "intent": "compare_places"}
+{"q": "Are the losses in Büyükçekmece and Silivri about the same?", "intent": "compare_places"}
+{"q": "compare kadikoy with uskudar pls", "intent": "compare_places"}
+{"q": "People say Eyüpsultan lost twice as much as Sarıyer. True?", "intent": "compare_places"}
+{"q": "Give me Pendik and Çatalca side by side, hectares and percent.", "intent": "compare_places"}
+{"q": "which is worse sile or cekmekoy", "intent": "compare_places"}
+{"q": "Tuzla and Kartal, loss comparison", "intent": "compare_places"}
+{"q": "Please compare the two airports, Sabiha Gökçen and Istanbul Airport, by trees lost around them.", "intent": "compare_places"}
+{"q": "Did Belgrad Forest lose less than Aydos Forest?", "intent": "compare_places"}
+{"q": "For a two-district case study, how big was the tree loss in Çekmeköy relative to Beykoz?", "intent": "compare_places"}
+{"q": "what is difference of loss between Bakirkoy and Avcilar", "intent": "compare_places"}
+{"q": "Who comes off worse, Maltepe or Pendik?", "intent": "compare_places"}
+{"q": "Compare the surroundings of Ömerli Reservoir with those of Lake Terkos.", "intent": "compare_places"}
+{"q": "Is Ağaçlı worse than Yeniköy?", "intent": "compare_places"}
+{"q": "sancaktepe lost more than sultanbeyli right", "intent": "compare_places"}
+{"q": "ratio of loss, Arnavutköy to Çatalca", "intent": "compare_places"}
+{"q": "How do the losses of Fatih and Beyoğlu differ?", "intent": "compare_places"}
+{"q": "Set Hadımköy against Göktürk: which lost the larger share?", "intent": "compare_places"}
+{"q": "Of the two villages, Riva and Polonezköy, where did more forest go?", "intent": "compare_places"}
+{"q": "Do Şişli and Beşiktaş have similar losses?", "intent": "compare_places"}
+{"q": "sariyer more loss then sile?", "intent": "compare_places"}
+{"q": "In 2016, was the loss larger in Eyüpsultan or in Arnavutköy?", "intent": "compare_places"}
+{"q": "Esenyurt compared to Beylikdüzü, tree loss", "intent": "compare_places"}
+{"q": "Head to head: Ataşehir against Kadıköy on lost trees", "intent": "compare_places"}
+{"q": "My professor claims Silivri suffered less than Çatalca. Can you check that?", "intent": "compare_places"}
+{"q": "Tell me whether Gaziosmanpaşa or Bayrampaşa lost more green.", "intent": "compare_places"}
+{"q": "What's the gap between Şile and Pendik in hectares lost?", "intent": "compare_places"}
+{"q": "Tree loss in Kemerburgaz and Bahçeköy: similar or very different?", "intent": "compare_places"}
+{"q": "Comparing Adalar and Kadıköy, who has lost a bigger share of trees?", "intent": "compare_places"}
+{"q": "which lost more tree, umraniye or cekmekoy", "intent": "compare_places"}
+{"q": "Could you check Durusu and Yassıören for me and say where the loss was greater?", "intent": "compare_places"}
+{"q": "How do the bridge area and the airport area stack up against each other in loss?", "intent": "compare_places"}
+{"q": "Küçükçekmece vs Büyükçekmece forest loss", "intent": "compare_places"}
+{"q": "Is it fair to say that Tuzla lost more than Pendik in percent but less in hectares?", "intent": "compare_places"}
+{"q": "Loss in Başakşehir and in Sultangazi, compared", "intent": "compare_places"}
+{"q": "Would you say the forests of Beykoz fared better than those of Eyüpsultan?", "intent": "compare_places"}
+{"q": "Zeytinburnu or Güngören: who lost fewer trees?", "intent": "compare_places"}
+{"q": "Bağcılar and Esenler, which is worse off for tree loss?", "intent": "compare_places"}
+{"q": "I grew up in Sarıyer and now live in Çekmeköy. Which of the two lost more trees?", "intent": "compare_places"}
+{"q": "kagithane vs sisli tree loss", "intent": "compare_places"}
+{"q": "comparision of sile with silivri", "intent": "compare_places"}
+{"q": "No full ranking, just these two: Ataşehir and Sancaktepe.", "intent": "compare_places"}
+{"q": "Do the two sides of the Bosphorus differ much in tree loss?", "intent": "compare_places"}
+{"q": "Not two years, two places: Riva against Karaburun, tree loss.", "intent": "compare_places"}
+{"q": "tuzla catalca which one lost bigger area", "intent": "compare_places"}
+{"q": "Hello, can you compare Esenler and Bayrampaşa for tree loss?", "intent": "compare_places"}
+{"q": "loss of kartal is bigger or loss of pendik", "intent": "compare_places"}
+{"q": "Which of the two dams lost more forest around it, Alibeyköy or Elmalı?", "intent": "compare_places"}
+{"q": "garipce poyrazkoy loss difference", "intent": "compare_places"}
+{"q": "Is Binkılıç better off than Danamandıra when it comes to lost trees?", "intent": "compare_places"}
+{"q": "Are Büyükada and Heybeliada equally affected by tree loss?", "intent": "compare_places"}
+{"q": "Compare 2013 and 2026.", "intent": "compare_years"}
+{"q": "before and after the airport", "intent": "compare_years"}
+{"q": "Show me 2014 next to 2020.", "intent": "compare_years"}
+{"q": "Can I see two summers side by side?", "intent": "compare_years"}
+{"q": "2013 vs 2026", "intent": "compare_years"}
+{"q": "swipe between 2015 and 2019", "intent": "compare_years"}
+{"q": "What changed on the map between 2016 and 2024? Let me see both.", "intent": "compare_years"}
+{"q": "Put summer 2018 on the left and summer 2025 on the right.", "intent": "compare_years"}
+{"q": "before after arnavutkoy", "intent": "compare_years"}
+{"q": "I'd like to see how Göktürk looked in 2013 and how it looks now.", "intent": "compare_years"}
+{"q": "Split the screen between 2017 and 2023.", "intent": "compare_years"}
+{"q": "Open the slider with 2013 and 2022.", "intent": "compare_years"}
+{"q": "Is there a before-and-after view for the Yavuz Sultan Selim Bridge?", "intent": "compare_years"}
+{"q": "old and new satellite image of Riva", "intent": "compare_years"}
+{"q": "How did the coast at Karaburun look before the building works, and how after?", "intent": "compare_years"}
+{"q": "Let me drag between the first and the last summer.", "intent": "compare_years"}
+{"q": "sile 2013 2026 compare picture", "intent": "compare_years"}
+{"q": "For my presentation I need a then-and-now view of Lake Terkos.", "intent": "compare_years"}
+{"q": "Contrast the map of 2014 with that of 2016.", "intent": "compare_years"}
+{"q": "Show the difference between summer 2019 and summer 2021 around Kemerburgaz.", "intent": "compare_years"}
+{"q": "first year vs last year", "intent": "compare_years"}
+{"q": "Take 2015 and 2025 and set them against each other.", "intent": "compare_years"}
+{"q": "compare 2013 with today in cekmekoy", "intent": "compare_years"}
+{"q": "can we see both years in same time, 2013 and 2020", "intent": "compare_years"}
+{"q": "I want to look at Başakşehir in two different years at once.", "intent": "compare_years"}
+{"q": "before/after motorway", "intent": "compare_years"}
+{"q": "Two dates please: 2016 and 2026, Eyüpsultan.", "intent": "compare_years"}
+{"q": "Can you place the 2013 image beside the 2018 one?", "intent": "compare_years"}
+{"q": "What did Tuzla look like ten years ago compared to now?", "intent": "compare_years"}
+{"q": "swipe map catalca 2014 2024", "intent": "compare_years"}
+{"q": "Switch on the comparison of 2020 and 2026.", "intent": "compare_years"}
+{"q": "View the airport site pre- and post-construction.", "intent": "compare_years"}
+{"q": "Pendik then and now", "intent": "compare_years"}
+{"q": "Show both: the woods of Ağaçlı in 2013 and in 2017.", "intent": "compare_years"}
+{"q": "Visually, how different is 2026 from 2013?", "intent": "compare_years"}
+{"q": "Slide from 2013 to 2026 over Belgrad Forest.", "intent": "compare_years"}
+{"q": "compair 2015 and 2016", "intent": "compare_years"}
+{"q": "Let's look at Silivri in 2013 and again in 2026.", "intent": "compare_years"}
+{"q": "I teach a class on change detection and want the students to see one place in two summers. How about Ağva in 2014 and 2022?", "intent": "compare_years"}
+{"q": "Side-by-side images of Ömerli Reservoir, earliest and latest", "intent": "compare_years"}
+{"q": "How has the view over Beykoz changed from 2017 to 2025?", "intent": "compare_years"}
+{"q": "Lay 2013 and 2026 over each other for Polonezköy so I can flip between them.", "intent": "compare_years"}
+{"q": "A/B view: 2018 and 2019", "intent": "compare_years"}
+{"q": "Compare the years, not the districts: 2014 against 2021.", "intent": "compare_years"}
+{"q": "make a before-after of durusu", "intent": "compare_years"}
+{"q": "Comparison view for 2013/2023 in Sancaktepe", "intent": "compare_years"}
+{"q": "Can I check the change in Zekeriyaköy with my own eyes, 2013 against 2026?", "intent": "compare_years"}
+{"q": "left side 2013 right side 2019", "intent": "compare_years"}
+{"q": "pls show summer 2013 and summer 2026 together", "intent": "compare_years"}
+{"q": "Sarıyer before the bridge and after the bridge, on the map", "intent": "compare_years"}
+{"q": "How does the 2022 picture differ from the 2016 picture?", "intent": "compare_years"}
+{"q": "Put 2014 and 2015 next to each other so that I can spot the new road.", "intent": "compare_years"}
+{"q": "Display Yeniköy in 2013 and 2015 in the swipe tool.", "intent": "compare_years"}
+{"q": "i want see difference 2013 and 2026 on map", "intent": "compare_years"}
+{"q": "Show the old Esenyurt against the present one.", "intent": "compare_years"}
+{"q": "Could I have last summer and the first summer on one screen?", "intent": "compare_years"}
+{"q": "Maltepe, 2020 and 2024, both images", "intent": "compare_years"}
+{"q": "toggle 2013/2014", "intent": "compare_years"}
+{"q": "The landscape around Sabiha Gökçen in 2013 compared with 2026", "intent": "compare_years"}
+{"q": "Half the screen 2013, half the screen 2024, centred on Sultanbeyli", "intent": "compare_years"}
+{"q": "Was Ümraniye already this grey in 2013? Show me then and today.", "intent": "compare_years"}
+{"q": "kartal old vs new photo", "intent": "compare_years"}
+{"q": "Good evening, could you show 2013 and 2026 together for Büyükçekmece?", "intent": "compare_years"}
+{"q": "I don't need figures for Hadımköy, I just want to see 2015 and 2020 in one view.", "intent": "compare_years"}
+{"q": "I want two maps on screen, one from 2016 and one from 2022.", "intent": "compare_years"}
+{"q": "What is different between 2013 and 2026 around Kilyos?", "intent": "compare_years"}
+{"q": "2014 & 2026 both", "intent": "compare_years"}
+{"q": "Flick back and forth between 2019 and 2025 for Selimpaşa.", "intent": "compare_years"}
+{"q": "Can you do a before/after of the Akpınar mines for my students?", "intent": "compare_years"}
+{"q": "Show me Şile", "intent": "show_place"}
+{"q": "go to beykoz", "intent": "show_place"}
+{"q": "Zoom in on Istanbul Airport", "intent": "show_place"}
+{"q": "arnavutkoy", "intent": "show_place"}
+{"q": "Where is Polonezköy?", "intent": "show_place"}
+{"q": "Take me to Lake Terkos.", "intent": "show_place"}
+{"q": "Can you centre the map on Kadıköy?", "intent": "show_place"}
+{"q": "Belgrad Forest", "intent": "show_place"}
+{"q": "I want to look at Riva", "intent": "show_place"}
+{"q": "find agacli on the map", "intent": "show_place"}
+{"q": "Fly to Silivri, please.", "intent": "show_place"}
+{"q": "Çekmeköy, please", "intent": "show_place"}
+{"q": "Let's have a look at Göktürk.", "intent": "show_place"}
+{"q": "Move to the Northern Marmara Motorway", "intent": "show_place"}
+{"q": "open pendik", "intent": "show_place"}
+{"q": "Where can I find the Yavuz Sultan Selim Bridge?", "intent": "show_place"}
+{"q": "Bring up Ömerli Reservoir.", "intent": "show_place"}
+{"q": "sariyer on map", "intent": "show_place"}
+{"q": "My grandmother was born in Karaburun. Can you show me where it is?", "intent": "show_place"}
+{"q": "zoom catalca", "intent": "show_place"}
+{"q": "Jump to Tuzla", "intent": "show_place"}
+{"q": "Could we go over to the Asian side, to Ağva?", "intent": "show_place"}
+{"q": "Can you help me find Durusu?", "intent": "show_place"}
+{"q": "Kemerburgaz", "intent": "show_place"}
+{"q": "Navigate to Başakşehir.", "intent": "show_place"}
+{"q": "Pan over to Eyüpsultan.", "intent": "show_place"}
+{"q": "Esenyurt map", "intent": "show_place"}
+{"q": "Put Maltepe in the middle of the screen.", "intent": "show_place"}
+{"q": "show the airport", "intent": "show_place"}
+{"q": "I can't find Sultanbeyli. Where is it on here?", "intent": "show_place"}
+{"q": "Bakırköy", "intent": "show_place"}
+{"q": "Let me see Büyükçekmece.", "intent": "show_place"}
+{"q": "Get me to Hadımköy", "intent": "show_place"}
+{"q": "closer to Ümraniye please", "intent": "show_place"}
+{"q": "Display the district of Sancaktepe.", "intent": "show_place"}
+{"q": "how do i get to zekeriyakoy on this map", "intent": "show_place"}
+{"q": "focus on Adalar", "intent": "show_place"}
+{"q": "Beşiktaş!", "intent": "show_place"}
+{"q": "Which one is Sultangazi? Can you highlight it?", "intent": "show_place"}
+{"q": "I'd like to see the shore at Yeniköy.", "intent": "show_place"}
+{"q": "view fatih", "intent": "show_place"}
+{"q": "Point the map at Kartal.", "intent": "show_place"}
+{"q": "shw me atasehir", "intent": "show_place"}
+{"q": "The area around Sabiha Gökçen, please.", "intent": "show_place"}
+{"q": "Search: Gümüşdere", "intent": "show_place"}
+{"q": "Scroll up to the Black Sea coast at Kilyos.", "intent": "show_place"}
+{"q": "No numbers, just show me Şişli.", "intent": "show_place"}
+{"q": "uskudar", "intent": "show_place"}
+{"q": "Zoom out to the whole province.", "intent": "show_place"}
+{"q": "Is Bahçeköy on your map? Show it.", "intent": "show_place"}
+{"q": "We are planning a field trip to Aydos Forest. Could you move the map there?", "intent": "show_place"}
+{"q": "where is gaziosmanpasa", "intent": "show_place"}
+{"q": "Open the map at Avcılar.", "intent": "show_place"}
+{"q": "Küçükçekmece Lake on the screen, please", "intent": "show_place"}
+{"q": "take us to beylikduzu", "intent": "show_place"}
+{"q": "Zoom to the old mines near Akpınar.", "intent": "show_place"}
+{"q": "i want go to kagithane", "intent": "show_place"}
+{"q": "Bring me closer to the runways of the new airport.", "intent": "show_place"}
+{"q": "Could you pull up the village of Binkılıç?", "intent": "show_place"}
+{"q": "Go back to Beyoğlu.", "intent": "show_place"}
+{"q": "Show me the location of Alemdağ.", "intent": "show_place"}
+{"q": "Bayrampaşa district", "intent": "show_place"}
+{"q": "Before I ask anything else, please move the map to Esenler.", "intent": "show_place"}
+{"q": "Center on Güngören", "intent": "show_place"}
+{"q": "Show Zeytinburnu on the map", "intent": "show_place"}
+{"q": "terkos lake", "intent": "show_place"}
+{"q": "Bağcılar", "intent": "show_place"}
+{"q": "bahcelievler pls", "intent": "show_place"}
+{"q": "Rumeli Feneri, where is that?", "intent": "show_place"}
+{"q": "I live in Küçükçekmece and want to see my district.", "intent": "show_place"}
+{"q": "make a zoom to selimpasa", "intent": "show_place"}
+{"q": "Forget the statistics for now and fly me over Belgrad Forest.", "intent": "show_place"}
+{"q": "locate Mahmutşevketpaşa", "intent": "show_place"}
+{"q": "Hi, can we start with Silivri on the map?", "intent": "show_place"}
+{"q": "third bridge pls", "intent": "show_place"}
+{"q": "Zoom in on the forest around the Alibeyköy dam.", "intent": "show_place"}
+{"q": "I'd like a closer look at Tayakadın.", "intent": "show_place"}
+{"q": "Let's go see the Atatürk Arboretum on the map.", "intent": "show_place"}
+{"q": "Show the satellite image.", "intent": "show_layer"}
+{"q": "switch to land cover", "intent": "show_layer"}
+{"q": "Turn on the Hansen layer", "intent": "show_layer"}
+{"q": "loss year layer", "intent": "show_layer"}
+{"q": "Can I see the satellite view?", "intent": "show_layer"}
+{"q": "Change the background to satellite.", "intent": "show_layer"}
+{"q": "Turn off the loss years and give me the satellite image instead.", "intent": "show_layer"}
+{"q": "I want the land cover map, not the photo.", "intent": "show_layer"}
+{"q": "hansen layer on", "intent": "show_layer"}
+{"q": "Put the classified map on.", "intent": "show_layer"}
+{"q": "Show losses coloured by year.", "intent": "show_layer"}
+{"q": "open landcover map", "intent": "show_layer"}
+{"q": "Go back to the satellite layer.", "intent": "show_layer"}
+{"q": "Display Hansen forest loss on the map.", "intent": "show_layer"}
+{"q": "Which layer has the loss years? Open that one.", "intent": "show_layer"}
+{"q": "Let me see the map with the classes.", "intent": "show_layer"}
+{"q": "satellite", "intent": "show_layer"}
+{"q": "land cover", "intent": "show_layer"}
+{"q": "show hansen", "intent": "show_layer"}
+{"q": "Give me the real photo from space.", "intent": "show_layer"}
+{"q": "Switch the view to year of loss.", "intent": "show_layer"}
+{"q": "Could you overlay the Hansen data so I can look at it?", "intent": "show_layer"}
+{"q": "Activate the satellite picture, the colours are confusing me.", "intent": "show_layer"}
+{"q": "change layer to loss yr", "intent": "show_layer"}
+{"q": "I'd rather look at the raw satellite image than at the coloured classes.", "intent": "show_layer"}
+{"q": "Toggle the land cover layer.", "intent": "show_layer"}
+{"q": "Swap to the Hansen map.", "intent": "show_layer"}
+{"q": "next layer please", "intent": "show_layer"}
+{"q": "bring up the loss-year map", "intent": "show_layer"}
+{"q": "Set the map to land cover mode.", "intent": "show_layer"}
+{"q": "Please load the layer that shows when each patch was lost.", "intent": "show_layer"}
+{"q": "Let me view the global forest loss product on this map.", "intent": "show_layer"}
+{"q": "Make the satellite image visible.", "intent": "show_layer"}
+{"q": "Use land cover as the base.", "intent": "show_layer"}
+{"q": "Show the land cover layer over Çatalca.", "intent": "show_layer"}
+{"q": "Switch Beykoz to satellite view.", "intent": "show_layer"}
+{"q": "For my slides I need the loss-year layer with nothing else on it.", "intent": "show_layer"}
+{"q": "can you open the hansen one", "intent": "show_layer"}
+{"q": "I prefer the view with trees, water and buildings in different colours.", "intent": "show_layer"}
+{"q": "remove land cover, show satelite", "intent": "show_layer"}
+{"q": "How about the loss map? Put it on.", "intent": "show_layer"}
+{"q": "Flip to satellite.", "intent": "show_layer"}
+{"q": "We'd like to see the land cover classes around the airport, so turn that layer on please.", "intent": "show_layer"}
+{"q": "Where's the deforestation layer? Switch it on.", "intent": "show_layer"}
+{"q": "layers: hansen", "intent": "show_layer"}
+{"q": "give me land cover colors", "intent": "show_layer"}
+{"q": "Select loss year.", "intent": "show_layer"}
+{"q": "i want to see satelite picture not map", "intent": "show_layer"}
+{"q": "Go from satellite to land cover.", "intent": "show_layer"}
+{"q": "Could the map show me the loss years instead of the land cover?", "intent": "show_layer"}
+{"q": "Enable Hansen's layer over Riva.", "intent": "show_layer"}
+{"q": "landcover view", "intent": "show_layer"}
+{"q": "Take away the classification and leave only the satellite image.", "intent": "show_layer"}
+{"q": "Render the year-of-loss layer for Silivri.", "intent": "show_layer"}
+{"q": "turn hansen on for sile", "intent": "show_layer"}
+{"q": "Turn the loss layer back on.", "intent": "show_layer"}
+{"q": "Let's have the land cover back.", "intent": "show_layer"}
+{"q": "put satelite layer for kemerburgaz pls", "intent": "show_layer"}
+{"q": "Is there a satellite layer? Turn it on.", "intent": "show_layer"}
+{"q": "Add the independent loss product as a layer.", "intent": "show_layer"}
+{"q": "view: loss by year", "intent": "show_layer"}
+{"q": "I'm already at Arnavutköy on the map, now colour it by land cover.", "intent": "show_layer"}
+{"q": "Uncheck everything except Hansen.", "intent": "show_layer"}
+{"q": "Don't tell me the year, just put the loss-year colours on the map.", "intent": "show_layer"}
+{"q": "basemap satellite", "intent": "show_layer"}
+{"q": "Would you mind switching from Hansen to your own loss layer?", "intent": "show_layer"}
+{"q": "hi, satellite view please", "intent": "show_layer"}
+{"q": "I want to look at Hansen's map instead of yours.", "intent": "show_layer"}
+{"q": "Let the Hansen losses appear on top.", "intent": "show_layer"}
+{"q": "classes map pls", "intent": "show_layer"}
+{"q": "No analysis please, only the plain satellite photo.", "intent": "show_layer"}
+{"q": "View Teke in land cover colours, not as a photo.", "intent": "show_layer"}
+{"q": "Show 2018", "intent": "show_year"}
+{"q": "2016", "intent": "show_year"}
+{"q": "What did Istanbul look like in 2014?", "intent": "show_year"}
+{"q": "go to summer 2020", "intent": "show_year"}
+{"q": "Take me back to 2013.", "intent": "show_year"}
+{"q": "Set the year to 2022.", "intent": "show_year"}
+{"q": "2019 image", "intent": "show_year"}
+{"q": "I want to see the summer of 2015.", "intent": "show_year"}
+{"q": "Open the map for 2024", "intent": "show_year"}
+{"q": "summer 2017 please", "intent": "show_year"}
+{"q": "how did gokturk look in 2013", "intent": "show_year"}
+{"q": "Move the time slider to 2021.", "intent": "show_year"}
+{"q": "show me beykoz in 2019", "intent": "show_year"}
+{"q": "The land around the airport as it was in 2016, please.", "intent": "show_year"}
+{"q": "year 2023", "intent": "show_year"}
+{"q": "Load 2025.", "intent": "show_year"}
+{"q": "What was Arnavutköy like in summer 2014? Show me the picture.", "intent": "show_year"}
+{"q": "Can we jump to the summer of 2018?", "intent": "show_year"}
+{"q": "Show the most recent summer.", "intent": "show_year"}
+{"q": "The oldest image you have, please.", "intent": "show_year"}
+{"q": "Display the picture from 2020.", "intent": "show_year"}
+{"q": "sile summer 2022 image", "intent": "show_year"}
+{"q": "I was a student here in 2016 and would love to see how the city looked that summer.", "intent": "show_year"}
+{"q": "change year 2015", "intent": "show_year"}
+{"q": "Only 2026, no comparison.", "intent": "show_year"}
+{"q": "Give me the view of Tuzla as of 2017.", "intent": "show_year"}
+{"q": "Put the map on 2014.", "intent": "show_year"}
+{"q": "Switch to 2023, please.", "intent": "show_year"}
+{"q": "Pendik as it was in 2021", "intent": "show_year"}
+{"q": "Wind the clock back to 2013.", "intent": "show_year"}
+{"q": "let me see twenty eighteen", "intent": "show_year"}
+{"q": "This is the wrong summer, I need 2019.", "intent": "show_year"}
+{"q": "Could you bring up the 2017 image of Lake Terkos?", "intent": "show_year"}
+{"q": "how looks istanbul at 2020", "intent": "show_year"}
+{"q": "Roll the map forward to 2025.", "intent": "show_year"}
+{"q": "The 2013 picture of Çatalca?", "intent": "show_year"}
+{"q": "view 2024", "intent": "show_year"}
+{"q": "In my thesis I describe the situation in summer 2018, so please put that year on the map.", "intent": "show_year"}
+{"q": "Riva in the summer of 2015, just that one", "intent": "show_year"}
+{"q": "Show me last summer.", "intent": "show_year"}
+{"q": "2014 map", "intent": "show_year"}
+{"q": "go 2016", "intent": "show_year"}
+{"q": "Please select 2021 as the year.", "intent": "show_year"}
+{"q": "I'd like to view Kemerburgaz the way it was in 2014.", "intent": "show_year"}
+{"q": "Jump ahead to 2026.", "intent": "show_year"}
+{"q": "Summer 2013 over Sancaktepe", "intent": "show_year"}
+{"q": "What could you see at Yeniköy in 2015?", "intent": "show_year"}
+{"q": "shwo 2020", "intent": "show_year"}
+{"q": "Can I see Belgrad Forest as of summer 2023?", "intent": "show_year"}
+{"q": "Stay on this area but change the year to 2017.", "intent": "show_year"}
+{"q": "Now show 2022.", "intent": "show_year"}
+{"q": "Turn the map to the summer the bridge opened, 2016.", "intent": "show_year"}
+{"q": "Silivri 2018 picture", "intent": "show_year"}
+{"q": "What did the Ömerli shoreline look like in 2021?", "intent": "show_year"}
+{"q": "one year only: 2015", "intent": "show_year"}
+{"q": "Start from the beginning, 2013.", "intent": "show_year"}
+{"q": "display year 2019", "intent": "show_year"}
+{"q": "i need see 2024 summer", "intent": "show_year"}
+{"q": "Could you show how things looked in Başakşehir in 2016?", "intent": "show_year"}
+{"q": "Time travel to 2014, please!", "intent": "show_year"}
+{"q": "The 2026 scene, please", "intent": "show_year"}
+{"q": "2021", "intent": "show_year"}
+{"q": "Not the loss of 2019, the image of 2019.", "intent": "show_year"}
+{"q": "Let me see Eyüpsultan during the pandemic summer of 2020.", "intent": "show_year"}
+{"q": "esenyurt 2022 photo", "intent": "show_year"}
+{"q": "Thanks, now 2025 please", "intent": "show_year"}
+{"q": "I want the map from 2013, before anything was cut.", "intent": "show_year"}
+{"q": "summer 2023 photo of kilyos", "intent": "show_year"}
+{"q": "Let the map show summer 2024 for Kartal.", "intent": "show_year"}
+{"q": "Back to 2016 please, I went too far.", "intent": "show_year"}
+{"q": "What happened here?", "intent": "point_info"}
+{"q": "What is this spot?", "intent": "point_info"}
+{"q": "When did this place lose its trees?", "intent": "point_info"}
+{"q": "tell me about the point i clicked", "intent": "point_info"}
+{"q": "history of this pixel", "intent": "point_info"}
+{"q": "What was here in 2013?", "intent": "point_info"}
+{"q": "Was there forest at this location?", "intent": "point_info"}
+{"q": "Why is this spot marked?", "intent": "point_info"}
+{"q": "here?", "intent": "point_info"}
+{"q": "did this point changed", "intent": "point_info"}
+{"q": "What does the map say for the place I just tapped?", "intent": "point_info"}
+{"q": "i clicked on the map, what does it say about this place", "intent": "point_info"}
+{"q": "Explain this patch.", "intent": "point_info"}
+{"q": "Is this bit still forest?", "intent": "point_info"}
+{"q": "What's the land cover right here?", "intent": "point_info"}
+{"q": "Which year was this one cut?", "intent": "point_info"}
+{"q": "this point info", "intent": "point_info"}
+{"q": "The dot I put near the airport: what happened there?", "intent": "point_info"}
+{"q": "Read me the history of the selected point.", "intent": "point_info"}
+{"q": "What am I looking at here?", "intent": "point_info"}
+{"q": "My house is right where I clicked. Were there trees before?", "intent": "point_info"}
+{"q": "was it cut here", "intent": "point_info"}
+{"q": "Could you describe the changes at the marker?", "intent": "point_info"}
+{"q": "what about this one", "intent": "point_info"}
+{"q": "At the spot I selected, has the forest come back?", "intent": "point_info"}
+{"q": "info for selected location pls", "intent": "point_info"}
+{"q": "What did this patch turn into?", "intent": "point_info"}
+{"q": "I clicked just south of Lake Terkos. What was that place in 2013 and what is it now?", "intent": "point_info"}
+{"q": "How has this parcel changed over the years?", "intent": "point_info"}
+{"q": "Did anything happen at this exact spot?", "intent": "point_info"}
+{"q": "Year of loss at this point?", "intent": "point_info"}
+{"q": "Why did the trees disappear at this spot?", "intent": "point_info"}
+{"q": "What do you know about this location?", "intent": "point_info"}
+{"q": "whats here", "intent": "point_info"}
+{"q": "The place under my cursor, was it ever forest?", "intent": "point_info"}
+{"q": "Give me the details of the point on the map.", "intent": "point_info"}
+{"q": "This field in Silivri that I tapped, was it woodland before?", "intent": "point_info"}
+{"q": "When I click here it says loss. What was it before?", "intent": "point_info"}
+{"q": "Tell me the story of this corner.", "intent": "point_info"}
+{"q": "is this place lost or not", "intent": "point_info"}
+{"q": "In which year did this pixel stop being trees?", "intent": "point_info"}
+{"q": "Is the spot I picked in Şile a permanent loss?", "intent": "point_info"}
+{"q": "what class this pixel", "intent": "point_info"}
+{"q": "and this point?", "intent": "point_info"}
+{"q": "check this spot", "intent": "point_info"}
+{"q": "Right here, forest or not?", "intent": "point_info"}
+{"q": "Look at the coordinates I selected and say what changed.", "intent": "point_info"}
+{"q": "I own the land I just clicked on near Riva. According to the map, what has happened to it since 2013?", "intent": "point_info"}
+{"q": "what hapened in this point", "intent": "point_info"}
+{"q": "What has this hillside gone through since 2013?", "intent": "point_info"}
+{"q": "Can you read out the record of the pixel I touched?", "intent": "point_info"}
+{"q": "The clearing I clicked on near Kemerburgaz: what year?", "intent": "point_info"}
+{"q": "Was this a mine or a forest?", "intent": "point_info"}
+{"q": "What used to be at this point before the buildings?", "intent": "point_info"}
+{"q": "this area what is it", "intent": "point_info"}
+{"q": "Details on my selection, please", "intent": "point_info"}
+{"q": "I just tapped a place by Ömerli. What does its timeline say?", "intent": "point_info"}
+{"q": "So what's the deal with this spot?", "intent": "point_info"}
+{"q": "Show the yearly classes for this location.", "intent": "point_info"}
+{"q": "Hello, I clicked on a place in Pendik. What was it before?", "intent": "point_info"}
+{"q": "here was forest?", "intent": "point_info"}
+{"q": "I've selected a point in Arnavutköy that looks odd to me. Can you tell me its history?", "intent": "point_info"}
+{"q": "What happened to the plot I've got selected?", "intent": "point_info"}
+{"q": "Did they cut trees right at my pin?", "intent": "point_info"}
+{"q": "How many times has this pixel changed class?", "intent": "point_info"}
+{"q": "Was the land at my marker in Çatalca ever a field?", "intent": "point_info"}
+{"q": "What is this thing I clicked on?", "intent": "point_info"}
+{"q": "this point when was cut", "intent": "point_info"}
+{"q": "I dropped a pin at Garipçe. Tell me what changed there.", "intent": "point_info"}
+{"q": "Is this a field now or still trees?", "intent": "point_info"}
+{"q": "What is Hansen?", "intent": "hansen"}
+{"q": "How well does this map agree with Hansen?", "intent": "hansen"}
+{"q": "Do your losses match the Hansen data?", "intent": "hansen"}
+{"q": "hansen agreement", "intent": "hansen"}
+{"q": "Who is Hansen and why is that name on the map?", "intent": "hansen"}
+{"q": "What does the Hansen layer show?", "intent": "hansen"}
+{"q": "Why are your numbers different from Hansen's?", "intent": "hansen"}
+{"q": "hansen vs your map", "intent": "hansen"}
+{"q": "Explain the Hansen product.", "intent": "hansen"}
+{"q": "What percentage of your loss pixels are also in Hansen?", "intent": "hansen"}
+{"q": "Is Hansen's total for Istanbul higher or lower than yours?", "intent": "hansen"}
+{"q": "How is the Global Forest Change dataset related to this map?", "intent": "hansen"}
+{"q": "difference hansen and this map", "intent": "hansen"}
+{"q": "Does Hansen also see the loss in Arnavutköy?", "intent": "hansen"}
+{"q": "How much loss does Hansen report for Şile?", "intent": "hansen"}
+{"q": "Is the overlap with Hansen good?", "intent": "hansen"}
+{"q": "I know the Hansen maps from Global Forest Watch. How do yours compare to them?", "intent": "hansen"}
+{"q": "Where does the Hansen data come from?", "intent": "hansen"}
+{"q": "In which places do the two loss products disagree?", "intent": "hansen"}
+{"q": "Where does your map find loss that Hansen misses?", "intent": "hansen"}
+{"q": "what means hansen", "intent": "hansen"}
+{"q": "Did you check your results against Hansen?", "intent": "hansen"}
+{"q": "Which resolution does the Hansen data have?", "intent": "hansen"}
+{"q": "hansen until which year", "intent": "hansen"}
+{"q": "For the airport area, do you and Hansen tell the same story?", "intent": "hansen"}
+{"q": "Hansen definition of forest loss", "intent": "hansen"}
+{"q": "Is Hansen independent of your own model?", "intent": "hansen"}
+{"q": "Can you tell me what the independent global product is?", "intent": "hansen"}
+{"q": "how close to hansen", "intent": "hansen"}
+{"q": "Both maps show a loss in Beykoz. Do they agree on the year?", "intent": "hansen"}
+{"q": "Why include Hansen at all?", "intent": "hansen"}
+{"q": "agreement rate with the global forest loss product", "intent": "hansen"}
+{"q": "My supervisor asks whether your loss years coincide with Hansen's. Do they?", "intent": "hansen"}
+{"q": "who made hansen data", "intent": "hansen"}
+{"q": "The University of Maryland forest data, is that what you compare with?", "intent": "hansen"}
+{"q": "Does Hansen count plantations as forest?", "intent": "hansen"}
+{"q": "How many hectares does Hansen have for the whole province?", "intent": "hansen"}
+{"q": "The Hansen layer looks different around Çatalca. Why is that?", "intent": "hansen"}
+{"q": "Compare your result with Hansen's.", "intent": "hansen"}
+{"q": "Hansen product explained in one sentence, please", "intent": "hansen"}
+{"q": "Do you find more loss than Hansen or less?", "intent": "hansen"}
+{"q": "Is there a correlation between your district totals and Hansen's?", "intent": "hansen"}
+{"q": "What threshold does Hansen use for tree cover?", "intent": "hansen"}
+{"q": "How good is the match between the two loss maps in Kemerburgaz?", "intent": "hansen"}
+{"q": "Does the global dataset miss small cuts in Silivri?", "intent": "hansen"}
+{"q": "matching with hansen product, percent?", "intent": "hansen"}
+{"q": "gfc dataset what is it", "intent": "hansen"}
+{"q": "I see a layer called Hansen. What is that?", "intent": "hansen"}
+{"q": "If Hansen says 2016 for Pendik, do you say 2016 too?", "intent": "hansen"}
+{"q": "Tell me in simple words what Hansen's team did.", "intent": "hansen"}
+{"q": "does hansen confirm the loss at riva", "intent": "hansen"}
+{"q": "Why does Hansen show nothing at Ağva while you do?", "intent": "hansen"}
+{"q": "Is this the data from the 2013 Science paper by Hansen?", "intent": "hansen"}
+{"q": "In what ways is the Hansen map not like yours?", "intent": "hansen"}
+{"q": "How often do you and Hansen pick the same pixels?", "intent": "hansen"}
+{"q": "hansn dataset meaning", "intent": "hansen"}
+{"q": "Is the Hansen layer used as the truth here, or only for comparison?", "intent": "hansen"}
+{"q": "Overlap between your map and the global one in Eyüpsultan", "intent": "hansen"}
+{"q": "Hi, quick question: what is this Hansen thing?", "intent": "hansen"}
+{"q": "I'm a journalist and must cite a second source. What can I say about Hansen, and does it back up your loss figures?", "intent": "hansen"}
+{"q": "hansen data same as yours or not", "intent": "hansen"}
+{"q": "Your map marks a cut near Lake Terkos but the global product doesn't. How common is that?", "intent": "hansen"}
+{"q": "Could you summarise the differences between your map and Hansen for the Tuzla area?", "intent": "hansen"}
+{"q": "What is Hansen's dataset normally used for?", "intent": "hansen"}
+{"q": "Is Hansen made with Landsat too?", "intent": "hansen"}
+{"q": "hansen total loss istanbul", "intent": "hansen"}
+{"q": "How much of what you mark at Polonezköy is also marked by Hansen?", "intent": "hansen"}
+{"q": "Which of the two products, yours or Hansen's, reports the earlier loss at Tayakadın?", "intent": "hansen"}
+{"q": "How accurate is this map?", "intent": "accuracy"}
+{"q": "can i trust this numbers", "intent": "accuracy"}
+{"q": "accuracy", "intent": "accuracy"}
+{"q": "What is the overall accuracy of the neural network?", "intent": "accuracy"}
+{"q": "Which model is better, the random forest or the CNN?", "intent": "accuracy"}
+{"q": "how reliable is it", "intent": "accuracy"}
+{"q": "What is the error margin on the loss figures?", "intent": "accuracy"}
+{"q": "F1 score?", "intent": "accuracy"}
+{"q": "did you validated the map with ground truth", "intent": "accuracy"}
+{"q": "How often does the model confuse shrubs with trees?", "intent": "accuracy"}
+{"q": "Are there false alarms in Şile?", "intent": "accuracy"}
+{"q": "What's the kappa coefficient?", "intent": "accuracy"}
+{"q": "I'm reviewing this for a journal. What are the user's and producer's accuracies for the tree class?", "intent": "accuracy"}
+{"q": "how sure are you about the airport loss", "intent": "accuracy"}
+{"q": "Is the map good enough to be used in court?", "intent": "accuracy"}
+{"q": "How big is the uncertainty for Arnavutköy?", "intent": "accuracy"}
+{"q": "is this data correct", "intent": "accuracy"}
+{"q": "Does the model make mistakes in small parks such as those in Kadıköy?", "intent": "accuracy"}
+{"q": "What are the weak points of the classification?", "intent": "accuracy"}
+{"q": "confusion matrix", "intent": "accuracy"}
+{"q": "Precision and recall of the loss class", "intent": "accuracy"}
+{"q": "Did the CNN beat the random forest?", "intent": "accuracy"}
+{"q": "Where does the map go wrong most often?", "intent": "accuracy"}
+{"q": "Which class is mapped worst?", "intent": "accuracy"}
+{"q": "How many test points were checked, and how many were right?", "intent": "accuracy"}
+{"q": "Could shadows or clouds have fooled the model in Beykoz?", "intent": "accuracy"}
+{"q": "How confident should I be in the year given for a loss?", "intent": "accuracy"}
+{"q": "validation results", "intent": "accuracy"}
+{"q": "The loss in Çatalca seems too high to me. Could it be an error?", "intent": "accuracy"}
+{"q": "is it right or wrong the map", "intent": "accuracy"}
+{"q": "What was the score of the neural net on unseen data?", "intent": "accuracy"}
+{"q": "My village near Durusu shows up as cropland, but it's forest. How frequent are such errors?", "intent": "accuracy"}
+{"q": "Are the hectares exact or just estimates?", "intent": "accuracy"}
+{"q": "how precise is the loss date", "intent": "accuracy"}
+{"q": "Which of your models performed best?", "intent": "accuracy"}
+{"q": "margin of error for the 2016 loss", "intent": "accuracy"}
+{"q": "Should a planner rely on this map for decisions about Riva?", "intent": "accuracy"}
+{"q": "Does the accuracy drop in the older images?", "intent": "accuracy"}
+{"q": "Could some of this loss be fake?", "intent": "accuracy"}
+{"q": "How well did the map do when it was checked against reference points?", "intent": "accuracy"}
+{"q": "accuracy for the tree class only", "intent": "accuracy"}
+{"q": "Was an independent accuracy assessment done, and what came out of it?", "intent": "accuracy"}
+{"q": "What's the chance that a pixel marked as loss is wrong?", "intent": "accuracy"}
+{"q": "Does the deep learning model really outperform simpler ones?", "intent": "accuracy"}
+{"q": "how trustworty are the results", "intent": "accuracy"}
+{"q": "Does the map miss small cuts in Adalar?", "intent": "accuracy"}
+{"q": "I noticed a loss inside Belgrad Forest that I can't see on the photo. Is it a classification mistake?", "intent": "accuracy"}
+{"q": "cnn vs random forest, which won", "intent": "accuracy"}
+{"q": "Percentage of correctly classified pixels?", "intent": "accuracy"}
+{"q": "How good is the model at telling mines from bare fields?", "intent": "accuracy"}
+{"q": "Are the results for Silivri as dependable as those for Sarıyer?", "intent": "accuracy"}
+{"q": "Tell me honestly, how wrong can this be?", "intent": "accuracy"}
+{"q": "Has anyone checked these results in the field?", "intent": "accuracy"}
+{"q": "overall acc and kappa pls", "intent": "accuracy"}
+{"q": "What is the mean IoU?", "intent": "accuracy"}
+{"q": "how many mistake does the model do", "intent": "accuracy"}
+{"q": "is the map correct for pendik", "intent": "accuracy"}
+{"q": "Does it overestimate or underestimate forest loss?", "intent": "accuracy"}
+{"q": "Quality of the loss layer around the Northern Marmara Motorway?", "intent": "accuracy"}
+{"q": "Reliability of the early years, 2014 and 2015", "intent": "accuracy"}
+{"q": "Which has the lower error, the network or the baseline?", "intent": "accuracy"}
+{"q": "Thanks, but how sure are you about that?", "intent": "accuracy"}
+{"q": "acurate or not", "intent": "accuracy"}
+{"q": "Before I put your Tuzla figure in print, what are the odds that it's off?", "intent": "accuracy"}
+{"q": "Why does the map sometimes show losses that never happened?", "intent": "accuracy"}
+{"q": "error rate", "intent": "accuracy"}
+{"q": "Do the figures come with confidence intervals?", "intent": "accuracy"}
+{"q": "Is the map reliable for small villages like Binkılıç?", "intent": "accuracy"}
+{"q": "Did the network mistake hazelnut orchards for forest around Ağva?", "intent": "accuracy"}
+{"q": "Are the results solid enough to quote in a scientific paper?", "intent": "accuracy"}
+{"q": "Was the map checked against official forest maps?", "intent": "accuracy"}
+{"q": "omission and commission errors", "intent": "accuracy"}
+{"q": "is it more accurate in forest or in city", "intent": "accuracy"}
+{"q": "What if the model is wrong about Kartal?", "intent": "accuracy"}
+{"q": "On a scale from 1 to 10, how dependable is this?", "intent": "accuracy"}
+{"q": "How was this map made?", "intent": "method"}
+{"q": "Which satellite did you use?", "intent": "method"}
+{"q": "What does permanent loss mean?", "intent": "method"}
+{"q": "data source", "intent": "method"}
+{"q": "Who made this map?", "intent": "method"}
+{"q": "How do you decide that a pixel is loss?", "intent": "method"}
+{"q": "What counts as tree cover here?", "intent": "method"}
+{"q": "landsat or sentinel?", "intent": "method"}
+{"q": "What is the pixel size?", "intent": "method"}
+{"q": "why does the record start in 2013", "intent": "method"}
+{"q": "How were the training samples collected?", "intent": "method"}
+{"q": "Which neural network architecture is it?", "intent": "method"}
+{"q": "Is this a student project?", "intent": "method"}
+{"q": "definition of temporary cutting", "intent": "method"}
+{"q": "What kind of model classifies the images?", "intent": "method"}
+{"q": "Where does the data come from?", "intent": "method"}
+{"q": "clouds how did you remove them", "intent": "method"}
+{"q": "Why only summers?", "intent": "method"}
+{"q": "What's the difference between permanent loss and temporary loss?", "intent": "method"}
+{"q": "How do you compute hectares from pixels?", "intent": "method"}
+{"q": "explain methodology", "intent": "method"}
+{"q": "who is behind this website", "intent": "method"}
+{"q": "Which bands and indices went into the classifier?", "intent": "method"}
+{"q": "Why are losses in 2026 not counted yet?", "intent": "method"}
+{"q": "For the methods section of my paper: what imagery, what period, what classifier?", "intent": "method"}
+{"q": "How many classes does the land cover map have, and what are they?", "intent": "method"}
+{"q": "What does \"loss year\" mean exactly?", "intent": "method"}
+{"q": "is it made with google earth engine", "intent": "method"}
+{"q": "How many images did you need for one summer?", "intent": "method"}
+{"q": "which years are covered", "intent": "method"}
+{"q": "Did somebody draw the loss areas at the airport by hand, or did a computer do it?", "intent": "method"}
+{"q": "What do you mean by shrub/grass?", "intent": "method"}
+{"q": "steps of the analysis", "intent": "method"}
+{"q": "How did you combine the images of one summer into a single picture?", "intent": "method"}
+{"q": "What rule separates a real loss from a one-year glitch?", "intent": "method"}
+{"q": "Where did you get the district boundaries?", "intent": "method"}
+{"q": "which software you used", "intent": "method"}
+{"q": "How does the neural network know what a tree is?", "intent": "method"}
+{"q": "Did you use only Landsat 8 or also Landsat 9?", "intent": "method"}
+{"q": "Which university or course is this from?", "intent": "method"}
+{"q": "how you calculate the loss for catalca", "intent": "method"}
+{"q": "Is an orchard in Silivri treated as tree cover in your definition?", "intent": "method"}
+{"q": "Tell me about the authors.", "intent": "method"}
+{"q": "training data?", "intent": "method"}
+{"q": "Does your definition of tree cover include city parks such as Emirgan?", "intent": "method"}
+{"q": "Did you follow the same procedure for Şile and for the city centre?", "intent": "method"}
+{"q": "spatial resolution", "intent": "method"}
+{"q": "What is a land cover class, in plain words?", "intent": "method"}
+{"q": "How can a satellite even see that a tree was cut in Belgrad Forest?", "intent": "method"}
+{"q": "wich images did you used", "intent": "method"}
+{"q": "Was the network trained on Istanbul only or on other places as well?", "intent": "method"}
+{"q": "How did you tell mines apart from construction sites near Ağaçlı?", "intent": "method"}
+{"q": "What is the smallest clearing that gets counted?", "intent": "method"}
+{"q": "how is temporary loss defined pls", "intent": "method"}
+{"q": "Which source are the numbers for Beykoz taken from?", "intent": "method"}
+{"q": "How do you pin a loss to a certain year?", "intent": "method"}
+{"q": "Is AI used in this?", "intent": "method"}
+{"q": "Which time span did you analyse, and why that one?", "intent": "method"}
+{"q": "Could you walk me through the workflow from raw images to loss map?", "intent": "method"}
+{"q": "Hello, I'm a PhD student. Which sensor did you work with, and at what level of processing?", "intent": "method"}
+{"q": "If a plot in Riva is cut and replanted, under which term do you file it?", "intent": "method"}
+{"q": "What does \"counted loss\" stand for?", "intent": "method"}
+{"q": "what is meaning of land cover", "intent": "method"}
+{"q": "I teach GIS and want to repeat this for my own city. How did you do it, step by step?", "intent": "method"}
+{"q": "what data did you use", "intent": "method"}
+{"q": "How did you train the model?", "intent": "method"}
+{"q": "What is Landsat?", "intent": "method"}
+{"q": "When was this map produced, and by whom?", "intent": "method"}
+{"q": "What is a summer composite?", "intent": "method"}
+{"q": "What falls under built-up, roads too?", "intent": "method"}
+{"q": "What sets tree cover loss apart from deforestation in your wording?", "intent": "method"}
+{"q": "Were drone or aerial photos used too?", "intent": "method"}
+{"q": "Why does the counting start in 2014 when the images start in 2013?", "intent": "method"}
+{"q": "dates of the images for tuzla", "intent": "method"}
+{"q": "Is the code behind the map public?", "intent": "method"}
+{"q": "who prepared it", "intent": "method"}
+{"q": "ndvi used or not", "intent": "method"}
+{"q": "What does CNN stand for in your text?", "intent": "method"}
+{"q": "Why Landsat and not Sentinel-2?", "intent": "method"}
+{"q": "Is this an official map of the municipality?", "intent": "method"}
+{"q": "When you give a percentage, percentage of what?", "intent": "method"}
+{"q": "Hello", "intent": "help"}
+{"q": "hi there", "intent": "help"}
+{"q": "What can you do?", "intent": "help"}
+{"q": "How do I use this map?", "intent": "help"}
+{"q": "thanks!", "intent": "help"}
+{"q": "good morning", "intent": "help"}
+{"q": "help", "intent": "help"}
+{"q": "Thank you, that was useful.", "intent": "help"}
+{"q": "What kind of questions can I ask you?", "intent": "help"}
+{"q": "hey", "intent": "help"}
+{"q": "Give me some example questions.", "intent": "help"}
+{"q": "i dont understand how this works", "intent": "help"}
+{"q": "How does this chat work?", "intent": "help"}
+{"q": "ok thanks", "intent": "help"}
+{"q": "Where do I start?", "intent": "help"}
+{"q": "I'm new here. Can you guide me?", "intent": "help"}
+{"q": "What is this box for?", "intent": "help"}
+{"q": "thx", "intent": "help"}
+{"q": "Good evening! I'm a teacher and would like to use this page in class. What is possible with it?", "intent": "help"}
+{"q": "Can you answer questions about any district, say Şile?", "intent": "help"}
+{"q": "how to use", "intent": "help"}
+{"q": "Which buttons should I press to begin?", "intent": "help"}
+{"q": "Is there a guide or a tutorial?", "intent": "help"}
+{"q": "What are my options here?", "intent": "help"}
+{"q": "Many thanks for your help", "intent": "help"}
+{"q": "hi, first time on this page, what should i do", "intent": "help"}
+{"q": "list your commands", "intent": "help"}
+{"q": "Hello from Germany!", "intent": "help"}
+{"q": "cheers", "intent": "help"}
+{"q": "What are you able to tell me?", "intent": "help"}
+{"q": "Do you understand Turkish as well?", "intent": "help"}
+{"q": "instructions please", "intent": "help"}
+{"q": "How can you help me with my report on Arnavutköy?", "intent": "help"}
+{"q": "Could you explain what each button does?", "intent": "help"}
+{"q": "how do i ask about a place", "intent": "help"}
+{"q": "hellooo", "intent": "help"}
+{"q": "You've been very helpful, thank you.", "intent": "help"}
+{"q": "What sort of things do you know about the forests?", "intent": "help"}
+{"q": "menu", "intent": "help"}
+{"q": "I'm lost, how do I work this thing?", "intent": "help"}
+{"q": "Nice to meet you!", "intent": "help"}
+{"q": "Can I type a district name in this box?", "intent": "help"}
+{"q": "How do I ask for a single district like Pendik?", "intent": "help"}
+{"q": "Show me what you can do.", "intent": "help"}
+{"q": "greetings", "intent": "help"}
+{"q": "That's all, thanks!", "intent": "help"}
+{"q": "What features does this map have?", "intent": "help"}
+{"q": "hey bot", "intent": "help"}
+{"q": "perfect, thank you so much", "intent": "help"}
+{"q": "Do I have to click something first?", "intent": "help"}
+{"q": "need help", "intent": "help"}
+{"q": "How do I zoom and move around?", "intent": "help"}
+{"q": "Would you mind showing me how to work with this page?", "intent": "help"}
+{"q": "thanks for the info about Beykoz", "intent": "help"}
+{"q": "what you can do for me", "intent": "help"}
+{"q": "hi i have a question about the map", "intent": "help"}
+{"q": "How do I reset everything?", "intent": "help"}
+{"q": "user manual", "intent": "help"}
+{"q": "Good afternoon", "intent": "help"}
+{"q": "can u help me", "intent": "help"}
+{"q": "Any tips for using the map on a phone?", "intent": "help"}
+{"q": "tnx a lot", "intent": "help"}
+{"q": "What should I ask to learn something about Çatalca?", "intent": "help"}
+{"q": "How does the slider work?", "intent": "help"}
+{"q": "I've never used a web map before. What do I do first?", "intent": "help"}
+{"q": "Great answer, thanks a lot!", "intent": "help"}
+{"q": "explain me how to use this page", "intent": "help"}
+{"q": "Can I ask in my own words or do I need keywords?", "intent": "help"}
+{"q": "hello, anyone there?", "intent": "help"}
+{"q": "What can I find out with this tool?", "intent": "help"}
+{"q": "Explain the controls, please.", "intent": "help"}
+{"q": "how to close this panel", "intent": "help"}
+{"q": "Is there anything else I could ask you?", "intent": "help"}
+{"q": "Is there a search box for places?", "intent": "help"}
+{"q": "Where is the button for changing the year?", "intent": "help"}
+{"q": "How do I turn layers on and off?", "intent": "help"}
+{"q": "What happens when I click on the map?", "intent": "help"}
+{"q": "bye thanks for your time", "intent": "help"}
+{"q": "What's the weather in Istanbul today?", "intent": "out_of_scope"}
+{"q": "How much forest did Ankara lose?", "intent": "out_of_scope"}
+{"q": "Will there be any forest left in 2050?", "intent": "out_of_scope"}
+{"q": "flat prices in gokturk", "intent": "out_of_scope"}
+{"q": "Who won the match last night?", "intent": "out_of_scope"}
+{"q": "Tell me a joke.", "intent": "out_of_scope"}
+{"q": "How do I get to Şile by bus?", "intent": "out_of_scope"}
+{"q": "What is the population of Esenyurt?", "intent": "out_of_scope"}
+{"q": "air quality in kadikoy", "intent": "out_of_scope"}
+{"q": "Which party runs Arnavutköy?", "intent": "out_of_scope"}
+{"q": "Is the sea at Riva clean enough for swimming?", "intent": "out_of_scope"}
+{"q": "best restaurants in beykoz", "intent": "out_of_scope"}
+{"q": "Deforestation in the Amazon", "intent": "out_of_scope"}
+{"q": "How many hectares will Istanbul lose by 2035?", "intent": "out_of_scope"}
+{"q": "When is the next flight from Istanbul Airport to London?", "intent": "out_of_scope"}
+{"q": "Can you write my essay on climate change for me?", "intent": "out_of_scope"}
+{"q": "earthquake risk in avcilar", "intent": "out_of_scope"}
+{"q": "What's the capital of Australia?", "intent": "out_of_scope"}
+{"q": "How much does a hectare of land cost in Çatalca?", "intent": "out_of_scope"}
+{"q": "Are you married?", "intent": "out_of_scope"}
+{"q": "Which birds live in Belgrad Forest?", "intent": "out_of_scope"}
+{"q": "traffic on the northern marmara motorway now", "intent": "out_of_scope"}
+{"q": "How tall are the towers of the Yavuz Sultan Selim Bridge?", "intent": "out_of_scope"}
+{"q": "Predict the tree cover of Sarıyer for 2030.", "intent": "out_of_scope"}
+{"q": "Why is inflation so high?", "intent": "out_of_scope"}
+{"q": "What's the tree loss in Kocaeli?", "intent": "out_of_scope"}
+{"q": "Did Bursa lose more forest than Izmir?", "intent": "out_of_scope"}
+{"q": "Recommend a hotel near Polonezköy.", "intent": "out_of_scope"}
+{"q": "noise level around the airport", "intent": "out_of_scope"}
+{"q": "Sing me a song.", "intent": "out_of_scope"}
+{"q": "What is the average rent in Pendik?", "intent": "out_of_scope"}
+{"q": "Translate \"forest\" into French.", "intent": "out_of_scope"}
+{"q": "where can i buy firewood in silivri", "intent": "out_of_scope"}
+{"q": "does it snow in cekmekoy in january", "intent": "out_of_scope"}
+{"q": "bitcoin price", "intent": "out_of_scope"}
+{"q": "How many tourists visited Adalar this year?", "intent": "out_of_scope"}
+{"q": "who is the mayor of tuzla", "intent": "out_of_scope"}
+{"q": "What time does the Atatürk Arboretum open?", "intent": "out_of_scope"}
+{"q": "Which trees are best for my garden?", "intent": "out_of_scope"}
+{"q": "How many people work at the airport?", "intent": "out_of_scope"}
+{"q": "how much co2 does istanbul emit", "intent": "out_of_scope"}
+{"q": "Is it allowed to camp at Lake Terkos?", "intent": "out_of_scope"}
+{"q": "will it rain tomorrow in agva", "intent": "out_of_scope"}
+{"q": "How deep is Ömerli Reservoir?", "intent": "out_of_scope"}
+{"q": "Do I need a visa for Turkey?", "intent": "out_of_scope"}
+{"q": "Is it going to be a hot summer next year?", "intent": "out_of_scope"}
+{"q": "Can I leave my car at Sabiha Gökçen overnight?", "intent": "out_of_scope"}
+{"q": "forest fires in antalya 2021", "intent": "out_of_scope"}
+{"q": "What's 17 times 23?", "intent": "out_of_scope"}
+{"q": "Write me a Python script that sorts a list.", "intent": "out_of_scope"}
+{"q": "what is the meaning of life", "intent": "out_of_scope"}
+{"q": "How did the forests of Greece change after 2013?", "intent": "out_of_scope"}
+{"q": "Is Başakşehir playing this weekend?", "intent": "out_of_scope"}
+{"q": "recipe for baklava", "intent": "out_of_scope"}
+{"q": "When will the metro reach Sancaktepe?", "intent": "out_of_scope"}
+{"q": "crime rate sultangazi", "intent": "out_of_scope"}
+{"q": "How much did the new airport cost to build?", "intent": "out_of_scope"}
+{"q": "Which phone should I buy?", "intent": "out_of_scope"}
+{"q": "What do you think about the elections?", "intent": "out_of_scope"}
+{"q": "How old is the Galata Tower in Beyoğlu?", "intent": "out_of_scope"}
+{"q": "What kind of soil is there in Durusu?", "intent": "out_of_scope"}
+{"q": "Tell me about the history of the Ottoman Empire.", "intent": "out_of_scope"}
+{"q": "best schools in atasehir", "intent": "out_of_scope"}
+{"q": "How warm does it get in Maltepe in August?", "intent": "out_of_scope"}
+{"q": "Compare deforestation in Brazil and Indonesia.", "intent": "out_of_scope"}
+{"q": "Are there wolves in the Çatalca forests?", "intent": "out_of_scope"}
+{"q": "Show me Izmir on the map.", "intent": "out_of_scope"}
+{"q": "Satellite image of New York, please", "intent": "out_of_scope"}
+{"q": "What will happen to Belgrad Forest after 2026?", "intent": "out_of_scope"}
+{"q": "How many cars cross the third bridge every day?", "intent": "out_of_scope"}
+{"q": "ferry timetable to Büyükada", "intent": "out_of_scope"}
+{"q": "im bored, entertain me", "intent": "out_of_scope"}
+{"q": "How many trees were there in Istanbul in Ottoman times?", "intent": "out_of_scope"}
+{"q": "Do you like trees?", "intent": "out_of_scope"}
+{"q": "Which city in Turkey has lost the most forest?", "intent": "out_of_scope"}
+{"q": "How many matches did Beşiktaş lose this season?", "intent": "out_of_scope"}
+{"q": "weight loss tips", "intent": "out_of_scope"}
+{"q": "How can I plant a tree in Şile in my father's name?", "intent": "out_of_scope"}
+{"q": "Who do I call to report illegal logging in Eyüpsultan?", "intent": "out_of_scope"}
+{"q": "Which animals lose their habitat when a forest is cut?", "intent": "out_of_scope"}
+{"q": "hi can you order me a pizza", "intent": "out_of_scope"}
+{"q": "How accurate are weather forecasts?", "intent": "out_of_scope"}
+{"q": "Is the tap water in Kartal safe to drink?", "intent": "out_of_scope"}
+{"q": "What does the law say about cutting trees in Turkey?", "intent": "out_of_scope"}
+{"q": "I'm moving to Ümraniye with two kids. Is it a good place to live?", "intent": "out_of_scope"}
+{"q": "kemerburgaz jobs", "intent": "out_of_scope"}
+{"q": "hiking trails around Aydos", "intent": "out_of_scope"}
+{"q": "Is there a map like this for Ankara?", "intent": "out_of_scope"}
+{"q": "Which team do you support?", "intent": "out_of_scope"}
+{"q": "How old are you?", "intent": "out_of_scope"}
+{"q": "Is the air in Sarıyer cleaner than in Esenler?", "intent": "out_of_scope"}
+{"q": "How many people moved to Başakşehir since 2013?", "intent": "out_of_scope"}
+{"q": "Which district is the richest?", "intent": "out_of_scope"}
+{"q": "Where is the best beach near Şile?", "intent": "out_of_scope"}
+{"q": "Compare house prices in Pendik and Tuzla.", "intent": "out_of_scope"}
+{"q": "when was blue mosque built", "intent": "out_of_scope"}
+{"q": "Why is the sky blue?", "intent": "out_of_scope"}
+{"q": "Who invented the satellite?", "intent": "out_of_scope"}
+{"q": "What's the tallest tree in the world?", "intent": "out_of_scope"}
+{"q": "How fast does an oak grow?", "intent": "out_of_scope"}
+{"q": "How much oxygen does one tree produce?", "intent": "out_of_scope"}
+{"q": "What is the forest area of Germany?", "intent": "out_of_scope"}
+{"q": "total forest area of turkey", "intent": "out_of_scope"}
+{"q": "Is Istanbul greener than Ankara?", "intent": "out_of_scope"}
+{"q": "How big will the city be in 2040?", "intent": "out_of_scope"}
+{"q": "Show me 2030.", "intent": "out_of_scope"}
+{"q": "Forecast the loss for next year.", "intent": "out_of_scope"}
+{"q": "When will the forest be gone completely?", "intent": "out_of_scope"}
+{"q": "How much would Arnavutköy lose if the canal is built?", "intent": "out_of_scope"}
+{"q": "Is Kanal Istanbul a good idea?", "intent": "out_of_scope"}
+{"q": "How do I apply for a building permit in Çatalca?", "intent": "out_of_scope"}
+{"q": "Who owns the land at Yeniköy?", "intent": "out_of_scope"}
+{"q": "taxi price taksim to sabiha gokcen", "intent": "out_of_scope"}
+{"q": "Is Polonezköy worth a visit?", "intent": "out_of_scope"}
+{"q": "metro map", "intent": "out_of_scope"}
+{"q": "Show me the earthquake fault lines.", "intent": "out_of_scope"}
+{"q": "Turn on the population layer.", "intent": "out_of_scope"}
+{"q": "What is the elevation of Aydos hill?", "intent": "out_of_scope"}
+{"q": "Can I pick mushrooms in Belgrad Forest?", "intent": "out_of_scope"}
+{"q": "how many hospital in bahcelievler", "intent": "out_of_scope"}
+{"q": "What does \"orman\" mean in English?", "intent": "out_of_scope"}
+{"q": "Write a poem about trees.", "intent": "out_of_scope"}
+{"q": "whats the time", "intent": "out_of_scope"}
+{"q": "How full are Istanbul's dams today, in percent?", "intent": "out_of_scope"}
+{"q": "What's the price of timber per cubic metre?", "intent": "out_of_scope"}
+{"q": "İstanbul weather tomorrow", "intent": "out_of_scope"}
+{"q": "What's in the news today?", "intent": "out_of_scope"}
+{"q": "How much ice have the Alps lost since 2013?", "intent": "out_of_scope"}

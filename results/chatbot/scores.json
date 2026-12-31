@@ -1,0 +1,52 @@
+{
+ "training": {
+  "single_questions": 2943,
+  "conversations": 600
+ },
+ "cross_validation": {
+  "single_questions_correct_pct": 84.8,
+  "follow_up_questions_correct_pct": 85.0
+ },
+ "test_1_first_run": {
+  "single_questions": {
+   "correct": 146,
+   "of": 152
+  },
+  "follow_up_questions": {
+   "correct": 8,
+   "of": 24
+  }
+ },
+ "test_2_blind_run": {
+  "single_questions": {
+   "correct": 74,
+   "of": 76,
+   "ci95_pct": [
+    90.9,
+    99.3
+   ]
+  },
+  "follow_up_questions": {
+   "correct": 51,
+   "of": 60,
+   "ci95_pct": [
+    73.9,
+    91.9
+   ]
+  },
+  "answer_in_the_language_of_the_question": {
+   "correct": 135,
+   "of": 136
+  }
+ },
+ "test_1_later_run": {
+  "single_questions": {
+   "correct": 147,
+   "of": 152
+  },
+  "follow_up_questions": {
+   "correct": 21,
+   "of": 24
+  }
+ }
+}
