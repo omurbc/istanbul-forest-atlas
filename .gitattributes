@@ -1,0 +1,2 @@
+# Keep the notebook (mostly stored cell outputs) out of the language statistics.
+*.ipynb linguist-detectable=false

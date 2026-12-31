@@ -1,0 +1,36 @@
+# Secrets and local tools
+.env
+.env.*
+.vercel/
+.DS_Store
+__pycache__/
+.venv/
+node_modules/
+
+# Downloaded and rebuilt by the scripts, about 4.3 GB (docs/reproduce.md). Only the small inputs are kept.
+/data/*
+!/data/istanbul_province.geojson
+!/data/istanbul_districts.geojson
+!/data/osm_motorway_o7.geojson
+!/data/places_osm.json
+!/data/bot/
+
+# Written by the scripts, not part of the published results
+/results/figures/
+/results/maps/rf_*.tif
+/results/maps/*_rf.tif
+/results/maps/change_*.tif
+/results/maps/lossyear_classes*.tif
+/results/chatbot/masked.json
+/results/chatbot/folds/
+/results/chatbot/last_run.json
+
+# Written by the scripts, not used by the site
+/site/data/bounds.json
+/site/data/stats.json
+/site/data/change.png
+/site/data/hansen.png
+/site/data/lossyear.png
+/site/data/tree_2013.png
+/site/data/rgb_2013.png
+/site/data/rgb_2026.png
