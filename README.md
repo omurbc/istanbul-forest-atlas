@@ -172,3 +172,55 @@ stateDiagram-v2
 | The analysis in one notebook | [Open it in Colab](https://colab.research.google.com/github/omurbc/istanbul-forest-atlas/blob/main/istanbul_forest_atlas.ipynb) and choose *Run all*. It needs no uploads and takes about 25 minutes on a T4 GPU |
 | The atlas | [istanbul-tree-cover.vercel.app](https://istanbul-tree-cover.vercel.app), source in [`site/`](site) |
 
+## Tech stack
+
+| Layer | Tools |
+|---|---|
+| Imagery and labels | Landsat 8/9 Collection 2 Level-2 and Sentinel-2 Level-2A from the STAC API of the Planetary Computer, ESA WorldCover 2021, Hansen Global Forest Change v1.13 |
+| Analysis | Python 3.9, PyTorch 2.8, scikit-learn 1.6, rasterio, GeoPandas |
+| Atlas | Plain HTML, CSS and JavaScript, MapLibre GL JS 5.6, scenes written in WebGL 2, OpenFreeMap base map |
+| GeoChatBot | Logistic regression with 8-bit weights and a place-name index, both running in the browser |
+| 3D trees and logs | Modeled by script and rendered in Blender |
+| Hosting | Vercel, static files |
+
+## Documentation
+
+| Document | Content |
+|---|---|
+| [docs/method.md](docs/method.md) | Summer composites, labels and test blocks, the two classifiers, the loss rule and its alternatives, the comparison with Hansen |
+| [docs/accuracy.md](docs/accuracy.md) | Land-cover accuracy, the random sample behind the 82%, the error-adjusted area, what the map misses |
+| [docs/geochatbot.md](docs/geochatbot.md) | How a question becomes a computation, training data, blind tests, what it declines |
+| [docs/data.md](docs/data.md) | Every dataset with its source and license |
+| [docs/reproduce.md](docs/reproduce.md) | Running the scripts and the site |
+
+## Repository layout
+
+| Path | Content |
+|---|---|
+| `istanbul_forest_atlas.ipynb` | The analysis in 13 steps, with its outputs |
+| `src/` | The same analysis as numbered scripts, followed by the checks, the training of the chatbot and the pictures of the site |
+| `results/` | `maps/` (GeoTIFF), `tables/`, `reference/` (both random samples with every reading), `chatbot/` (test questions and outcomes) |
+| `data/` | Small inputs: borders, motorway, place names, training questions of the chatbot |
+| `site/` | Source and map files of the live atlas |
+| `docs/`, `assets/` | This documentation and its pictures |
+
+## Status and limits
+
+Finished in December 2026. The atlas is a research map and has no official standing as a forest inventory.
+
+- The map is cautious and misses about as much loss as it finds. Its producer's accuracy is 53 ± 15%. The usual gaps are clearings that soon turned green again, and roads, corridors or forest edges narrower than a pixel.
+- The 250 points were not checked on the ground. All readings come from vision-language models, which saw pictures of 10 to 30 m.
+- The map does not know causes. A fire, a clear-cut and a construction site look the same to the rule.
+- A clearing of 2024 or 2025 has had little time to grow back, so part of the loss of these two years may turn out to be temporary. Loss first seen in 2026 is not counted.
+- Tree cover is what a satellite sees. It differs from the legal term forest, so these areas cannot be set against the official forest statistics.
+- The tree-cover area of a single summer varies with image date and cloud (coefficient of variation 3.1%). The atlas therefore reports losses and makes no claim about the net balance.
+
+## Contact
+
+Ömür Altunbey · [omuraltunbey.com](https://omuraltunbey.com) · [LinkedIn](https://www.linkedin.com/in/omuraltunbey)
+
+## License
+
+Code: [MIT](LICENSE). The datasets keep their own licenses, listed in [docs/data.md](docs/data.md).
+
+The pictures on this page contain Landsat data (U.S. Geological Survey), modified Copernicus Sentinel data 2026, elevation from Terrain Tiles, and data © OpenStreetMap contributors (airport model and base map, with OpenMapTiles and OpenFreeMap).
