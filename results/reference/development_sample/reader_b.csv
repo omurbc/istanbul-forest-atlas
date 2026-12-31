@@ -1,0 +1,241 @@
+id,cover_2013,cover_2026,trees_gone_by,confidence,note
+P001,tree,other,2017,3,conifer forest cleared for road works
+P002,other,other,,3,fields
+P003,tree,other,2015,1,forest edge at lake shore then quarry then built
+P004,tree,tree,never,3,closed broadleaf forest
+P005,other,other,,2,village clearing beside forest
+P006,tree,tree,never,3,closed forest
+P007,tree,other,2015,2,forest by road cleared then airport
+P008,tree,other,2017,1,forest with track through square then road works
+P009,other,other,,3,village gardens
+P010,other,other,,2,clearing strip between conifer stands then road
+P011,other,other,,2,quarry
+P012,other,other,,3,bare then built
+P013,other,other,,1,scrubby clearing edge then airport
+P014,other,other,,1,square on tip of field at forest edge
+P015,tree,other,2021,3,forest island then airport apron
+P016,other,other,,2,crop field edge
+P017,other,other,,3,urban
+P018,tree,tree,never,2,forest small track nearby
+P019,tree,other,2015,2,forest cleared for motorway
+P020,tree,tree,2015,1,stand cut around 2015 regrown closed by 2021
+P021,tree,other,2017,1,conifer forest with small opening then road works
+P022,other,other,,1,open orchard or sparse grove among fields
+P023,other,other,,2,quarry edge
+P024,other,other,,2,coastal village strip
+P025,tree,tree,never,3,closed forest
+P026,tree,other,2017,2,forest cleared for airport
+P027,tree,other,2017,3,forest by stream cleared bare
+P028,tree,tree,never,2,forest just inside edge
+P029,other,other,,2,lakeside village gardens
+P030,tree,tree,2017,1,cleared 2017 then replanted and closing by 2026
+P031,other,other,,2,cleared corridor then motorway
+P032,tree,tree,never,2,forest with thin tracks
+P033,tree,other,2015,2,forest cut by road construction
+P034,other,other,,3,crop fields
+P035,tree,other,2015,2,forest near lake cleared then bare
+P036,other,other,,2,urban fringe open ground beside park trees
+P037,tree,other,2023,2,forest then quarry edge reaches square
+P038,tree,other,2021,2,forest until 2017 then bare earthworks; 2015 hazy
+P039,other,other,,1,settlement with small tree patch half in square
+P040,tree,other,2017,2,corridor cut through forest stays open
+P041,tree,other,2021,2,conifer stand near clearing cut 2021 not closed again
+P042,other,other,,2,road junction verges
+P043,tree,other,2015,2,forest then road construction
+P044,other,other,,2,small clearing with track in forest
+P045,other,other,,2,clearing field in forest
+P046,tree,tree,never,3,closed forest
+P047,tree,other,2015,2,forest by water then motorway
+P048,tree,tree,never,2,forest slightly open
+P049,tree,other,2017,2,forest between openings then bare cut partly regrowing
+P050,other,other,,2,small fields with hedges
+P051,tree,tree,never,2,forest block between clearings
+P052,tree,tree,never,3,closed forest
+P053,tree,other,2017,2,forest cut 2017 then quarry
+P054,tree,other,2015,1,mixed stand edge thinned 2015 then bare
+P055,other,other,,2,scrub then quarry
+P056,other,other,,2,fields then motorway
+P057,tree,other,2015,3,forest cleared for motorway
+P058,tree,other,2017,2,plantation forest then earthworks
+P059,other,other,,1,bright shrubby opening inside forest
+P060,tree,tree,never,3,closed forest
+P061,other,other,,3,dense village houses and gardens
+P062,tree,other,2017,3,forest cleared to bare then grass
+P063,tree,other,2017,1,conifer edge by settlement partly cleared
+P064,other,other,,2,cropland changing yearly bare in 2026
+P065,tree,tree,never,1,forest; new road crosses square from 2023
+P066,tree,tree,never,3,closed forest
+P067,other,other,,2,fields with hedge
+P068,other,other,,2,track junction open ground
+P069,other,other,,2,scrub mosaic then motorway
+P070,tree,tree,never,2,forest some thinning nearby 2019
+P071,other,other,,2,rectangular nursery or crop plots
+P072,tree,tree,2017,1,strip cleared 2017 regrown; new strip touches corner 2026
+P073,tree,tree,never,3,closed forest north of motorway
+P074,tree,tree,never,1,forest corner beside field
+P075,tree,other,2015,3,conifer forest cleared then airport
+P076,tree,other,2026,2,forest until 2023 then construction edge
+P077,tree,tree,2017,2,conifer clearcut 2017 replanted closed by 2026
+P078,tree,tree,never,3,closed forest
+P079,tree,other,2017,2,forest then airport
+P080,other,tree,,1,road and clearing edge 2013; young plantation with track 2026
+P081,other,other,,2,motorway verge
+P082,tree,tree,2021,1,stand heavily cut 2021 regrowing closed by 2026
+P083,tree,other,2026,3,forest until 2023 then bare construction
+P084,other,other,,2,sparse orchard or scrub patch among fields
+P085,tree,tree,never,2,forest tracks close by
+P086,tree,tree,never,3,closed forest
+P087,tree,other,2017,1,forest edge then bare mine land
+P088,tree,tree,never,3,closed forest
+P089,other,other,,1,quarry rim with tree patch half in square
+P090,other,other,,2,crop field
+P091,tree,other,2015,2,forest edge cleared then buildings
+P092,tree,other,2023,3,conifer plantation clearcut 2023
+P093,tree,tree,never,2,forest with tiny gap
+P094,tree,tree,never,2,forest slightly lighter patch
+P095,tree,other,2026,2,forest until 2023 then quarry edge
+P096,other,other,,2,open park woodland edge by road
+P097,tree,other,2021,2,conifer clearcut 2021 young regrowth not closed
+P098,tree,tree,never,2,forest; 2015 cloud shadow
+P099,tree,tree,never,2,forest tongue between clearcuts
+P100,tree,other,2017,3,forest then airport
+P101,tree,other,2019,1,at edge of 2019 clearcut; regrowth not clearly closed 2026
+P102,tree,other,2019,1,conifer clearcut 2019; young replanting 2026
+P103,tree,tree,never,1,tree clump inside village block
+P104,other,other,,1,lower edge of tree belt beside field
+P105,tree,other,2026,3,conifer plantation cleared 2026
+P106,other,other,,2,open ground then motorway verge
+P107,tree,tree,never,2,forest thin track; thinning 2023
+P108,tree,other,2015,2,forest then airport pavement
+P109,tree,other,2017,2,forest cut 2017 then quarry
+P110,tree,other,2015,1,dark stand cleared 2015; scrub regrowth after
+P111,other,other,,2,field strip just outside forest edge
+P112,tree,tree,never,2,forest somewhat open canopy
+P113,tree,tree,2017,1,cut 2017 replanted in rows green by 2026
+P114,other,other,,2,sparse grey scrub
+P115,tree,other,2023,2,forest by clearing clearcut 2023
+P116,other,other,,2,village edge houses and gardens
+P117,tree,other,2015,1,forest with small opening then motorway verge
+P118,tree,tree,never,1,tree patch in mosaic of meadows
+P119,tree,other,2023,1,forest edge by bright patch; opened 2023
+P120,tree,other,2017,1,forest; construction edge reaches square 2017 then landscaped
+P121,tree,other,2021,1,forest edge beside bare ground; bare by 2021
+P122,tree,other,2017,2,forest then quarry
+P123,tree,other,2015,3,forest then road construction
+P124,tree,other,2023,3,conifer block clearcut 2023 young regrowth
+P125,tree,tree,never,2,forest just below a block cut 2021
+P126,tree,other,2026,3,conifer forest clearcut 2026
+P127,other,other,,1,village edge gardens and scrub
+P128,tree,other,2015,2,dark stand cleared 2015 then bare
+P129,tree,tree,never,3,closed forest
+P130,tree,tree,never,2,forest with small gap
+P131,other,tree,,1,bare ground edge 2013; scrubby woodland closing by 2026 with tracks
+P132,tree,other,2026,2,forest below cleared strip until 2023 then bare
+P133,tree,other,2017,1,lower forest edge then road works
+P134,other,other,,3,crop field
+P135,other,other,,2,urban block edge of small park
+P136,other,other,,2,mine ponds and bare ground
+P137,tree,tree,never,3,closed forest
+P138,tree,other,2021,2,forest until 2019 then pond bank and bare
+P139,tree,other,2017,1,small tree patch in mosaic then road
+P140,tree,tree,2023,1,strip felling 2023 at square; canopy closed again 2026
+P141,other,other,,2,quarry ground and roads
+P142,tree,tree,never,3,closed forest; 2015 cloud
+P143,other,other,,3,village centre
+P144,other,other,,1,dull scrub by lake then bare fill
+P145,other,other,,2,open ground with track then built
+P146,tree,other,2017,1,edge of small conifer patch removed by 2017
+P147,tree,tree,never,3,closed forest
+P148,tree,tree,never,3,conifer stand south of track
+P149,tree,tree,never,2,forest; pale thinned or defoliated look 2021 recovered 2023
+P150,tree,other,2019,3,forest then quarry
+P151,other,other,,2,houses with garden trees
+P152,other,other,,3,urban road and buildings
+P153,tree,other,2017,1,forest cleared 2017; now half road verge half forest
+P154,tree,other,2017,3,forest then airport buildings
+P155,tree,other,2023,1,forest strip with track then bare 2023
+P156,tree,other,2023,2,woodland until 2017 bare by 2023
+P157,tree,tree,never,1,conifer stand in patchy forest; new track at edge 2026
+P158,other,other,,3,field at village edge
+P159,tree,other,2017,2,forest cleared 2017 then bare lot edge
+P160,tree,other,2017,2,forest opened by new road and clearing
+P161,other,other,,1,dull grey green sparse scrub or open low woodland
+P162,tree,tree,never,2,broadleaf strip; clearcut reaches left edge 2021
+P163,tree,tree,never,2,woodland with tracks
+P164,tree,tree,never,3,closed forest
+P165,other,other,,1,lower edge of tree patch then field
+P166,tree,other,2015,2,forest then motorway verge
+P167,tree,tree,never,1,forest edge beside road and pond bank
+P168,tree,other,2021,2,tree patch among fields then road works
+P169,tree,tree,never,2,forest; track cut just south 2019
+P170,tree,tree,never,2,mixed forest thin track through
+P171,tree,other,2026,2,forest until 2023 then bare works
+P172,tree,tree,never,3,closed forest
+P173,tree,other,2015,1,forest cleared for junction 2015; scrubby regrowth after
+P174,tree,tree,never,3,closed forest west of track
+P175,tree,tree,2021,1,felled about 2019 to 2021 beside track; dense young regrowth 2026
+P176,other,other,,1,open orchard or sparse grove among fields
+P177,other,other,,2,field beside tree row
+P178,tree,tree,never,2,forest just east of small clearing
+P179,tree,tree,never,3,forest on lake peninsula
+P180,other,other,,1,dull grey green sparse scrub or open low woodland
+P181,tree,other,2019,1,small tree patch at town edge built over
+P182,tree,other,2023,2,forest below quarry; quarry expands 2023
+P183,other,other,,2,crop field then yard
+P184,tree,tree,never,2,forest; thinning lines nearby 2019
+P185,other,other,,2,road and building edge
+P186,tree,tree,never,2,forest with lighter patches nearby
+P187,tree,tree,never,1,forest beside small opening
+P188,tree,other,2015,3,forest cleared 2015 then built
+P189,other,other,,2,tracks and bare strips by shore
+P190,other,other,,2,crop fields
+P191,tree,tree,2019,1,strip clearcut 2019; dark young conifer cover by 2026
+P192,other,other,,3,fields by motorway
+P193,other,other,,1,dull grey green sparse scrub with bare spots
+P194,tree,other,2021,2,forest then quarry
+P195,tree,tree,never,3,closed forest
+P196,tree,other,2015,2,forest edge cleared 2015 then industrial yard
+P197,tree,tree,never,1,forest; road cut beside 2019 and clearing at corner 2026
+P198,other,other,,2,open strip in forest then quarry
+P199,tree,other,2026,2,forest beside track then bare 2026
+P200,tree,tree,never,3,closed forest
+P201,tree,other,2017,2,forest near tracks cleared 2017 then quarry
+P202,tree,tree,never,2,forest east of clearing
+P203,other,other,,1,edge of field clearing in forest about half
+P204,tree,tree,2019,1,conifer clearcut 2019; regrowth looks closed 2026
+P205,other,other,,1,small grassy glade beside road
+P206,tree,tree,never,2,mixed stand; thinner look 2021
+P207,other,other,,1,forest edge with road covering half of square
+P208,other,other,,1,track junction in open stand then cleared
+P209,other,other,,1,mottled scrub with trees then road works
+P210,tree,tree,never,3,conifer forest
+P211,tree,other,2026,3,conifer forest cleared and terraced 2026
+P212,tree,tree,2017,2,conifer clearcut 2017 replanted closed by 2026
+P213,tree,other,2021,1,forest with track; cleared for reservoir bank from 2021
+P214,tree,other,2023,2,conifer stand partly cut 2017 then open mine 2023
+P215,other,other,,3,crop field
+P216,other,other,,2,village edge by road
+P217,tree,other,2023,2,conifer stand thinned with houses then built 2023
+P218,other,other,,2,quarry edge bare
+P219,other,other,,2,fields with scattered trees
+P220,tree,other,2021,1,conifer with road through; one side cut 2021 young regrowth
+P221,other,other,,2,village houses and gardens
+P222,tree,other,2015,1,forest edge beside clearing then airport
+P223,other,other,,1,scrub slowly thickening not clearly closed
+P224,tree,tree,never,1,forest; track at edge widened 2026
+P225,tree,tree,never,2,forest; narrow track next to square from 2021
+P226,tree,other,2021,2,forest near tracks then bare 2021
+P227,tree,other,2021,1,conifer edge cut 2021; thin tree band left in half of square
+P228,other,other,,1,scrub and tracks mosaic then road works
+P229,other,other,,1,pale strip between conifer patches then bare
+P230,tree,other,2015,3,forest then airport
+P231,tree,tree,never,1,forest; thinned look beside new pad 2021 then closed again
+P232,other,other,,1,dull brownish plot orchard or young planting then bare 2026
+P233,other,other,,3,village plots and buildings
+P234,other,other,,3,uniform crop parcels bare in 2023
+P235,tree,tree,never,1,forest edge below road about half built ground
+P236,tree,other,2019,2,forest track widened with cleared patch from 2019
+P237,tree,other,2026,1,small grove between road and houses built over 2026
+P238,other,other,,1,crop field beside stream with riparian trees
+P239,tree,tree,never,2,forest with thinner patch nearby
+P240,other,other,,2,village houses next to forest

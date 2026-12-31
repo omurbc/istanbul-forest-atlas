@@ -1,0 +1,251 @@
+id,cover_2013,cover_2026,trees_gone_by,confidence,note
+Q001,other,tree,,1,scrub clearing at forest edge in 2013; crowns close later; road touches corner
+Q002,tree,tree,never,3,closed broadleaf forest beside a track
+Q003,other,other,,2,mixed gardens and soil in 2013; housing later
+Q004,tree,other,2023,2,open forest edge; large building from 2023; no 2019 and 2021 chip
+Q005,tree,tree,never,1,forest edge at field; crowns scorched by fire in 2023 and green again 2025
+Q006,tree,other,2026,2,edge of new clear-cut crosses the square in 2026
+Q007,tree,other,2023,2,narrow tree strip beside new motorway; thinned and crossed by a path in 2023
+Q008,tree,tree,never,3,closed forest; forest track touches the square
+Q009,other,other,,2,clearing next to forest in 2013; airport later
+Q010,tree,tree,2017,2,conifer stand felled between 2015 and 2017; regrowth closed by 2026
+Q011,tree,tree,never,3,closed forest; thinning in 2023 stays outside the square
+Q012,tree,other,2021,2,conifer stand felled by 2021; low bright regrowth in 2026
+Q013,other,tree,,1,green patch inside housing; garden with some trees in 2013; denser later
+Q014,tree,other,2017,2,forest edge below a clearing; earthworks from 2017
+Q015,other,other,,2,small shrubby clearing in forest; road and platform from 2021
+Q016,tree,tree,never,2,forest corner; road clips the upper left of the square
+Q017,tree,other,2017,2,only a broken remnant strip left in 2017; paved later
+Q018,tree,tree,never,3,closed broadleaf forest
+Q019,tree,tree,never,1,edge between forest and quarry; about half trees in 2013
+Q020,tree,tree,never,2,forest with a narrow road through the lower part since 2023
+Q021,tree,tree,never,3,closed broadleaf forest
+Q022,tree,tree,never,2,edge of a small wood beside houses; road clips the east side
+Q023,tree,tree,never,3,closed forest; light thinning beside the square in 2025
+Q024,tree,other,2015,2,forest edge in 2013; bare construction ground in 2015; airport paving later
+Q025,tree,tree,never,3,closed forest with a narrow track crossing the square
+Q026,tree,other,2017,3,conifer stand clear-cut by 2017; still open in 2026
+Q027,other,other,,2,lake shore strip of wet vegetation and path; forest starts north of it
+Q028,tree,other,2015,2,forest edge below a quarry in 2013; bare ground from 2015
+Q029,tree,tree,never,3,closed broadleaf forest
+Q030,tree,tree,never,2,new road takes the upper third since 2021; rest forest
+Q031,tree,other,2019,2,conifer stand felled by 2019; scattered young trees and open ground in 2026
+Q032,tree,other,2023,3,conifer stand clear-cut by 2023; low regrowth in 2026
+Q033,tree,tree,never,2,forest just south of a cleared strip; small gaps
+Q034,other,other,,2,scrub and wet ground in a mining area
+Q035,tree,other,2017,1,mixed forest edge with small pond in 2013; grass and water 2017; quarry later
+Q036,other,other,,3,bare yard and buildings in a forest clearing
+Q037,tree,other,2015,2,conifer stand gone in the hazy 2015 chip; earthworks 2017; grass beside runway later
+Q038,tree,other,2019,2,forest edge beside a track; whole square cleared by 2019
+Q039,tree,other,2025,3,mixed stand felled between 2023 and 2025
+Q040,tree,tree,never,1,group of garden trees fills about the upper half of the square
+Q041,other,other,,2,narrow grassy clearing between woods; one tree in the corner
+Q042,tree,other,2023,1,low dense woodland or maquis with a track in 2013; housing site from 2023
+Q043,tree,other,2015,2,conifer stand felled by 2015; young regrowth still open in 2026
+Q044,tree,other,2015,3,forest in 2013; bare earthworks 2015; built-up later
+Q045,tree,other,2015,2,forest partly opened in 2015; open pit 2017; water later
+Q046,tree,tree,never,3,closed broadleaf forest
+Q047,tree,other,2017,2,earthworks edge cuts through the square in 2017; fully cleared 2019
+Q048,tree,tree,never,2,closed forest; paler canopy in 2013 only (stress or haze)
+Q049,tree,other,2015,2,light green open patch in 2015; partly regrown 2019; bare site from 2023
+Q050,other,other,,3,house and garden in a village
+Q051,tree,tree,never,2,forest; narrow track along the east side closes over later
+Q052,tree,other,2023,2,conifer stand felled by 2023; low patchy regrowth in 2026
+Q053,tree,other,2017,3,closed forest in 2013; open pit from 2017
+Q054,tree,other,2019,2,bare pad cut into forest in 2019; larger clearing in 2026
+Q055,tree,tree,never,3,closed broadleaf forest
+Q056,other,tree,,1,edge of clearing and conifers in 2013; conifers with a track end in 2026
+Q057,tree,other,2017,1,narrow wooded headland at a lake shore in 2013; filled ground from 2017; no 2015 chip
+Q058,tree,other,2019,1,small bare patch at forest edge covers about half of the square since 2019
+Q059,tree,other,2023,3,closed forest until 2021; cleared by 2023
+Q060,tree,tree,never,2,forest beside a lighter open strip in the south east
+Q061,other,other,,2,edge of a conifer block; only the west third of the square is trees
+Q062,tree,tree,never,3,closed broadleaf forest; no 2015 data
+Q063,tree,other,2025,1,forest road through conifers fills about 40 percent of the square; widened and cleared by 2025
+Q064,tree,tree,never,2,forest edge beside houses; east rim of the square is open
+Q065,tree,other,2021,2,wood edge; upper two thirds of the square felled by 2021; low regrowth later
+Q066,tree,other,2017,2,clearing edge cuts half of the square in 2017; fully bare quarry from 2021
+Q067,tree,other,2015,2,forest with a faint track in 2013; widened bare road and verge from 2015
+Q068,tree,tree,never,2,wood edge at a field; field covers about the west 40 percent
+Q069,tree,other,2017,1,wood edge in a village in 2013; small open patch from 2017; bare soil 2025
+Q070,tree,tree,never,3,closed broadleaf forest; brownish patches in 2019 lie beside the square
+Q071,other,other,,2,garden and field mosaic with a path in 2013; bare building ground from 2021
+Q072,tree,other,2025,3,closed mixed forest until 2023; cleared by 2025
+Q073,tree,other,2017,3,forest beside a road until 2015; large construction site from 2017
+Q074,tree,tree,never,2,dark conifer or evergreen stand; somewhat open in 2013
+Q075,tree,other,2017,2,closed forest in 2013; only low pale green growth in 2017; earthworks from 2019; no 2015 data
+Q076,other,other,,2,field corner beside a stream; bare in 2013; grass and a few stream trees in 2026
+Q077,other,other,,2,green strip between houses and conifers; grass and shrubs with single trees
+Q078,tree,tree,never,3,closed broadleaf forest on a peninsula
+Q079,tree,other,2025,3,closed forest until 2023; road junction from 2025
+Q080,tree,other,2015,3,closed forest in 2013; construction ground from 2015
+Q081,other,other,,1,park road and lawn cover more than half; trees only in the north west part
+Q082,tree,tree,2017,1,wide strip cut by 2017 and grown back; narrower strip clips the north east since 2023
+Q083,tree,other,2015,2,broken broadleaf cover in 2013; motorway site from 2015
+Q084,tree,other,2019,2,small tree group at a clearing edge; bare platform from 2019
+Q085,tree,other,2023,3,closed forest until 2021; cleared by 2023 and built over
+Q086,tree,tree,2017,2,conifer stand clear-cut by 2017; smooth dense young growth looks closed in 2026
+Q087,tree,tree,never,1,small broadleaf group between conifer stands beside a track; partly thinned in 2026
+Q088,tree,other,2025,1,forest road fills about 40 percent of the square; second strip cleared by 2025; low verge in 2026
+Q089,tree,other,2021,2,narrow conifer belt between roads; cleared by 2021; grass and shrubs in 2026
+Q090,tree,tree,2017,2,cleared corridor crosses the square in 2017; grown back and closed by 2026
+Q091,tree,tree,never,3,closed broadleaf forest; narrow track partly hidden by crowns
+Q092,tree,tree,never,1,new clearing takes about 40 percent of the square in 2025; forest in the south east part stays
+Q093,tree,tree,never,3,closed broadleaf forest; no 2015 data
+Q094,other,other,,2,field corner beside a road; crops with a few roadside trees
+Q095,tree,tree,never,3,closed mixed forest
+Q096,tree,tree,never,1,open conifer planting on poor ground; cover near half; thinner in 2026
+Q097,tree,other,2017,1,forest crossed by a track in 2013; wide cleared strip from 2017
+Q098,tree,tree,never,2,mixed forest with small gaps
+Q099,tree,tree,never,3,closed broadleaf forest; 2015 chip partly missing
+Q100,tree,tree,never,2,clear-cut of 2021 takes about the west 40 percent; remaining trees fill the rest
+Q101,tree,other,2019,1,plantation cleared by 2019; pale thin strip crosses the young green growth in 2026
+Q102,tree,tree,never,1,wood edge at a field; open dark canopy fills about half of the square
+Q103,tree,tree,never,3,closed broadleaf forest
+Q104,tree,tree,never,2,new forest track crosses the square in 2023; stand beside it thinned
+Q105,tree,tree,never,3,closed broadleaf forest
+Q106,tree,other,2025,3,forest edge above a bare field until 2023; clear-cut by 2025
+Q107,tree,tree,never,2,somewhat open broadleaf wood in 2013; crowns closed later
+Q108,tree,tree,never,3,closed broadleaf forest
+Q109,tree,tree,never,3,closed broadleaf forest; 2015 chip partly missing
+Q110,tree,other,2019,1,plantation cleared by 2019; bright low-looking green growth since 2021; may be young trees
+Q111,tree,other,2021,2,edge of a clear-cut takes most of the square in 2021; thin low growth in 2026
+Q112,other,other,,3,houses and street in a settlement
+Q113,tree,tree,never,2,closed broadleaf forest; small bare spot in the square 2019 and 2021
+Q114,tree,other,2017,2,forest beside a road in 2013; bright construction ground from 2017; no 2015 data
+Q115,other,other,,1,road and verge at forest edge cover about half of the square; no 2015 data
+Q116,tree,other,2015,2,closed forest in 2013; clearing edge takes about half of the square in 2015; motorway junction from 2017
+Q117,tree,other,2015,1,forest corner beside a road in 2013; only a thin remnant strip in 2015; airport ground later
+Q118,tree,tree,never,2,somewhat open dark conifer stand on a headland; track touches the corner
+Q119,other,other,,1,narrow stream or pond with a tree strip on one bank; rest is field
+Q120,other,other,,2,farm building and yard between fields; few garden trees
+Q121,tree,other,2021,1,bright green growth beside a field corner in 2013; may be partly shrubs; bare ground and road from 2021; no 2019 chip
+Q122,tree,other,2021,3,conifer stand clear-cut by 2021; low patchy regrowth in 2026
+Q123,tree,tree,never,3,closed broadleaf forest
+Q124,tree,other,2019,2,conifer stand mostly felled by 2019; grass and shrubs with patchy young growth in 2026
+Q125,tree,tree,never,3,closed broadleaf forest; felling tracks in 2025 stay west of the square
+Q126,tree,tree,never,3,closed forest beside a track
+Q127,tree,tree,2017,2,cleared wedge in 2017 then dense regrowth
+Q128,tree,tree,never,3,closed mixed forest
+Q129,tree,tree,never,1,tree rows and grass strip at forest edge
+Q130,tree,other,2015,2,forest edge cleared before 2015 then motorway
+Q131,tree,other,2019,2,garden trees replaced by road works
+Q132,tree,tree,never,2,thinning with skid trails in 2017 canopy stays
+Q133,tree,tree,never,3,closed broadleaf forest
+Q134,tree,tree,never,3,closed forest
+Q135,tree,other,2017,2,cleared in 2017 regrowth still patchy in 2026
+Q136,other,other,,2,scrub slope at track junction
+Q137,tree,other,2025,2,forest edge after 2021 cut then bare
+Q138,other,other,,1,road verge at forest edge then quarry
+Q139,tree,tree,never,1,plantation corner beside track
+Q140,tree,other,2023,2,tree clump removed for building plots
+Q141,tree,tree,never,3,closed broadleaf forest
+Q142,tree,other,2019,1,forest beside cleared strip then open pit
+Q143,tree,other,2015,2,conifer patch removed before 2015 then huge building
+Q144,tree,tree,never,3,closed broadleaf forest
+Q145,tree,other,2026,2,open woodland partly cleared in 2026
+Q146,tree,tree,never,3,closed broadleaf forest beside a track
+Q147,tree,other,2023,3,burnt in 2023 then cleared
+Q148,tree,other,2025,2,power line corridor regrowth cut by 2025
+Q149,tree,other,2019,3,forest cleared for quarry
+Q150,tree,other,2015,3,forest cleared before 2015 then building site
+Q151,other,other,,1,forest edge half track and bare strip
+Q152,tree,tree,never,3,closed broadleaf forest beside a track
+Q153,other,tree,,1,small garden gap in forest that closes
+Q154,tree,tree,never,3,closed broadleaf forest
+Q155,other,other,,1,industrial plot half roof half greenery
+Q156,tree,tree,never,3,closed broadleaf forest
+Q157,tree,tree,2015,3,conifers felled by 2015 and closed again as young plantation
+Q158,tree,tree,never,3,closed broadleaf forest
+Q159,tree,other,2015,1,narrow tree row at field edge then large paved area
+Q160,tree,other,2017,1,forest edge beside track cleared then road works
+Q161,tree,other,2021,1,open pine stand partly cut in 2021 then built
+Q162,other,other,,2,road junction and yard at forest edge
+Q163,tree,other,2021,2,conifers felled by 2021 low green regrowth in 2026
+Q164,tree,other,2023,2,trees beside road removed for reservoir shore
+Q165,tree,tree,never,2,forest beside track thinned about 2023
+Q166,tree,tree,never,3,closed forest
+Q167,other,other,,2,grass and bare plot at plantation corner
+Q168,tree,tree,never,3,closed broadleaf forest
+Q169,tree,tree,never,2,forest crossed by a narrow track
+Q170,tree,other,2025,2,quarry edge moved into the square
+Q171,tree,other,2023,1,garden trees between plots partly cleared
+Q172,tree,tree,never,3,closed broadleaf forest
+Q173,tree,other,2025,1,new road cuts into forest edge about half left
+Q174,tree,tree,never,3,forest between two narrow lanes
+Q175,tree,tree,never,3,forest beside track
+Q176,other,other,,2,urban green plot with sports pitch
+Q177,tree,tree,never,2,forest with small cut patches nearby in 2021
+Q178,tree,tree,never,2,new road clips only the corner of the square
+Q179,other,other,,2,highway verge below forest edge
+Q180,tree,tree,never,3,closed broadleaf forest
+Q181,tree,tree,2015,1,patchy woodland cleared by 2015 then plantation rows closed
+Q182,tree,tree,never,2,trees beside village houses
+Q183,tree,tree,never,3,closed broadleaf forest between tracks
+Q184,tree,tree,never,3,closed forest with a very small gap
+Q185,other,other,,1,bare strip and houses at forest edge
+Q186,tree,other,2015,2,wide tree belt between bare fields removed then roads
+Q187,tree,other,2017,2,woodland cleared for motorway and no 2015 data
+Q188,tree,other,2023,2,trees below road thinned in 2021 and cleared after
+Q189,tree,tree,never,3,closed broadleaf forest beside a track
+Q190,tree,other,2021,3,forest cleared for quarry
+Q191,tree,tree,never,3,closed broadleaf forest
+Q192,tree,tree,never,1,small grove at a track junction with gaps
+Q193,other,other,,1,shrubs and small tree clump about half then cleared around
+Q194,tree,other,2021,2,forest edge cut by a new bare strip
+Q195,tree,other,2017,1,forest at track junction cleared wider by 2017
+Q196,tree,other,2025,1,new forest road through the middle takes about half
+Q197,tree,tree,never,3,closed forest touching a bare field corner
+Q198,tree,tree,never,1,quarry edges cut two sides but trees still over half
+Q199,tree,tree,never,2,new forest road only along the lower edge
+Q200,tree,other,2017,2,cleared by 2017 then regrowth and built after 2021
+Q201,tree,tree,never,3,closed broadleaf forest
+Q202,tree,tree,never,3,forest with narrow skid trails in 2017
+Q203,tree,other,2021,3,conifers beside a track felled then bare pit
+Q204,other,other,,2,houses and road with a few street trees
+Q205,tree,other,2017,1,open woodland with a track cut by pit edge then all bare
+Q206,tree,other,2019,1,wide new road through forest takes a bit over half
+Q207,tree,tree,never,3,closed conifer stand
+Q208,tree,tree,never,2,forest strip touching a bare plot corner
+Q209,other,other,,3,crop fields
+Q210,other,other,,2,track with dry verge between forest
+Q211,tree,tree,never,3,closed broadleaf forest with a tiny gap at one corner
+Q212,tree,other,2019,2,trees with a track cleared by 2019 then low scrub
+Q213,tree,tree,never,3,closed broadleaf forest and no 2015 data
+Q214,tree,tree,never,2,forest strip between new buildings and a field
+Q215,other,other,,2,farm plots and lane with a few garden trees
+Q216,tree,other,2015,3,dark forest beside motorway replaced by a building site
+Q217,other,other,,1,small green patch in open pit in 2013 looks like thin scrub then bare
+Q218,tree,tree,never,3,closed broadleaf forest
+Q219,tree,other,2021,3,woodland cleared to a bare field by 2021
+Q220,tree,tree,never,3,closed broadleaf forest
+Q221,tree,other,2023,1,forest at a track then bare white site takes a bit over half
+Q222,tree,other,2019,2,forest edge removed for a cut slope then thin regrowth
+Q223,tree,other,2017,1,tree belt opened for a wide dirt road about half left
+Q224,tree,other,2017,2,open woodland replaced by quarry
+Q225,tree,other,2025,2,new wide bare strip takes most of the square
+Q226,tree,tree,never,3,closed broadleaf forest with only a small cloud nearby in 2015
+Q227,tree,other,2025,1,garden trees by the shore about half then a new building
+Q228,tree,tree,never,1,small urban grove a bit over half beside buildings
+Q229,other,other,,1,open patch on a forest path about half of the square
+Q230,tree,other,2021,3,forest cleared for a quarry or dump
+Q231,tree,tree,never,2,forest beside a road with a small cut next to it in 2019
+Q232,tree,tree,never,3,closed broadleaf forest
+Q233,tree,other,2017,2,urban tree plot paved over by 2017 and already thinner in 2015
+Q234,tree,tree,never,3,closed broadleaf forest
+Q235,tree,tree,never,1,hedge trees between two small fields just over half
+Q236,tree,tree,2017,1,forest cut back between buildings by 2017 then crowns closed again
+Q237,tree,other,2017,3,forest replaced by bare earthworks and no 2015 data in the square
+Q238,tree,other,2017,2,tree patch in a quarry area cleared by 2017
+Q239,tree,other,2015,1,end of a tree belt about half to two thirds then road works
+Q240,tree,tree,never,2,new road in 2025 only along the left edge
+Q241,tree,tree,never,3,closed broadleaf forest
+Q242,tree,tree,2015,2,conifer stand felled by 2015 then dark closed young conifers again
+Q243,tree,tree,2017,1,strip felled by 2017 then dark young planting looks closed by 2026
+Q244,tree,tree,2017,1,forest road through the square and lower side felled by 2017 then dense regrowth
+Q245,tree,tree,never,3,closed broadleaf forest with cloud shadow in 2015
+Q246,tree,other,2025,3,forest cut to a bare ring by 2025 then quarry
+Q247,tree,tree,never,1,forest edge with a field lane along the lower side just over half trees
+Q248,tree,other,2021,2,wood beside a track cleared by 2021 with a tree strip left at the right edge
+Q249,tree,tree,never,3,closed broadleaf forest with light thinning nearby in 2025
+Q250,tree,tree,never,3,closed broadleaf forest

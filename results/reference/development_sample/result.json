@@ -1,0 +1,177 @@
+{
+ "n": 240,
+ "agree_loss": 0.9,
+ "kappa_loss": 0.7790055248618785,
+ "agree_all": 0.85,
+ "settled": 36,
+ "final": {
+  "loss_found": {
+   "A": [
+    60,
+    100
+   ],
+   "B": [
+    8,
+    30
+   ],
+   "C": [
+    13,
+    60
+   ],
+   "D": [
+    2,
+    50
+   ]
+  },
+  "users_accuracy": 0.6,
+  "users_accuracy_ci": 0.09650372892779685,
+  "loss_ha": 21584.84966666667,
+  "ci_ha": 13401.927596813768,
+  "producers_accuracy": 0.3110292683839092,
+  "producers_accuracy_ci": 0.19555007487167692,
+  "tree_2013": {
+   "A": 0.61,
+   "B": 0.6,
+   "C": 0.6833333333333333,
+   "D": 0.86
+  },
+  "table": {
+   "A": {
+    "tree>other": 60,
+    "other>other": 39,
+    "tree>tree": 1
+   },
+   "B": {
+    "other>other": 12,
+    "tree>tree": 10,
+    "tree>other": 8
+   },
+   "C": {
+    "tree>tree": 28,
+    "other>other": 18,
+    "tree>other": 13,
+    "other>tree": 1
+   },
+   "D": {
+    "tree>tree": 41,
+    "other>other": 7,
+    "tree>other": 2
+   }
+  }
+ },
+ "reader_a": {
+  "loss_found": {
+   "A": [
+    61,
+    100
+   ],
+   "B": [
+    7,
+    30
+   ],
+   "C": [
+    12,
+    60
+   ],
+   "D": [
+    2,
+    50
+   ]
+  },
+  "users_accuracy": 0.61,
+  "users_accuracy_ci": 0.09608059748003867,
+  "loss_ha": 21217.33,
+  "ci_ha": 13391.895474012534,
+  "producers_accuracy": 0.32169042947439663,
+  "producers_accuracy_ci": 0.2052859111232676,
+  "tree_2013": {
+   "A": 0.62,
+   "B": 0.6,
+   "C": 0.6666666666666666,
+   "D": 0.92
+  },
+  "table": {
+   "A": {
+    "tree>other": 61,
+    "other>other": 38,
+    "tree>tree": 1
+   },
+   "B": {
+    "other>other": 12,
+    "tree>tree": 11,
+    "tree>other": 7
+   },
+   "C": {
+    "tree>tree": 28,
+    "other>other": 19,
+    "tree>other": 12,
+    "other>tree": 1
+   },
+   "D": {
+    "tree>tree": 44,
+    "other>other": 3,
+    "tree>other": 2,
+    "other>tree": 1
+   }
+  }
+ },
+ "reader_b": {
+  "loss_found": {
+   "A": [
+    61,
+    100
+   ],
+   "B": [
+    10,
+    30
+   ],
+   "C": [
+    12,
+    60
+   ],
+   "D": [
+    1,
+    50
+   ]
+  },
+  "users_accuracy": 0.61,
+  "users_accuracy_ci": 0.09608059748003867,
+  "loss_ha": 16996.616,
+  "ci_ha": 9704.292592579195,
+  "producers_accuracy": 0.4015747605288017,
+  "producers_accuracy_ci": 0.2309919359359319,
+  "tree_2013": {
+   "A": 0.61,
+   "B": 0.5,
+   "C": 0.6333333333333333,
+   "D": 0.84
+  },
+  "table": {
+   "A": {
+    "tree>other": 61,
+    "other>other": 39
+   },
+   "B": {
+    "other>other": 13,
+    "tree>other": 10,
+    "tree>tree": 5,
+    "other>tree": 2
+   },
+   "C": {
+    "tree>tree": 26,
+    "other>other": 22,
+    "tree>other": 12
+   },
+   "D": {
+    "tree>tree": 41,
+    "other>other": 8,
+    "tree>other": 1
+   }
+  }
+ },
+ "timing": {
+  "n": 56,
+  "inside_interval": 0.8392857142857143,
+  "within_one_year": 0.9107142857142857
+ }
+}

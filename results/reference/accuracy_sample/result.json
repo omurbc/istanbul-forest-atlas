@@ -1,0 +1,189 @@
+{
+ "n": 250,
+ "agree_loss": 0.912,
+ "kappa_loss": 0.8141891891891893,
+ "agree_all": 0.864,
+ "settled": 34,
+ "final": {
+  "loss_found": {
+   "A": [
+    74,
+    90
+   ],
+   "B": [
+    13,
+    30
+   ],
+   "C": [
+    9,
+    40
+   ],
+   "D": [
+    1,
+    90
+   ]
+  },
+  "users_accuracy": 0.8222222222222222,
+  "users_accuracy_ci": 0.07943180102459131,
+  "loss_ha": 19136.21777777778,
+  "ci_ha": 5600.121653255973,
+  "producers_accuracy": 0.5309838307767307,
+  "producers_accuracy_ci": 0.15486429417298778,
+  "tree_2013": {
+   "A": 0.8888888888888888,
+   "B": 0.7333333333333333,
+   "C": 0.625,
+   "D": 0.8888888888888888
+  },
+  "table": {
+   "A": {
+    "tree>other": 74,
+    "other>other": 10,
+    "tree>tree": 6
+   },
+   "B": {
+    "tree>other": 13,
+    "tree>tree": 9,
+    "other>other": 7,
+    "other>tree": 1
+   },
+   "C": {
+    "tree>tree": 16,
+    "other>other": 13,
+    "tree>other": 9,
+    "other>tree": 2
+   },
+   "D": {
+    "tree>tree": 79,
+    "other>other": 8,
+    "other>tree": 2,
+    "tree>other": 1
+   }
+  }
+ },
+ "reader_a": {
+  "loss_found": {
+   "A": [
+    76,
+    90
+   ],
+   "B": [
+    13,
+    30
+   ],
+   "C": [
+    10,
+    40
+   ],
+   "D": [
+    1,
+    90
+   ]
+  },
+  "users_accuracy": 0.8444444444444444,
+  "users_accuracy_ci": 0.07529902842340812,
+  "loss_ha": 19720.63,
+  "ci_ha": 5609.119517847882,
+  "producers_accuracy": 0.5291739890888092,
+  "producers_accuracy_ci": 0.15008024433542713,
+  "tree_2013": {
+   "A": 0.9111111111111111,
+   "B": 0.8,
+   "C": 0.65,
+   "D": 0.8888888888888888
+  },
+  "table": {
+   "A": {
+    "tree>other": 76,
+    "other>other": 8,
+    "tree>tree": 6
+   },
+   "B": {
+    "tree>other": 13,
+    "tree>tree": 11,
+    "other>other": 6
+   },
+   "C": {
+    "tree>tree": 16,
+    "other>other": 12,
+    "tree>other": 10,
+    "other>tree": 2
+   },
+   "D": {
+    "tree>tree": 79,
+    "other>other": 8,
+    "other>tree": 2,
+    "tree>other": 1
+   }
+  }
+ },
+ "reader_b": {
+  "loss_found": {
+   "A": [
+    73,
+    90
+   ],
+   "B": [
+    10,
+    30
+   ],
+   "C": [
+    6,
+    40
+   ],
+   "D": [
+    3,
+    90
+   ]
+  },
+  "users_accuracy": 0.8111111111111111,
+  "users_accuracy_ci": 0.08132132559758393,
+  "loss_ha": 22389.344444444443,
+  "ci_ha": 8931.353153164462,
+  "producers_accuracy": 0.44770007161144615,
+  "producers_accuracy_ci": 0.17918147093751696,
+  "tree_2013": {
+   "A": 0.8555555555555555,
+   "B": 0.7,
+   "C": 0.55,
+   "D": 0.9
+  },
+  "table": {
+   "A": {
+    "tree>other": 73,
+    "other>other": 12,
+    "tree>tree": 4,
+    "unsure>other": 1
+   },
+   "B": {
+    "tree>tree": 11,
+    "tree>other": 10,
+    "other>other": 8,
+    "other>tree": 1
+   },
+   "C": {
+    "other>other": 16,
+    "tree>tree": 16,
+    "tree>other": 6,
+    "other>tree": 1,
+    "unsure>unsure": 1
+   },
+   "D": {
+    "tree>tree": 78,
+    "other>other": 8,
+    "tree>other": 3,
+    "other>tree": 1
+   }
+  }
+ },
+ "timing": {
+  "n": 65,
+  "inside_interval": 0.8307692307692308,
+  "within_one_year": 0.8923076923076924
+ },
+ "missed_disturbance": {
+  "nbr_back_in_range_2026": 12,
+  "n": 13,
+  "limit_2026": -0.2606859505176544
+ }
+}
