@@ -1,0 +1,38 @@
+[
+ {
+  "class": "Tree cover",
+  "train": 1936336,
+  "val": 246699,
+  "test": 622462
+ },
+ {
+  "class": "Shrub/grass",
+  "train": 312790,
+  "val": 55350,
+  "test": 92853
+ },
+ {
+  "class": "Cropland",
+  "train": 472830,
+  "val": 92527,
+  "test": 146223
+ },
+ {
+  "class": "Built-up",
+  "train": 439689,
+  "val": 40079,
+  "test": 160756
+ },
+ {
+  "class": "Bare/mine",
+  "train": 30716,
+  "val": 5117,
+  "test": 5377
+ },
+ {
+  "class": "Water",
+  "train": 99123,
+  "val": 10181,
+  "test": 12431
+ }
+]

@@ -1,0 +1,16 @@
+Measure,RF,CNN
+"Tree loss, two dates 2013 vs 2026 (ha)",15128.0,15652.0
+"Tree gain, two dates (ha)",46974.0,42725.0
+"Permanent loss, annual 2014-2025 (ha)",12621.0,12358.0
+"Disturbance incl. regrowth, 2014-2025 (ha)",20979.0,20690.0
+Disturbed area regrown by 2026 (%),37.6,36.2
+"Established gain, annual (ha)",13509.0,14584.0
+Hansen loss 2014-2025 (ha),16257.0,16257.0
+"Annual r with Hansen, permanent loss",0.49,0.48
+"Annual r with Hansen, disturbance",0.82,0.82
+"Hansen loss inside our disturbance, 1-px (%)",84.2,83.7
+Same loss year as Hansen (%),72.4,72.3
+Loss year within 1 year (%),93.0,92.9
+Northern zone: permanent loss (ha),6418.0,6344.0
+Northern zone: Hansen loss (ha),6274.0,6274.0
+Northern zone: annual r with Hansen,0.92,0.91

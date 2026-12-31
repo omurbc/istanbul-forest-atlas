@@ -1,0 +1,6 @@
+| Dataset                                 | Provider                                | Resolution           | Date                                        | Use                                     |
+|:----------------------------------------|:----------------------------------------|:---------------------|:--------------------------------------------|:----------------------------------------|
+| Landsat 8/9 OLI Collection 2 Level-2 SR | USGS (via Microsoft Planetary Computer) | 30 m                 | every summer 2013-2026, 164 scenes searched | Model input, all epochs                 |
+| ESA WorldCover v200                     | ESA / Copernicus                        | 10 m                 | 2021                                        | Training and test labels                |
+| Hansen Global Forest Change v1.13       | Univ. of Maryland                       | 1 arc-second (~30 m) | 2001-2025                                   | Comparison of tree-cover loss; sea mask |
+| geoBoundaries TUR ADM1                  | geoBoundaries (OSM-based)               | vector               | 2021                                        | Province boundary                       |

@@ -1,0 +1,19 @@
+{
+ "loss_2018_2023": {
+  "ha": 4293,
+  "io_tree_2017_ha": 3325,
+  "gone_in_io_2023_pct": 60.9
+ },
+ "loss_2019_2022": {
+  "ha": 2888,
+  "io_tree_2017_ha": 2308,
+  "gone_in_io_2023_pct": 62.8
+ },
+ "undisturbed": {
+  "ha": 243531,
+  "io_tree_2017_ha": 221948,
+  "gone_in_io_2023_pct": 1.8
+ },
+ "io_gone_2017_2023_ha": 8978,
+ "io_gone_that_we_map_as_disturbed_pct": 48.8
+}
