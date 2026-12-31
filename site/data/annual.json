@@ -1,0 +1,2132 @@
+{
+ "years": [
+  {
+   "year": 2013,
+   "loss_ha": 0,
+   "hansen_ha": 1357,
+   "tree_ha": 274454,
+   "gap_pct": 0.0,
+   "classes": {
+    "Tree cover": 274454,
+    "Shrub/grass": 71156,
+    "Cropland": 99159,
+    "Built-up": 80112,
+    "Bare/mine": 6695,
+    "Water": 13107
+   }
+  },
+  {
+   "year": 2014,
+   "loss_ha": 1138,
+   "hansen_ha": 1788,
+   "tree_ha": 278478,
+   "gap_pct": 4.7,
+   "classes": {
+    "Tree cover": 279903,
+    "Shrub/grass": 93386,
+    "Cropland": 74922,
+    "Built-up": 78299,
+    "Bare/mine": 6260,
+    "Water": 11913
+   }
+  },
+  {
+   "year": 2015,
+   "loss_ha": 2079,
+   "hansen_ha": 1995,
+   "tree_ha": 282655,
+   "gap_pct": 7.8,
+   "classes": {
+    "Tree cover": 288786,
+    "Shrub/grass": 62193,
+    "Cropland": 86004,
+    "Built-up": 86301,
+    "Bare/mine": 8081,
+    "Water": 13318
+   }
+  },
+  {
+   "year": 2016,
+   "loss_ha": 1754,
+   "hansen_ha": 1476,
+   "tree_ha": 287632,
+   "gap_pct": 0.0,
+   "classes": {
+    "Tree cover": 287011,
+    "Shrub/grass": 61268,
+    "Cropland": 86181,
+    "Built-up": 87434,
+    "Bare/mine": 9833,
+    "Water": 12956
+   }
+  },
+  {
+   "year": 2017,
+   "loss_ha": 1127,
+   "hansen_ha": 1920,
+   "tree_ha": 287415,
+   "gap_pct": 0.1,
+   "classes": {
+    "Tree cover": 291069,
+    "Shrub/grass": 59869,
+    "Cropland": 81523,
+    "Built-up": 90608,
+    "Bare/mine": 9215,
+    "Water": 12400
+   }
+  },
+  {
+   "year": 2018,
+   "loss_ha": 582,
+   "hansen_ha": 1505,
+   "tree_ha": 288718,
+   "gap_pct": 10.7,
+   "classes": {
+    "Tree cover": 288016,
+    "Shrub/grass": 93699,
+    "Cropland": 52293,
+    "Built-up": 85414,
+    "Bare/mine": 9490,
+    "Water": 15771
+   }
+  },
+  {
+   "year": 2019,
+   "loss_ha": 711,
+   "hansen_ha": 860,
+   "tree_ha": 288427,
+   "gap_pct": 7.4,
+   "classes": {
+    "Tree cover": 290281,
+    "Shrub/grass": 89324,
+    "Cropland": 58834,
+    "Built-up": 83197,
+    "Bare/mine": 8257,
+    "Water": 14791
+   }
+  },
+  {
+   "year": 2020,
+   "loss_ha": 709,
+   "hansen_ha": 1517,
+   "tree_ha": 287198,
+   "gap_pct": 0.1,
+   "classes": {
+    "Tree cover": 292554,
+    "Shrub/grass": 66732,
+    "Cropland": 76935,
+    "Built-up": 89093,
+    "Bare/mine": 7294,
+    "Water": 12075
+   }
+  },
+  {
+   "year": 2021,
+   "loss_ha": 787,
+   "hansen_ha": 1662,
+   "tree_ha": 290805,
+   "gap_pct": 0.0,
+   "classes": {
+    "Tree cover": 284870,
+    "Shrub/grass": 70469,
+    "Cropland": 81817,
+    "Built-up": 89668,
+    "Bare/mine": 5952,
+    "Water": 11908
+   }
+  },
+  {
+   "year": 2022,
+   "loss_ha": 682,
+   "hansen_ha": 944,
+   "tree_ha": 283411,
+   "gap_pct": 0.0,
+   "classes": {
+    "Tree cover": 302544,
+    "Shrub/grass": 63438,
+    "Cropland": 67509,
+    "Built-up": 92800,
+    "Bare/mine": 5931,
+    "Water": 12461
+   }
+  },
+  {
+   "year": 2023,
+   "loss_ha": 822,
+   "hansen_ha": 1023,
+   "tree_ha": 285628,
+   "gap_pct": 0.0,
+   "classes": {
+    "Tree cover": 273763,
+    "Shrub/grass": 62681,
+    "Cropland": 93109,
+    "Built-up": 99728,
+    "Bare/mine": 5139,
+    "Water": 10263
+   }
+  },
+  {
+   "year": 2024,
+   "loss_ha": 967,
+   "hansen_ha": 695,
+   "tree_ha": 278595,
+   "gap_pct": 0.0,
+   "classes": {
+    "Tree cover": 289142,
+    "Shrub/grass": 60657,
+    "Cropland": 81588,
+    "Built-up": 94522,
+    "Bare/mine": 6490,
+    "Water": 12284
+   }
+  },
+  {
+   "year": 2025,
+   "loss_ha": 1000,
+   "hansen_ha": 871,
+   "tree_ha": 285755,
+   "gap_pct": 0.0,
+   "classes": {
+    "Tree cover": 277988,
+    "Shrub/grass": 56245,
+    "Cropland": 83243,
+    "Built-up": 96857,
+    "Bare/mine": 18236,
+    "Water": 12114
+   }
+  },
+  {
+   "year": 2026,
+   "loss_ha": 0,
+   "hansen_ha": null,
+   "tree_ha": 302447,
+   "gap_pct": 0.0,
+   "classes": {
+    "Tree cover": 302447,
+    "Shrub/grass": 59094,
+    "Cropland": 66864,
+    "Built-up": 95789,
+    "Bare/mine": 7192,
+    "Water": 13297
+   }
+  }
+ ],
+ "loss_total_ha": 12358,
+ "loss_total_rf_ha": 12621,
+ "gain_ha": 14584,
+ "loss_to": {
+  "Tree cover": 3596,
+  "Shrub/grass": 3849,
+  "Cropland": 555,
+  "Built-up": 2629,
+  "Bare/mine": 1553,
+  "Water": 172
+ },
+ "disturbed_ha": 20690,
+ "regrown_pct": 36,
+ "regrown_ha": 7481,
+ "nbr_limit": [
+  -0.313,
+  -0.235,
+  -0.269,
+  -0.272,
+  -0.257,
+  -0.241,
+  -0.246,
+  -0.271,
+  -0.238,
+  -0.263,
+  -0.248,
+  -0.269,
+  -0.278,
+  -0.261
+ ],
+ "hansen": {
+  "r": 0.48,
+  "year_within_1": 93,
+  "overlap_1px": 76,
+  "r_disturbance": 0.82,
+  "total_2014_2025_ha": 16257
+ },
+ "loss_check": {
+  "n": 250,
+  "confirmed": 74,
+  "of": 90,
+  "pct": 82,
+  "ci": 8,
+  "full_ha": 19100,
+  "full_ci_ha": 5600
+ },
+ "accuracy": {
+  "rf": {
+   "OA": 0.934,
+   "kappa": 0.887,
+   "macro_F1": 0.841,
+   "F1": {
+    "Tree cover": 0.978,
+    "Shrub/grass": 0.706,
+    "Cropland": 0.857,
+    "Built-up": 0.964,
+    "Bare/mine": 0.56,
+    "Water": 0.982
+   }
+  },
+  "cnn": {
+   "OA": 0.96,
+   "kappa": 0.931,
+   "macro_F1": 0.905,
+   "F1": {
+    "Tree cover": 0.985,
+    "Shrub/grass": 0.816,
+    "Cropland": 0.926,
+    "Built-up": 0.977,
+    "Bare/mine": 0.739,
+    "Water": 0.986
+   }
+  }
+ },
+ "base_dates": {
+  "2013": "20130730",
+  "2014": "20140701",
+  "2015": "20150720",
+  "2016": "20160722",
+  "2017": "20170725",
+  "2018": "20180813",
+  "2019": "20190731",
+  "2020": "20200802",
+  "2021": "20210805",
+  "2022": "20220723",
+  "2023": "20230726",
+  "2024": "20240813",
+  "2025": "20250723",
+  "2026": "20260718"
+ },
+ "districts": [
+  {
+   "district": "Arnavutköy",
+   "tree_2013_ha": 18756,
+   "loss_ha": 4023,
+   "classes_2013": [
+    18756,
+    11080,
+    10728,
+    2856,
+    997,
+    3374
+   ],
+   "classes_2026": [
+    18606,
+    10691,
+    6880,
+    7101,
+    1756,
+    2766
+   ],
+   "loss_pct_of_2013_tree": 21.451,
+   "hansen_ha": 3823,
+   "peak_year": 2015,
+   "by_year": {
+    "2014": 246,
+    "2015": 1331,
+    "2016": 1057,
+    "2017": 420,
+    "2018": 98,
+    "2019": 239,
+    "2020": 139,
+    "2021": 94,
+    "2022": 34,
+    "2023": 125,
+    "2024": 120,
+    "2025": 120
+   },
+   "loss_to": {
+    "Tree cover": 517,
+    "Shrub/grass": 1506,
+    "Cropland": 170,
+    "Built-up": 1436,
+    "Bare/mine": 339,
+    "Water": 56
+   },
+   "disturbed_ha": 5334,
+   "regrown_ha": 1155,
+   "lat": 41.2481,
+   "lon": 28.6815
+  },
+  {
+   "district": "Şile",
+   "tree_2013_ha": 62979,
+   "loss_ha": 1523,
+   "classes_2013": [
+    62979,
+    10853,
+    1275,
+    733,
+    1272,
+    1222
+   ],
+   "classes_2026": [
+    68270,
+    6213,
+    386,
+    1192,
+    1072,
+    1195
+   ],
+   "loss_pct_of_2013_tree": 2.419,
+   "hansen_ha": 2860,
+   "peak_year": 2024,
+   "by_year": {
+    "2014": 64,
+    "2015": 100,
+    "2016": 127,
+    "2017": 162,
+    "2018": 98,
+    "2019": 105,
+    "2020": 134,
+    "2021": 108,
+    "2022": 128,
+    "2023": 116,
+    "2024": 197,
+    "2025": 185
+   },
+   "loss_to": {
+    "Tree cover": 579,
+    "Shrub/grass": 398,
+    "Cropland": 21,
+    "Built-up": 76,
+    "Bare/mine": 429,
+    "Water": 19
+   },
+   "disturbed_ha": 3002,
+   "regrown_ha": 1343,
+   "lat": 41.0891,
+   "lon": 29.6414
+  },
+  {
+   "district": "Eyüpsultan",
+   "tree_2013_ha": 14048,
+   "loss_ha": 1401,
+   "classes_2013": [
+    14048,
+    4147,
+    915,
+    2325,
+    789,
+    791
+   ],
+   "classes_2026": [
+    14531,
+    3391,
+    144,
+    3404,
+    844,
+    698
+   ],
+   "loss_pct_of_2013_tree": 9.974,
+   "hansen_ha": 1211,
+   "peak_year": 2015,
+   "by_year": {
+    "2014": 166,
+    "2015": 283,
+    "2016": 173,
+    "2017": 178,
+    "2018": 95,
+    "2019": 81,
+    "2020": 40,
+    "2021": 53,
+    "2022": 41,
+    "2023": 41,
+    "2024": 121,
+    "2025": 129
+   },
+   "loss_to": {
+    "Tree cover": 305,
+    "Shrub/grass": 312,
+    "Cropland": 15,
+    "Built-up": 393,
+    "Bare/mine": 316,
+    "Water": 60
+   },
+   "disturbed_ha": 1870,
+   "regrown_ha": 434,
+   "lat": 41.1692,
+   "lon": 28.8831
+  },
+  {
+   "district": "Silivri",
+   "tree_2013_ha": 27173,
+   "loss_ha": 1256,
+   "classes_2013": [
+    27173,
+    10243,
+    45176,
+    3356,
+    594,
+    207
+   ],
+   "classes_2026": [
+    33329,
+    9015,
+    38218,
+    4729,
+    1019,
+    440
+   ],
+   "loss_pct_of_2013_tree": 4.621,
+   "hansen_ha": 916,
+   "peak_year": 2021,
+   "by_year": {
+    "2014": 105,
+    "2015": 65,
+    "2016": 39,
+    "2017": 15,
+    "2018": 54,
+    "2019": 116,
+    "2020": 178,
+    "2021": 189,
+    "2022": 125,
+    "2023": 97,
+    "2024": 171,
+    "2025": 103
+   },
+   "loss_to": {
+    "Tree cover": 467,
+    "Shrub/grass": 484,
+    "Cropland": 134,
+    "Built-up": 18,
+    "Bare/mine": 148,
+    "Water": 5
+   },
+   "disturbed_ha": 1678,
+   "regrown_ha": 376,
+   "lat": 41.1992,
+   "lon": 28.1963
+  },
+  {
+   "district": "Çatalca",
+   "tree_2013_ha": 76072,
+   "loss_ha": 1086,
+   "classes_2013": [
+    76072,
+    12184,
+    21794,
+    1246,
+    670,
+    1491
+   ],
+   "classes_2026": [
+    83432,
+    12034,
+    13579,
+    2219,
+    682,
+    1551
+   ],
+   "loss_pct_of_2013_tree": 1.427,
+   "hansen_ha": 2134,
+   "peak_year": 2021,
+   "by_year": {
+    "2014": 129,
+    "2015": 58,
+    "2016": 56,
+    "2017": 76,
+    "2018": 81,
+    "2019": 38,
+    "2020": 57,
+    "2021": 151,
+    "2022": 140,
+    "2023": 130,
+    "2024": 49,
+    "2025": 120
+   },
+   "loss_to": {
+    "Tree cover": 505,
+    "Shrub/grass": 269,
+    "Cropland": 131,
+    "Built-up": 29,
+    "Bare/mine": 143,
+    "Water": 8
+   },
+   "disturbed_ha": 2424,
+   "regrown_ha": 1143,
+   "lat": 41.3225,
+   "lon": 28.414
+  },
+  {
+   "district": "Çekmeköy",
+   "tree_2013_ha": 11114,
+   "loss_ha": 625,
+   "classes_2013": [
+    11114,
+    1674,
+    178,
+    1626,
+    263,
+    358
+   ],
+   "classes_2026": [
+    11563,
+    782,
+    153,
+    2192,
+    124,
+    400
+   ],
+   "loss_pct_of_2013_tree": 5.626,
+   "hansen_ha": 1201,
+   "peak_year": 2014,
+   "by_year": {
+    "2014": 114,
+    "2015": 53,
+    "2016": 75,
+    "2017": 100,
+    "2018": 16,
+    "2019": 36,
+    "2020": 14,
+    "2021": 18,
+    "2022": 30,
+    "2023": 42,
+    "2024": 64,
+    "2025": 64
+   },
+   "loss_to": {
+    "Tree cover": 257,
+    "Shrub/grass": 148,
+    "Cropland": 21,
+    "Built-up": 159,
+    "Bare/mine": 36,
+    "Water": 4
+   },
+   "disturbed_ha": 1314,
+   "regrown_ha": 610,
+   "lat": 41.0722,
+   "lon": 29.2957
+  },
+  {
+   "district": "Beykoz",
+   "tree_2013_ha": 25015,
+   "loss_ha": 622,
+   "classes_2013": [
+    25015,
+    3323,
+    483,
+    1964,
+    149,
+    176
+   ],
+   "classes_2026": [
+    26690,
+    1808,
+    204,
+    2142,
+    108,
+    156
+   ],
+   "loss_pct_of_2013_tree": 2.485,
+   "hansen_ha": 1423,
+   "peak_year": 2025,
+   "by_year": {
+    "2014": 83,
+    "2015": 42,
+    "2016": 32,
+    "2017": 21,
+    "2018": 33,
+    "2019": 21,
+    "2020": 56,
+    "2021": 42,
+    "2022": 58,
+    "2023": 72,
+    "2024": 50,
+    "2025": 111
+   },
+   "loss_to": {
+    "Tree cover": 281,
+    "Shrub/grass": 182,
+    "Cropland": 13,
+    "Built-up": 110,
+    "Bare/mine": 35,
+    "Water": 1
+   },
+   "disturbed_ha": 1532,
+   "regrown_ha": 830,
+   "lat": 41.1379,
+   "lon": 29.222
+  },
+  {
+   "district": "Sarıyer",
+   "tree_2013_ha": 12794,
+   "loss_ha": 536,
+   "classes_2013": [
+    12794,
+    1500,
+    172,
+    2662,
+    272,
+    119
+   ],
+   "classes_2026": [
+    13460,
+    882,
+    51,
+    2868,
+    153,
+    106
+   ],
+   "loss_pct_of_2013_tree": 4.189,
+   "hansen_ha": 905,
+   "peak_year": 2014,
+   "by_year": {
+    "2014": 129,
+    "2015": 76,
+    "2016": 41,
+    "2017": 29,
+    "2018": 9,
+    "2019": 13,
+    "2020": 27,
+    "2021": 18,
+    "2022": 32,
+    "2023": 60,
+    "2024": 52,
+    "2025": 50
+   },
+   "loss_to": {
+    "Tree cover": 204,
+    "Shrub/grass": 127,
+    "Cropland": 7,
+    "Built-up": 133,
+    "Bare/mine": 51,
+    "Water": 14
+   },
+   "disturbed_ha": 905,
+   "regrown_ha": 343,
+   "lat": 41.1728,
+   "lon": 29.0097
+  },
+  {
+   "district": "Pendik",
+   "tree_2013_ha": 8532,
+   "loss_ha": 467,
+   "classes_2013": [
+    8532,
+    3413,
+    1534,
+    4192,
+    392,
+    907
+   ],
+   "classes_2026": [
+    9658,
+    2811,
+    281,
+    5057,
+    143,
+    1025
+   ],
+   "loss_pct_of_2013_tree": 5.471,
+   "hansen_ha": 1024,
+   "peak_year": 2016,
+   "by_year": {
+    "2014": 9,
+    "2015": 22,
+    "2016": 110,
+    "2017": 57,
+    "2018": 34,
+    "2019": 26,
+    "2020": 23,
+    "2021": 66,
+    "2022": 26,
+    "2023": 36,
+    "2024": 29,
+    "2025": 29
+   },
+   "loss_to": {
+    "Tree cover": 210,
+    "Shrub/grass": 191,
+    "Cropland": 10,
+    "Built-up": 53,
+    "Bare/mine": 2,
+    "Water": 2
+   },
+   "disturbed_ha": 1146,
+   "regrown_ha": 645,
+   "lat": 40.9561,
+   "lon": 29.3539
+  },
+  {
+   "district": "Sultangazi",
+   "tree_2013_ha": 1027,
+   "loss_ha": 146,
+   "classes_2013": [
+    1027,
+    474,
+    73,
+    1789,
+    158,
+    137
+   ],
+   "classes_2026": [
+    1165,
+    282,
+    10,
+    1883,
+    151,
+    166
+   ],
+   "loss_pct_of_2013_tree": 14.264,
+   "hansen_ha": 167,
+   "peak_year": 2024,
+   "by_year": {
+    "2014": 4,
+    "2015": 2,
+    "2016": 2,
+    "2017": 13,
+    "2018": 1,
+    "2019": 4,
+    "2020": 4,
+    "2021": 10,
+    "2022": 17,
+    "2023": 35,
+    "2024": 39,
+    "2025": 16
+   },
+   "loss_to": {
+    "Tree cover": 50,
+    "Shrub/grass": 47,
+    "Cropland": 1,
+    "Built-up": 35,
+    "Bare/mine": 13,
+    "Water": 0
+   },
+   "disturbed_ha": 228,
+   "regrown_ha": 81,
+   "lat": 41.1205,
+   "lon": 28.8751
+  },
+  {
+   "district": "Tuzla",
+   "tree_2013_ha": 2770,
+   "loss_ha": 136,
+   "classes_2013": [
+    2770,
+    3078,
+    2561,
+    3531,
+    404,
+    135
+   ],
+   "classes_2026": [
+    3363,
+    3364,
+    522,
+    4605,
+    435,
+    190
+   ],
+   "loss_pct_of_2013_tree": 4.894,
+   "hansen_ha": 131,
+   "peak_year": 2018,
+   "by_year": {
+    "2014": 3,
+    "2015": 7,
+    "2016": 17,
+    "2017": 18,
+    "2018": 48,
+    "2019": 7,
+    "2020": 2,
+    "2021": 3,
+    "2022": 4,
+    "2023": 4,
+    "2024": 7,
+    "2025": 18
+   },
+   "loss_to": {
+    "Tree cover": 48,
+    "Shrub/grass": 51,
+    "Cropland": 1,
+    "Built-up": 25,
+    "Bare/mine": 9,
+    "Water": 1
+   },
+   "disturbed_ha": 227,
+   "regrown_ha": 86,
+   "lat": 40.8932,
+   "lon": 29.372
+  },
+  {
+   "district": "Sancaktepe",
+   "tree_2013_ha": 2196,
+   "loss_ha": 103,
+   "classes_2013": [
+    2196,
+    1132,
+    533,
+    2342,
+    69,
+    224
+   ],
+   "classes_2026": [
+    2538,
+    645,
+    115,
+    2866,
+    65,
+    265
+   ],
+   "loss_pct_of_2013_tree": 4.688,
+   "hansen_ha": 231,
+   "peak_year": 2024,
+   "by_year": {
+    "2014": 0,
+    "2015": 3,
+    "2016": 6,
+    "2017": 3,
+    "2018": 1,
+    "2019": 1,
+    "2020": 5,
+    "2021": 5,
+    "2022": 13,
+    "2023": 9,
+    "2024": 38,
+    "2025": 18
+   },
+   "loss_to": {
+    "Tree cover": 44,
+    "Shrub/grass": 29,
+    "Cropland": 1,
+    "Built-up": 15,
+    "Bare/mine": 14,
+    "Water": 1
+   },
+   "disturbed_ha": 262,
+   "regrown_ha": 138,
+   "lat": 40.9995,
+   "lon": 29.2254
+  },
+  {
+   "district": "Başakşehir",
+   "tree_2013_ha": 1087,
+   "loss_ha": 95,
+   "classes_2013": [
+    1087,
+    3548,
+    2281,
+    3054,
+    437,
+    212
+   ],
+   "classes_2026": [
+    2538,
+    2029,
+    713,
+    4789,
+    349,
+    201
+   ],
+   "loss_pct_of_2013_tree": 8.739,
+   "hansen_ha": 25,
+   "peak_year": 2014,
+   "by_year": {
+    "2014": 38,
+    "2015": 16,
+    "2016": 3,
+    "2017": 8,
+    "2018": 3,
+    "2019": 5,
+    "2020": 3,
+    "2021": 5,
+    "2022": 3,
+    "2023": 1,
+    "2024": 2,
+    "2025": 8
+   },
+   "loss_to": {
+    "Tree cover": 22,
+    "Shrub/grass": 34,
+    "Cropland": 2,
+    "Built-up": 36,
+    "Bare/mine": 2,
+    "Water": 0
+   },
+   "disturbed_ha": 122,
+   "regrown_ha": 22,
+   "lat": 41.1026,
+   "lon": 28.7729
+  },
+  {
+   "district": "Büyükçekmece",
+   "tree_2013_ha": 1068,
+   "loss_ha": 90,
+   "classes_2013": [
+    1068,
+    2538,
+    7060,
+    3087,
+    161,
+    2261
+   ],
+   "classes_2026": [
+    2508,
+    2270,
+    4641,
+    4518,
+    87,
+    2160
+   ],
+   "loss_pct_of_2013_tree": 8.432,
+   "hansen_ha": 1,
+   "peak_year": 2014,
+   "by_year": {
+    "2014": 23,
+    "2015": 8,
+    "2016": 7,
+    "2017": 5,
+    "2018": 2,
+    "2019": 5,
+    "2020": 3,
+    "2021": 5,
+    "2022": 8,
+    "2023": 14,
+    "2024": 4,
+    "2025": 6
+   },
+   "loss_to": {
+    "Tree cover": 18,
+    "Shrub/grass": 37,
+    "Cropland": 22,
+    "Built-up": 12,
+    "Bare/mine": 0,
+    "Water": 0
+   },
+   "disturbed_ha": 125,
+   "regrown_ha": 24,
+   "lat": 41.0571,
+   "lon": 28.5582
+  },
+  {
+   "district": "Maltepe",
+   "tree_2013_ha": 1575,
+   "loss_ha": 44,
+   "classes_2013": [
+    1575,
+    966,
+    202,
+    2511,
+    52,
+    12
+   ],
+   "classes_2026": [
+    2164,
+    441,
+    19,
+    2631,
+    50,
+    15
+   ],
+   "loss_pct_of_2013_tree": 2.777,
+   "hansen_ha": 68,
+   "peak_year": 2023,
+   "by_year": {
+    "2014": 1,
+    "2015": 0,
+    "2016": 1,
+    "2017": 1,
+    "2018": 2,
+    "2019": 2,
+    "2020": 2,
+    "2021": 1,
+    "2022": 4,
+    "2023": 18,
+    "2024": 12,
+    "2025": 1
+   },
+   "loss_to": {
+    "Tree cover": 9,
+    "Shrub/grass": 5,
+    "Cropland": 0,
+    "Built-up": 18,
+    "Bare/mine": 11,
+    "Water": 0
+   },
+   "disturbed_ha": 115,
+   "regrown_ha": 70,
+   "lat": 40.9441,
+   "lon": 29.1588
+  },
+  {
+   "district": "Ümraniye",
+   "tree_2013_ha": 620,
+   "loss_ha": 29,
+   "classes_2013": [
+    620,
+    197,
+    36,
+    3578,
+    72,
+    0
+   ],
+   "classes_2026": [
+    778,
+    45,
+    0,
+    3663,
+    5,
+    11
+   ],
+   "loss_pct_of_2013_tree": 4.631,
+   "hansen_ha": 28,
+   "peak_year": 2021,
+   "by_year": {
+    "2014": 1,
+    "2015": 2,
+    "2016": 2,
+    "2017": 5,
+    "2018": 0,
+    "2019": 1,
+    "2020": 2,
+    "2021": 7,
+    "2022": 2,
+    "2023": 2,
+    "2024": 1,
+    "2025": 4
+   },
+   "loss_to": {
+    "Tree cover": 21,
+    "Shrub/grass": 2,
+    "Cropland": 0,
+    "Built-up": 6,
+    "Bare/mine": 0,
+    "Water": 0
+   },
+   "disturbed_ha": 60,
+   "regrown_ha": 30,
+   "lat": 41.0271,
+   "lon": 29.1283
+  },
+  {
+   "district": "Avcılar",
+   "tree_2013_ha": 306,
+   "loss_ha": 25,
+   "classes_2013": [
+    306,
+    633,
+    1320,
+    1889,
+    46,
+    926
+   ],
+   "classes_2026": [
+    621,
+    755,
+    568,
+    2148,
+    88,
+    949
+   ],
+   "loss_pct_of_2013_tree": 8.113,
+   "hansen_ha": 8,
+   "peak_year": 2025,
+   "by_year": {
+    "2014": 3,
+    "2015": 2,
+    "2016": 1,
+    "2017": 1,
+    "2018": 0,
+    "2019": 3,
+    "2020": 0,
+    "2021": 0,
+    "2022": 0,
+    "2023": 1,
+    "2024": 3,
+    "2025": 9
+   },
+   "loss_to": {
+    "Tree cover": 6,
+    "Shrub/grass": 6,
+    "Cropland": 6,
+    "Built-up": 1,
+    "Bare/mine": 5,
+    "Water": 0
+   },
+   "disturbed_ha": 46,
+   "regrown_ha": 17,
+   "lat": 41.039,
+   "lon": 28.7175
+  },
+  {
+   "district": "Üsküdar",
+   "tree_2013_ha": 774,
+   "loss_ha": 22,
+   "classes_2013": [
+    774,
+    98,
+    10,
+    2619,
+    27,
+    9
+   ],
+   "classes_2026": [
+    937,
+    14,
+    0,
+    2565,
+    5,
+    17
+   ],
+   "loss_pct_of_2013_tree": 2.777,
+   "hansen_ha": 7,
+   "peak_year": 2017,
+   "by_year": {
+    "2014": 1,
+    "2015": 1,
+    "2016": 2,
+    "2017": 4,
+    "2018": 1,
+    "2019": 0,
+    "2020": 1,
+    "2021": 1,
+    "2022": 4,
+    "2023": 4,
+    "2024": 2,
+    "2025": 0
+   },
+   "loss_to": {
+    "Tree cover": 7,
+    "Shrub/grass": 1,
+    "Cropland": 0,
+    "Built-up": 13,
+    "Bare/mine": 0,
+    "Water": 0
+   },
+   "disturbed_ha": 40,
+   "regrown_ha": 18,
+   "lat": 41.035,
+   "lon": 29.0576
+  },
+  {
+   "district": "Bakırköy",
+   "tree_2013_ha": 426,
+   "loss_ha": 21,
+   "classes_2013": [
+    426,
+    266,
+    202,
+    2020,
+    27,
+    18
+   ],
+   "classes_2026": [
+    491,
+    251,
+    115,
+    2057,
+    21,
+    33
+   ],
+   "loss_pct_of_2013_tree": 4.981,
+   "hansen_ha": 0,
+   "peak_year": 2014,
+   "by_year": {
+    "2014": 12,
+    "2015": 2,
+    "2016": 1,
+    "2017": 2,
+    "2018": 1,
+    "2019": 0,
+    "2020": 1,
+    "2021": 1,
+    "2022": 0,
+    "2023": 1,
+    "2024": 0,
+    "2025": 0
+   },
+   "loss_to": {
+    "Tree cover": 5,
+    "Shrub/grass": 2,
+    "Cropland": 0,
+    "Built-up": 14,
+    "Bare/mine": 0,
+    "Water": 0
+   },
+   "disturbed_ha": 32,
+   "regrown_ha": 8,
+   "lat": 40.9809,
+   "lon": 28.833
+  },
+  {
+   "district": "Esenler",
+   "tree_2013_ha": 162,
+   "loss_ha": 16,
+   "classes_2013": [
+    162,
+    453,
+    177,
+    1020,
+    7,
+    1
+   ],
+   "classes_2026": [
+    456,
+    211,
+    6,
+    1116,
+    30,
+    0
+   ],
+   "loss_pct_of_2013_tree": 9.767,
+   "hansen_ha": 2,
+   "peak_year": 2020,
+   "by_year": {
+    "2015": 0,
+    "2016": 0,
+    "2017": 3,
+    "2019": 1,
+    "2020": 4,
+    "2021": 3,
+    "2022": 1,
+    "2023": 2,
+    "2024": 0,
+    "2025": 0
+   },
+   "loss_to": {
+    "Tree cover": 4,
+    "Shrub/grass": 3,
+    "Cropland": 0,
+    "Built-up": 10,
+    "Bare/mine": 0,
+    "Water": 0
+   },
+   "disturbed_ha": 22,
+   "regrown_ha": 5,
+   "lat": 41.0622,
+   "lon": 28.8699
+  },
+  {
+   "district": "Sultanbeyli",
+   "tree_2013_ha": 663,
+   "loss_ha": 15,
+   "classes_2013": [
+    663,
+    265,
+    98,
+    1850,
+    33,
+    4
+   ],
+   "classes_2026": [
+    668,
+    81,
+    1,
+    2135,
+    10,
+    16
+   ],
+   "loss_pct_of_2013_tree": 2.2,
+   "hansen_ha": 3,
+   "peak_year": 2024,
+   "by_year": {
+    "2015": 0,
+    "2016": 0,
+    "2017": 0,
+    "2018": 2,
+    "2019": 1,
+    "2021": 3,
+    "2022": 1,
+    "2023": 2,
+    "2024": 3,
+    "2025": 1
+   },
+   "loss_to": {
+    "Tree cover": 11,
+    "Shrub/grass": 1,
+    "Cropland": 0,
+    "Built-up": 3,
+    "Bare/mine": 0,
+    "Water": 0
+   },
+   "disturbed_ha": 19,
+   "regrown_ha": 4,
+   "lat": 40.9665,
+   "lon": 29.2714
+  },
+  {
+   "district": "Küçükçekmece",
+   "tree_2013_ha": 308,
+   "loss_ha": 13,
+   "classes_2013": [
+    308,
+    297,
+    261,
+    2809,
+    59,
+    742
+   ],
+   "classes_2026": [
+    573,
+    127,
+    65,
+    2962,
+    1,
+    747
+   ],
+   "loss_pct_of_2013_tree": 4.294,
+   "hansen_ha": 0,
+   "peak_year": 2023,
+   "by_year": {
+    "2014": 1,
+    "2015": 0,
+    "2017": 0,
+    "2018": 1,
+    "2019": 0,
+    "2020": 1,
+    "2021": 1,
+    "2022": 0,
+    "2023": 6,
+    "2024": 1,
+    "2025": 1
+   },
+   "loss_to": {
+    "Tree cover": 4,
+    "Shrub/grass": 1,
+    "Cropland": 0,
+    "Built-up": 8,
+    "Bare/mine": 0,
+    "Water": 0
+   },
+   "disturbed_ha": 17,
+   "regrown_ha": 3,
+   "lat": 41.0214,
+   "lon": 28.7764
+  },
+  {
+   "district": "Beşiktaş",
+   "tree_2013_ha": 530,
+   "loss_ha": 13,
+   "classes_2013": [
+    530,
+    69,
+    2,
+    1170,
+    2,
+    4
+   ],
+   "classes_2026": [
+    689,
+    16,
+    0,
+    1074,
+    1,
+    1
+   ],
+   "loss_pct_of_2013_tree": 2.513,
+   "hansen_ha": 4,
+   "peak_year": 2023,
+   "by_year": {
+    "2014": 0,
+    "2015": 2,
+    "2016": 1,
+    "2017": 0,
+    "2018": 0,
+    "2019": 2,
+    "2020": 1,
+    "2021": 1,
+    "2022": 1,
+    "2023": 3,
+    "2024": 1,
+    "2025": 2
+   },
+   "loss_to": {
+    "Tree cover": 7,
+    "Shrub/grass": 0,
+    "Cropland": 0,
+    "Built-up": 6,
+    "Bare/mine": 0,
+    "Water": 0
+   },
+   "disturbed_ha": 21,
+   "regrown_ha": 7,
+   "lat": 41.0699,
+   "lon": 29.0305
+  },
+  {
+   "district": "Adalar",
+   "tree_2013_ha": 717,
+   "loss_ha": 11,
+   "classes_2013": [
+    717,
+    116,
+    2,
+    212,
+    4,
+    34
+   ],
+   "classes_2026": [
+    843,
+    53,
+    0,
+    170,
+    0,
+    11
+   ],
+   "loss_pct_of_2013_tree": 1.531,
+   "hansen_ha": 17,
+   "peak_year": 2020,
+   "by_year": {
+    "2014": 0,
+    "2015": 1,
+    "2019": 0,
+    "2020": 5,
+    "2021": 0,
+    "2022": 4,
+    "2023": 0,
+    "2024": 0,
+    "2025": 0
+   },
+   "loss_to": {
+    "Tree cover": 1,
+    "Shrub/grass": 9,
+    "Cropland": 0,
+    "Built-up": 0,
+    "Bare/mine": 0,
+    "Water": 0
+   },
+   "disturbed_ha": 21,
+   "regrown_ha": 8,
+   "lat": 40.8765,
+   "lon": 29.0919
+  },
+  {
+   "district": "Fatih",
+   "tree_2013_ha": 97,
+   "loss_ha": 8,
+   "classes_2013": [
+    97,
+    21,
+    0,
+    1446,
+    2,
+    5
+   ],
+   "classes_2026": [
+    68,
+    17,
+    1,
+    1471,
+    0,
+    11
+   ],
+   "loss_pct_of_2013_tree": 8.688,
+   "hansen_ha": 0,
+   "peak_year": 2019,
+   "by_year": {
+    "2014": 1,
+    "2015": 1,
+    "2016": 1,
+    "2017": 1,
+    "2018": 0,
+    "2019": 1,
+    "2020": 1,
+    "2021": 0,
+    "2022": 0,
+    "2023": 0,
+    "2024": 0,
+    "2025": 1
+   },
+   "loss_to": {
+    "Tree cover": 4,
+    "Shrub/grass": 1,
+    "Cropland": 0,
+    "Built-up": 4,
+    "Bare/mine": 0,
+    "Water": 0
+   },
+   "disturbed_ha": 13,
+   "regrown_ha": 2,
+   "lat": 41.0143,
+   "lon": 28.9546
+  },
+  {
+   "district": "Esenyurt",
+   "tree_2013_ha": 74,
+   "loss_ha": 7,
+   "classes_2013": [
+    74,
+    400,
+    242,
+    3394,
+    163,
+    0
+   ],
+   "classes_2026": [
+    150,
+    174,
+    78,
+    3866,
+    5,
+    2
+   ],
+   "loss_pct_of_2013_tree": 10.085,
+   "hansen_ha": 0,
+   "peak_year": 2020,
+   "by_year": {
+    "2014": 1,
+    "2015": 0,
+    "2016": 0,
+    "2017": 1,
+    "2018": 0,
+    "2019": 0,
+    "2020": 2,
+    "2021": 1,
+    "2023": 1,
+    "2025": 1
+   },
+   "loss_to": {
+    "Tree cover": 1,
+    "Shrub/grass": 1,
+    "Cropland": 0,
+    "Built-up": 5,
+    "Bare/mine": 0,
+    "Water": 0
+   },
+   "disturbed_ha": 8,
+   "regrown_ha": 1,
+   "lat": 41.05,
+   "lon": 28.6576
+  },
+  {
+   "district": "Kartal",
+   "tree_2013_ha": 940,
+   "loss_ha": 6,
+   "classes_2013": [
+    940,
+    234,
+    55,
+    2566,
+    15,
+    24
+   ],
+   "classes_2026": [
+    1138,
+    78,
+    8,
+    2543,
+    2,
+    63
+   ],
+   "loss_pct_of_2013_tree": 0.623,
+   "hansen_ha": 71,
+   "peak_year": 2022,
+   "by_year": {
+    "2015": 0,
+    "2016": 1,
+    "2018": 0,
+    "2019": 1,
+    "2021": 0,
+    "2022": 2,
+    "2023": 1,
+    "2024": 0
+   },
+   "loss_to": {
+    "Tree cover": 3,
+    "Shrub/grass": 2,
+    "Cropland": 0,
+    "Built-up": 1,
+    "Bare/mine": 0,
+    "Water": 0
+   },
+   "disturbed_ha": 77,
+   "regrown_ha": 70,
+   "lat": 40.9171,
+   "lon": 29.2051
+  },
+  {
+   "district": "Kağıthane",
+   "tree_2013_ha": 130,
+   "loss_ha": 5,
+   "classes_2013": [
+    130,
+    63,
+    5,
+    1283,
+    5,
+    5
+   ],
+   "classes_2026": [
+    238,
+    7,
+    0,
+    1246,
+    0,
+    0
+   ],
+   "loss_pct_of_2013_tree": 3.542,
+   "hansen_ha": 1,
+   "peak_year": 2017,
+   "by_year": {
+    "2016": 0,
+    "2017": 1,
+    "2018": 0,
+    "2019": 0,
+    "2020": 1,
+    "2021": 1,
+    "2022": 1,
+    "2023": 0,
+    "2025": 0
+   },
+   "loss_to": {
+    "Tree cover": 2,
+    "Shrub/grass": 0,
+    "Cropland": 0,
+    "Built-up": 3,
+    "Bare/mine": 0,
+    "Water": 0
+   },
+   "disturbed_ha": 9,
+   "regrown_ha": 4,
+   "lat": 41.0823,
+   "lon": 28.9848
+  },
+  {
+   "district": "Beylikdüzü",
+   "tree_2013_ha": 229,
+   "loss_ha": 5,
+   "classes_2013": [
+    229,
+    776,
+    600,
+    2114,
+    58,
+    16
+   ],
+   "classes_2026": [
+    382,
+    488,
+    83,
+    2811,
+    2,
+    32
+   ],
+   "loss_pct_of_2013_tree": 2.202,
+   "hansen_ha": 0,
+   "peak_year": 2014,
+   "by_year": {
+    "2014": 2,
+    "2015": 0,
+    "2016": 1,
+    "2017": 0,
+    "2020": 0,
+    "2021": 0,
+    "2022": 1,
+    "2023": 0
+   },
+   "loss_to": {
+    "Tree cover": 1,
+    "Shrub/grass": 1,
+    "Cropland": 1,
+    "Built-up": 3,
+    "Bare/mine": 0,
+    "Water": 0
+   },
+   "disturbed_ha": 7,
+   "regrown_ha": 0,
+   "lat": 40.987,
+   "lon": 28.6448
+  },
+  {
+   "district": "Zeytinburnu",
+   "tree_2013_ha": 94,
+   "loss_ha": 2,
+   "classes_2013": [
+    94,
+    36,
+    3,
+    991,
+    0,
+    5
+   ],
+   "classes_2026": [
+    101,
+    30,
+    0,
+    976,
+    1,
+    22
+   ],
+   "loss_pct_of_2013_tree": 1.815,
+   "hansen_ha": 0,
+   "peak_year": 2019,
+   "by_year": {
+    "2014": 0,
+    "2015": 0,
+    "2018": 0,
+    "2019": 0,
+    "2021": 0,
+    "2025": 0
+   },
+   "loss_to": {
+    "Tree cover": 0,
+    "Shrub/grass": 0,
+    "Cropland": 0,
+    "Built-up": 1,
+    "Bare/mine": 0,
+    "Water": 0
+   },
+   "disturbed_ha": 3,
+   "regrown_ha": 0,
+   "lat": 41.0033,
+   "lon": 28.9072
+  },
+  {
+   "district": "Bayrampaşa",
+   "tree_2013_ha": 40,
+   "loss_ha": 2,
+   "classes_2013": [
+    40,
+    22,
+    2,
+    889,
+    1,
+    0
+   ],
+   "classes_2026": [
+    47,
+    4,
+    0,
+    904,
+    0,
+    0
+   ],
+   "loss_pct_of_2013_tree": 4.222,
+   "hansen_ha": 0,
+   "peak_year": 2017,
+   "by_year": {
+    "2016": 0,
+    "2017": 0,
+    "2019": 0,
+    "2020": 0,
+    "2021": 0,
+    "2023": 0
+   },
+   "loss_to": {
+    "Tree cover": 1,
+    "Shrub/grass": 0,
+    "Cropland": 0,
+    "Built-up": 1,
+    "Bare/mine": 0,
+    "Water": 0
+   },
+   "disturbed_ha": 3,
+   "regrown_ha": 1,
+   "lat": 41.0476,
+   "lon": 28.8997
+  },
+  {
+   "district": "Ataşehir",
+   "tree_2013_ha": 75,
+   "loss_ha": 1,
+   "classes_2013": [
+    75,
+    79,
+    28,
+    2320,
+    34,
+    2
+   ],
+   "classes_2026": [
+    169,
+    21,
+    2,
+    2304,
+    4,
+    39
+   ],
+   "loss_pct_of_2013_tree": 1.799,
+   "hansen_ha": 0,
+   "peak_year": 2014,
+   "by_year": {
+    "2014": 1,
+    "2015": 0,
+    "2019": 0,
+    "2020": 0
+   },
+   "loss_to": {
+    "Tree cover": 0,
+    "Shrub/grass": 0,
+    "Cropland": 0,
+    "Built-up": 1,
+    "Bare/mine": 0,
+    "Water": 0
+   },
+   "disturbed_ha": 1,
+   "regrown_ha": 0,
+   "lat": 40.9855,
+   "lon": 29.1444
+  },
+  {
+   "district": "Bağcılar",
+   "tree_2013_ha": 22,
+   "loss_ha": 1,
+   "classes_2013": [
+    22,
+    56,
+    29,
+    2112,
+    16,
+    0
+   ],
+   "classes_2026": [
+    35,
+    27,
+    3,
+    2168,
+    1,
+    0
+   ],
+   "loss_pct_of_2013_tree": 6.122,
+   "hansen_ha": 0,
+   "peak_year": 2018,
+   "by_year": {
+    "2018": 1,
+    "2019": 0,
+    "2025": 0
+   },
+   "loss_to": {
+    "Tree cover": 1,
+    "Shrub/grass": 0,
+    "Cropland": 0,
+    "Built-up": 1,
+    "Bare/mine": 0,
+    "Water": 0
+   },
+   "disturbed_ha": 1,
+   "regrown_ha": 0,
+   "lat": 41.0446,
+   "lon": 28.834
+  },
+  {
+   "district": "Bahçelievler",
+   "tree_2013_ha": 43,
+   "loss_ha": 1,
+   "classes_2013": [
+    43,
+    28,
+    6,
+    1570,
+    5,
+    0
+   ],
+   "classes_2026": [
+    51,
+    5,
+    1,
+    1590,
+    4,
+    1
+   ],
+   "loss_pct_of_2013_tree": 2.697,
+   "hansen_ha": 0,
+   "peak_year": 2014,
+   "by_year": {
+    "2014": 1,
+    "2018": 0,
+    "2019": 0
+   },
+   "loss_to": {
+    "Tree cover": 0,
+    "Shrub/grass": 1,
+    "Cropland": 0,
+    "Built-up": 1,
+    "Bare/mine": 0,
+    "Water": 0
+   },
+   "disturbed_ha": 1,
+   "regrown_ha": 0,
+   "lat": 41.0116,
+   "lon": 28.8374
+  },
+  {
+   "district": "Kadıköy",
+   "tree_2013_ha": 148,
+   "loss_ha": 0,
+   "classes_2013": [
+    148,
+    28,
+    10,
+    2265,
+    1,
+    13
+   ],
+   "classes_2026": [
+    168,
+    22,
+    0,
+    2275,
+    0,
+    6
+   ],
+   "loss_pct_of_2013_tree": 0.0,
+   "hansen_ha": 0,
+   "peak_year": null,
+   "by_year": {},
+   "loss_to": {
+    "Tree cover": 0,
+    "Shrub/grass": 0,
+    "Cropland": 0,
+    "Built-up": 0,
+    "Bare/mine": 0,
+    "Water": 0
+   },
+   "disturbed_ha": 1,
+   "regrown_ha": 1,
+   "lat": 40.981,
+   "lon": 29.0648
+  },
+  {
+   "district": "Beyoğlu",
+   "tree_2013_ha": 37,
+   "loss_ha": 0,
+   "classes_2013": [
+    37,
+    14,
+    3,
+    824,
+    0,
+    5
+   ],
+   "classes_2026": [
+    58,
+    4,
+    0,
+    815,
+    0,
+    5
+   ],
+   "loss_pct_of_2013_tree": 0.0,
+   "hansen_ha": 0,
+   "peak_year": null,
+   "by_year": {},
+   "loss_to": {
+    "Tree cover": 0,
+    "Shrub/grass": 0,
+    "Cropland": 0,
+    "Built-up": 0,
+    "Bare/mine": 0,
+    "Water": 0
+   },
+   "disturbed_ha": 0,
+   "regrown_ha": 0,
+   "lat": 41.0438,
+   "lon": 28.9615
+  },
+  {
+   "district": "Güngören",
+   "tree_2013_ha": 16,
+   "loss_ha": 0,
+   "classes_2013": [
+    16,
+    7,
+    2,
+    680,
+    4,
+    0
+   ],
+   "classes_2026": [
+    15,
+    3,
+    0,
+    690,
+    0,
+    0
+   ],
+   "loss_pct_of_2013_tree": 0.0,
+   "hansen_ha": 0,
+   "peak_year": null,
+   "by_year": {},
+   "loss_to": {
+    "Tree cover": 0,
+    "Shrub/grass": 0,
+    "Cropland": 0,
+    "Built-up": 0,
+    "Bare/mine": 0,
+    "Water": 0
+   },
+   "disturbed_ha": 0,
+   "regrown_ha": 0,
+   "lat": 41.0199,
+   "lon": 28.875
+  },
+  {
+   "district": "Gaziosmanpaşa",
+   "tree_2013_ha": 15,
+   "loss_ha": 0,
+   "classes_2013": [
+    15,
+    14,
+    1,
+    1135,
+    5,
+    0
+   ],
+   "classes_2026": [
+    41,
+    4,
+    0,
+    1126,
+    0,
+    0
+   ],
+   "loss_pct_of_2013_tree": 0.0,
+   "hansen_ha": 0,
+   "peak_year": null,
+   "by_year": {},
+   "loss_to": {
+    "Tree cover": 0,
+    "Shrub/grass": 0,
+    "Cropland": 0,
+    "Built-up": 0,
+    "Bare/mine": 0,
+    "Water": 0
+   },
+   "disturbed_ha": 0,
+   "regrown_ha": 0,
+   "lat": 41.0733,
+   "lon": 28.9007
+  },
+  {
+   "district": "Şişli",
+   "tree_2013_ha": 91,
+   "loss_ha": 0,
+   "classes_2013": [
+    91,
+    14,
+    0,
+    965,
+    0,
+    1
+   ],
+   "classes_2026": [
+    137,
+    1,
+    0,
+    932,
+    0,
+    0
+   ],
+   "loss_pct_of_2013_tree": 0.0,
+   "hansen_ha": 0,
+   "peak_year": null,
+   "by_year": {},
+   "loss_to": {
+    "Tree cover": 0,
+    "Shrub/grass": 0,
+    "Cropland": 0,
+    "Built-up": 0,
+    "Bare/mine": 0,
+    "Water": 0
+   },
+   "disturbed_ha": 0,
+   "regrown_ha": 0,
+   "lat": 41.0604,
+   "lon": 28.9843
+  }
+ ]
+}
