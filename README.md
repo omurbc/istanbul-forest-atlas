@@ -53,3 +53,70 @@ There is a second difficulty. In a satellite image, a stand that was cut and wil
 </p>
 <p align="center"><sub>The airport site in the same model, summer 2016. Orange trees are the loss of that year. The years 2014 to 2017 account for almost half of the loss (49%).</sub></p>
 
+## How it works
+
+For each summer, the clearest Landsat 8 and 9 scenes are merged into one picture of the province. A random forest and a small convolutional network then label every pixel as tree cover, shrub and grass, cropland, built-up, bare land and mines, or water. Their maps decide where trees stood in 2013.
+
+The loss itself is read from the Normalized Burn Ratio (NBR), an infrared index that drops when a canopy disappears. Each pixel is compared with undisturbed forest in the same summer, so that a dry year or a hazy scene does not look like a clearing. A pixel gets a year of loss when its index falls out of the range of that forest for two summers in a row and is still outside it in 2026. [docs/method.md](docs/method.md) gives the complete rule with all thresholds, and the versions that were tried and dropped.
+
+The finished map was tested on 250 random points. Two vision-language models looked at satellite pictures of each point from eight summers without knowing what the map says there. [docs/accuracy.md](docs/accuracy.md) has the outcome, including what the map misses.
+
+**A walkthrough.** Deniz (a fictional reporter) is writing about Arnavutköy, the district of the new airport, and opens GeoChatBot.
+
+1. Deniz types "How much forest did Arnavutköy lose in 2015?" A small classifier in the browser reads the question as `loss_amount`, the list of place names finds the district, and the map data give the number: 1,331 ha, against a yearly average of 335 ha. The map moves to Arnavutköy and shows the pixels of 2015.
+2. "And in 2019?" keeps the district and changes the year: 239 ha.
+3. "What stands there now?" asks for something else, the land cover of 2026 on the 4,023 ha lost since 2014. The largest parts are shrub and grass (1,506 ha) and built-up land (1,436 ha).
+4. "Was it burnt?" gets no yes or no. GeoChatBot replies that the map cannot tell a fire from cutting, and lists what the map does know about the district.
+
+<p align="center">
+  <img src="assets/screens/geochatbot.jpg" width="880" alt="Analysis page: on the left GeoChatBot answers that Arnavutköy permanently lost 1,331 ha of tree cover in 2015, with a chart by year; on the right the map shows the loss of 2015 in orange around the airport site; below, the yearly loss of the province as piles of logs.">
+</p>
+<p align="center"><sub>The first question on the <a href="https://istanbul-tree-cover.vercel.app/analiz">analysis page</a>. The four answers above are the ones the live site gave on 31 December 2026.</sub></p>
+
+## Architecture
+
+**Golden rule: every figure is counted from the maps by code. The language side of GeoChatBot only decides what to count.**
+
+```mermaid
+flowchart TB
+    subgraph P["Python, run once"]
+        LS["Landsat 8/9<br/>summers 2013 to 2026"] --> CO["14 summer composites<br/>30 m, clouds masked"]
+        WC["ESA WorldCover 2021<br/>labels"] --> CL["Random forest and CNN"]
+        CO --> CL
+        CL --> LC["Land cover<br/>of every summer"]
+        CO --> NB["NBR relative to<br/>undisturbed forest"]
+        LC --> RU["Loss rule"]
+        NB --> RU
+        RU --> LM["Loss map<br/>one year per lost pixel"]
+        LM --> CH["Checks<br/>250 random points, Hansen GFC"]
+        LM --> FI["Map files<br/>rasters, outlines, tables"]
+    end
+    subgraph B["JavaScript, in the browser"]
+        FI --> SI["Atlas<br/>map, charts, 3D scenes"]
+        QU["Question<br/>typed, spoken or a click"] --> IN["Intent classifier,<br/>place names, years"]
+        IN --> TO["Tool that counts"]
+        FI --> TO
+        TO --> AN["Answer<br/>sentence, chart, map view"]
+    end
+```
+
+The life of one pixel between 2013 and 2026:
+
+```mermaid
+stateDiagram-v2
+    [*] --> Forest: tree cover in 2013 for both classifiers
+    [*] --> LeftOut: other land, or fewer than 11 clear summers
+    Forest --> Low: NBR below the range of undisturbed forest
+    Low --> Forest: back in range one summer later
+    Low --> Disturbed: low for two summers, fall of at least 0.10
+    Disturbed --> Lost: low in 2026 and in at least 75% of the summers since
+    Disturbed --> Regrown: tree cover again in 2026
+    Disturbed --> Unclear: neither of the two
+    Forest --> Kept: still forest in 2026
+    Lost --> [*]: year = first low summer
+    Regrown --> [*]
+    Unclear --> [*]
+    Kept --> [*]
+    LeftOut --> [*]
+```
+
