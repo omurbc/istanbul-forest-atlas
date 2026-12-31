@@ -120,3 +120,55 @@ stateDiagram-v2
     LeftOut --> [*]
 ```
 
+## Results
+
+| Measure | Result |
+|---|---|
+| Permanent loss | 12,358 ha from 2014 to 2025, or 4.5% of what stood in 2013 (274,454 ha) |
+| Years | 49% of it from 2014 to 2017, with the peak in 2015 (2,079 ha). From 2018 on, 582 to 1,000 ha a year |
+| Places | Arnavutköy lost 4,023 ha, 21.5% of its tree cover. The largest patch is Istanbul Airport with 3,019 ha, 24% of all loss. Within 500 m of the Northern Marmara Motorway 1,760 ha are gone, 18% of what stood there |
+| Loss map, random check | 74 of 90 loss points confirmed (82 ± 8%). Corrected for the losses it misses, the area is 19,100 ± 5,600 ha |
+| Land-cover maps, test blocks | The CNN agrees with WorldCover 2021 on 96.0% of 1,040,102 held-out pixels, the random forest on 93.4% |
+| Hansen Global Forest Change | 76% of the lost pixels lie on or next to a Hansen loss. Where both maps have a loss, 72% carry the same year and 93% differ by one year at most |
+| GeoChatBot, blind test | 74 of 76 single questions and 51 of 60 follow-up questions read correctly by the version frozen for the test. Some rules were changed afterwards |
+
+<p align="center">
+  <img src="assets/screens/loss-map.jpg" width="880" alt="Loss map of the province in the atlas: remaining forest in green, lost pixels from yellow (2014) to dark red (2025). The airport is the largest patch.">
+</p>
+<p align="center"><sub>Every lost pixel in the color of its year. The large orange patch near the Black Sea is the airport, the thin line east and west of it the motorway.</sub></p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/screens/loss-by-year-dark.jpg">
+    <img src="assets/screens/loss-by-year-light.jpg" width="880" alt="Permanent loss per year in hectares, drawn as piles of logs: 2014 1,138; 2015 2,079; 2016 1,754; 2017 1,127; 2018 582; 2019 711; 2020 709; 2021 787; 2022 682; 2023 822; 2024 967; 2025 1,000.">
+  </picture>
+</p>
+<p align="center"><sub>Permanent loss per year in hectares. One log stands for 100 ha.</sub></p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/screens/districts-dark.jpg">
+    <img src="assets/screens/districts-light.jpg" width="880" alt="The province cut into its 39 districts, each raised by its loss: Arnavutköy 4,023 ha stands far above Şile 1,523, Eyüpsultan 1,401, Silivri 1,256 and Çatalca 1,086 ha.">
+  </picture>
+</p>
+<p align="center"><sub>The 39 districts as blocks. The height of a block is the area it lost.</sub></p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/screens/lost-land-2026-dark.jpg">
+    <img src="assets/screens/lost-land-2026-light.jpg" width="880" alt="Lost land in summer 2026, one satellite picture per class with its share: 31% shrub and grass, 29% thinned forest, 21% built-up, 13% bare land and mines, 4% cropland, 1% water.">
+  </picture>
+</p>
+<p align="center"><sub>What the lost land was in summer 2026, with a real example for each class. "Thinned forest" means small or narrow clearings that the class map still draws as tree cover.</sub></p>
+
+## What was built, and how to check it
+
+| Deliverable | How to verify |
+|---|---|
+| Loss map, 30 m, with the year of loss | Open [`results/maps/lossyear_cnn.tif`](results/maps/lossyear_cnn.tif) in a GIS: 137,311 pixels carry a year, and at 0.09 ha each they make 12,358 ha |
+| Land-cover maps of 14 summers | `results/maps/cnn_2013.tif` to `cnn_2026.tif`, accuracy per class in [`results/tables/t2_accuracy.md`](results/tables/t2_accuracy.md) |
+| Accuracy check on 250 random points | Coordinates and every reading are in [`results/reference/accuracy_sample`](results/reference/accuracy_sample), so any point can be looked up in other satellite images |
+| GeoChatBot | Ask the four questions of the walkthrough on the [analysis page](https://istanbul-tree-cover.vercel.app/analiz). Test questions and outcomes are in [`results/chatbot`](results/chatbot) |
+| The analysis in one notebook | [Open it in Colab](https://colab.research.google.com/github/omurbc/istanbul-forest-atlas/blob/main/istanbul_forest_atlas.ipynb) and choose *Run all*. It needs no uploads and takes about 25 minutes on a T4 GPU |
+| The atlas | [istanbul-tree-cover.vercel.app](https://istanbul-tree-cover.vercel.app), source in [`site/`](site) |
+
