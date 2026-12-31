@@ -19,7 +19,6 @@ A map of the tree cover that Istanbul lost between 2014 and 2025 and had not reg
 
 <p align="center">
   <a href="https://istanbul-tree-cover.vercel.app">Live atlas</a> ·
-  <a href="https://colab.research.google.com/github/omurbc/istanbul-forest-atlas/blob/main/istanbul_forest_atlas.ipynb">Notebook in Colab</a> ·
   <a href="docs/method.md">Method</a> ·
   <a href="docs/accuracy.md">Accuracy</a>
 </p>
@@ -169,7 +168,7 @@ stateDiagram-v2
 | Land-cover maps of 14 summers | `results/maps/cnn_2013.tif` to `cnn_2026.tif`, accuracy per class in [`results/tables/t2_accuracy.md`](results/tables/t2_accuracy.md) |
 | Accuracy check on 250 random points | Coordinates and every reading are in [`results/reference/accuracy_sample`](results/reference/accuracy_sample), so any point can be looked up in other satellite images |
 | GeoChatBot | Ask the four questions of the walkthrough on the [analysis page](https://istanbul-tree-cover.vercel.app/analiz). Test questions and outcomes are in [`results/chatbot`](results/chatbot) |
-| The analysis in one notebook | [Open it in Colab](https://colab.research.google.com/github/omurbc/istanbul-forest-atlas/blob/main/istanbul_forest_atlas.ipynb) and choose *Run all*. It needs no uploads and takes about 25 minutes on a T4 GPU |
+| The analysis in one notebook | [istanbul_forest_atlas.ipynb](istanbul_forest_atlas.ipynb), stored with its outputs. It needs no uploads and takes about 25 minutes on a T4 GPU |
 | The atlas | [istanbul-tree-cover.vercel.app](https://istanbul-tree-cover.vercel.app), source in [`site/`](site) |
 
 ## Tech stack
