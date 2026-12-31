@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en" class="cut">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<title>Istanbul Forest Atlas, 2013 to 2026</title>
+<meta name="description" content="Where and when Istanbul lost tree cover, mapped for every summer from 2013 to 2026 with Landsat and a convolutional neural network. A GeoChatBot answers questions in English and Turkish.">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:title" content="Istanbul Forest Atlas, 2013 to 2026">
+<meta property="og:description" content="Year-by-year tree-cover loss from Landsat and a neural network, compared with Hansen Global Forest Change. Questions in English and Turkish.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://istanbul-tree-cover.vercel.app/og.jpg">
+<meta property="og:image:width" content="2400">
+<meta property="og:image:height" content="1260">
+<meta property="og:url" content="https://istanbul-tree-cover.vercel.app/">
+<link rel="canonical" href="https://istanbul-tree-cover.vercel.app/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg?v=93" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=93">
+<script>
+/* day or night is settled before the first paint */
+(function (r) {
+  var t = null;
+  try { t = localStorage.getItem("theme"); } catch (e) { /* private window */ }
+  r.dataset.theme = t === "day" || t === "night" ? t : matchMedia("(prefers-color-scheme: dark)").matches ? "night" : "day";
+  /* touch screens: the bars of the browser come and go while the page scrolls, and some browsers change every unit of height with them.
+     --vh keeps the height with the bars; it changes when the screen turns, or once if the page began without them */
+  var w = 0, h = 0, set = function () {
+    var a = r.clientWidth, b = r.clientHeight;
+    if (a !== w || (b < h && b > .75 * h)) { w = a; h = b; r.style.setProperty("--vh", "min(" + b / 100 + "px, 1svh)"); }
+  };
+  if (matchMedia("(pointer: coarse)").matches) { set(); addEventListener("resize", set); }
+})(document.documentElement);
+</script>
+<style>/* nothing moves until the stylesheets are in (styled() in core.js) */ .cut, .cut *, .cut *::before, .cut *::after { transition: none !important; }</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="assets/base.css?v=93" rel="stylesheet">
+<link href="assets/site.css?v=93" rel="stylesheet">
+<link href="assets/blocks.css?v=93" rel="stylesheet">
+<link href="assets/evidence.css?v=93" rel="stylesheet">
+<link href="assets/cover.css?v=93" rel="stylesheet">
+<script src="assets/core.js?v=93" defer></script>
+<script src="assets/sight.js?v=93" defer></script>
+<script src="assets/bot.js?v=93" defer></script>
+<script src="assets/dots.js?v=93" defer></script>
+<script src="assets/logs.js?v=93" defer></script>
+<script src="assets/blocks.js?v=93" defer></script>
+<script src="assets/evidence.js?v=93" defer></script>
+<script src="assets/cover.js?v=93" defer></script>
+<script src="assets/pages.js?v=93" defer></script>
+<script src="assets/demo.js?v=93" defer></script>
+<script src="assets/forest.js?v=93" defer></script>
+<script src="assets/airport.js?v=93" defer></script>
+<script src="assets/hero.js?v=93" defer></script>
+<script src="assets/site.js?v=93" defer></script>
+</head>
+<body id="top">
+<a class="skip" href="#bulgular" data-t="skip"></a>
+<header class="bar" id="bar">
+  <a class="brand" href="#top"><img src="assets/logo.webp?v=93" width="40" height="40" alt=""><span data-t="brand"></span></a>
+  <button type="button" class="menu" id="menu" aria-expanded="false" aria-controls="nav"></button>
+  <div class="drop">
+    <nav id="nav" data-ta="nav">
+      <a href="#bulgular" data-t="n_find"></a><a href="#yontem" data-t="n_method"></a><a href="#veriler" data-t="n_data"></a><a href="#hakkinda" data-t="n_about"></a>
+    </nav>
+    <div class="switch"><button type="button" id="theme"></button><button type="button" id="lang"></button></div>
+  </div>
+  <a class="btn go" href="analiz.html" data-t="go"></a>
+</header>
+<main>
+<section class="hero" id="hero" aria-labelledby="title">
+  <div class="scene" id="scene" data-stage="0">
+    <canvas class="gl" aria-hidden="true"></canvas>
+    <div class="still"><img id="h-img" width="2800" height="1470" alt=""><canvas id="h-loss" aria-hidden="true"></canvas></div>
+    <div class="tags" id="tags" aria-hidden="true"></div>
+    <div class="cap" id="cap0">
+      <h1 id="title" data-t="title"></h1>
+      <p id="lead"></p>
+      <p class="h-acts"><a class="btn" href="analiz.html" data-t="go"></a><a class="link" href="#bulgular" data-t="n_find"></a></p>
+    </div>
+    <div class="cap" id="cap1"></div>
+    <div class="cap" id="cap2"></div>
+    <div class="cap" id="cap3"></div>
+    <div class="cap" id="cap4"></div>
+    <div class="h-side" id="side"><p class="now num" id="now"></p><button type="button" class="quiet" id="spin" hidden></button><p class="one" id="one" data-t="wait"></p></div>
+    <div class="melt" aria-hidden="true"></div>
+  </div>
+</section>
+<section class="bot" id="geochatbot" aria-labelledby="bot-h">
+  <div class="dm" id="demo" data-stage="0">
+    <div class="dm-side">
+      <h2 id="bot-h" data-t="bot"></h2>
+      <p class="dm-q num" id="dm-q"></p>
+      <p class="dm-n num" id="dm-n" aria-hidden="true"><span id="dm-fig"></span><small id="dm-ha"></small></p>
+      <p class="dm-a num" id="dm-a"></p>
+      <div class="dm-yard" id="dm-yard"><ul id="dm-cls"></ul><p id="dm-unit"></p></div>
+      <form class="ask" id="ask" action="analiz.html">
+        <label class="sr" for="q" data-t="ask"></label>
+        <input id="q" name="q" type="text" maxlength="200" autocomplete="off" autocapitalize="sentences" enterkeyhint="send" required>
+        <input type="hidden" name="alan" id="dm-area" disabled>
+        <button class="send" data-ta="send"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5.5M6 11l6-6 6 6"/></svg></button>
+      </form>
+    </div>
+    <div class="dm-map" id="dm-map"><canvas aria-hidden="true"></canvas><button type="button" class="dm-play" id="dm-play" hidden></button><a class="btn" id="dm-go" href="analiz.html" hidden></a></div>
+    <canvas class="dm-fly" id="dm-fly" aria-hidden="true"></canvas>
+    <p class="sr" id="dm-live" role="status"></p>
+  </div>
+</section>
+<section class="part find" id="bulgular" aria-labelledby="bulgular-h">
+  <h2 id="bulgular-h" data-t="n_find"></h2>
+  <div class="keys" id="keys"></div>
+  <div class="body">
+  <article class="w-years">
+    <div class="tx"><h3 data-t="y_h"></h3><p id="y-p"></p></div>
+    <p class="y-one num" id="y-one"></p>
+    <div id="f-years"></div>
+  </article>
+  <article class="w-places">
+    <div class="tx"><h3 data-t="p_h"></h3><p id="p-p"></p><ul class="rows p-list" id="p-list"></ul></div>
+    <div class="fig"><div class="p-pics" id="p-pics"></div><div class="p-foot" id="p-foot"></div></div>
+  </article>
+  <article class="w-districts">
+    <div class="tx"><h3 data-t="d_h"></h3><p id="d-p"></p></div>
+    <div class="bk" id="f-districts"></div>
+  </article>
+  <article class="w-cover">
+    <div class="tx"><h3 data-t="c_h"></h3></div>
+    <div id="f-cover"></div>
+  </article>
+  </div>
+</section>
+<section class="part method" id="yontem" aria-labelledby="yontem-h">
+  <h2 id="yontem-h" data-t="n_method"></h2>
+  <div class="body">
+  <article class="w-frames">
+    <div class="tx"><h3 data-t="m1_h"></h3><p id="m1-p"></p></div>
+    <div class="frames" id="f-frames"></div>
+  </article>
+  <article class="w-classes">
+    <div class="tx"><h3 data-t="m2_h"></h3></div>
+    <div id="f-classes"></div>
+  </article>
+  <article class="w-rule">
+    <div class="tx"><h3 data-t="m3_h"></h3><p id="m3-p"></p></div>
+    <div id="f-rule"></div>
+  </article>
+  <article class="w-check">
+    <h3 data-t="m4_h"></h3>
+    <div id="f-check"></div>
+  </article>
+  </div>
+</section>
+<section class="part data" id="veriler" aria-labelledby="veriler-h">
+  <h2 id="veriler-h" data-t="n_data"></h2>
+  <div class="body">
+    <p class="intro" id="data-p"></p>
+    <table class="sets" id="data-table"></table>
+  </div>
+</section>
+<section class="part about" id="hakkinda" aria-labelledby="hakkinda-h">
+  <h2 id="hakkinda-h" data-t="n_about"></h2>
+  <div class="body">
+    <article><h3 data-t="a1_h"></h3><p id="a-project"></p></article>
+    <article><h3 data-t="a2_h"></h3><div id="a-bot"></div></article>
+    <article><h3 data-t="a3_h"></h3><p id="a-limits"></p></article>
+  </div>
+</section>
+</main>
+<footer class="foot-band"><canvas class="f-forest" id="forest" aria-hidden="true"></canvas>
+  <div class="f-in">
+    <p class="f-name"><b data-t="brand"></b><span data-t="school"></span><span>Ömür Altunbey, 2026</span></p>
+    <p class="f-credit" id="credits"></p>
+    <a class="f-top" href="#top" data-t="top"></a>
+  </div>
+</footer>
+<div class="tip" id="tip" role="tooltip" hidden></div>
+<noscript><p class="noscript">The map needs JavaScript. / Harita için JavaScript gerekiyor.</p></noscript>
+</body>
+</html>

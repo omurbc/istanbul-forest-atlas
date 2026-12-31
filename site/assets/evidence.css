@@ -1,0 +1,109 @@
+/* Two pictures of the method section (evidence.js). Tokens come from base.css. Corners: small pictures 6, enlarged ones 8 in a frame of 14. */
+.ev { --leaf: #dfeee3; --leaf-2: #7fae8d; position: relative; }
+[data-theme="night"] .ev { --leaf: #17301f; --leaf-2: #467256; }
+.ev button { display: block; }
+.ev i { display: block; }
+
+/* the enlarged picture */
+.ev-pop { position: absolute; z-index: 5; top: 0; left: 0; border-radius: 12px; box-shadow: 0 0 0 1px var(--line), 0 14px 32px -12px rgba(8, 24, 15, .38); opacity: 0; visibility: hidden; pointer-events: none; transition: opacity 120ms, visibility 0s 120ms; }
+.ev-pop.ev-in { opacity: 1; visibility: visible; transition: opacity 140ms, transform 240ms var(--ease-out), visibility 0s; }
+.ev-pop.ev-in:not([aria-hidden]) { pointer-events: auto; }
+.ev-card { width: max-content; padding: 4px; border-radius: 12px; background: var(--page); }
+.ev-old { position: absolute; top: 0; left: 0; }
+.ev-new { position: relative; animation: ev-blend 200ms ease; }
+@keyframes ev-blend { from { opacity: 0; } }
+.ev-pic { position: relative; border-radius: 8px; background-color: var(--raised); }
+.ev-pic::before { content: ""; position: absolute; inset: 0; border-radius: inherit; box-shadow: inset 0 0 0 1px var(--outline); }
+/* the pixel itself */
+.ev-pic::after, .er-chip i::after { content: ""; position: absolute; left: 50%; top: 50%; width: 12px; height: 12px; margin: -6px; border: 1.5px solid #fff; border-radius: 2px; box-shadow: 0 0 3px rgba(0, 0, 0, .75), inset 0 0 2px rgba(0, 0, 0, .55); }
+.ev-one .ev-pic { width: 196px; height: 196px; }
+.ev-two { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.ev-two .ev-pic { width: 168px; aspect-ratio: 1; }
+.ev-two figcaption { padding: 4px 4px 0; font-size: 13px; line-height: 18px; color: var(--ink-2); }
+.ev-cap { padding: 6px 4px 2px; font-size: 14px; line-height: 20px; color: var(--ink-2); }
+.ev-cap b { margin-right: 8px; font-weight: 600; color: var(--ink); }
+.ev-cap em { display: block; font-style: normal; color: var(--ink); }
+.ev-one + .ev-cap b { display: block; }
+
+/* ------------------------------------------------ when is a loss permanent */
+.er-plot { position: relative; height: 380px; }
+.er-back { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.er-back path { fill: none; }
+.er-back .er-band { fill: var(--leaf); }
+.er-limit { stroke: var(--leaf-2); stroke-width: 1.5; }
+.er-strings { stroke: var(--line); stroke-width: 1; }
+.er-line { stroke: var(--ink-3); stroke-width: 2; }
+.er-fall { stroke: var(--c); stroke-width: 3; }
+.er-chip { position: absolute; width: var(--s); height: var(--s); margin: calc(var(--s) / -2); border-radius: 4px; cursor: default; }
+.er-chip i { position: relative; width: 100%; height: 100%; border-radius: 4px; background-color: var(--raised-2); box-shadow: 0 0 0 1px var(--outline), 0 1px 3px rgba(8, 24, 15, .22); }
+.er-chip i::after { width: var(--k); height: var(--k); margin: calc(var(--k) / -2); border-width: 1px; }
+.er-chip.er-hit i { box-shadow: 0 0 0 3px var(--c); }
+.er-chip.er-dot { width: 7px; height: 7px; margin: -3.5px; pointer-events: none; }
+.er-chip.er-dot i { border-radius: 50%; background: var(--ink-3) !important; box-shadow: none; }
+.er-chip.er-dot i::after { display: none; }
+.er-years span { position: absolute; bottom: 0; transform: translateX(-50%); font-size: 14px; line-height: 20px; color: var(--ink-3); }
+.er-years .er-hit { color: var(--ink); font-weight: 600; }
+.er-name, .er-lost, .er-stay, .er-here { position: absolute; white-space: nowrap; pointer-events: none; }
+.er-name { transform: translateY(-50%); font-size: 17px; line-height: 24px; font-weight: 500; color: var(--accent); }
+.er-lost { transform: translateY(-50%); font-size: 20px; line-height: 28px; font-weight: 600; letter-spacing: -.015em; color: color-mix(in oklab, var(--c) 70%, var(--ink)); }
+.er-stay { transform: translateY(-50%); font-size: 20px; line-height: 28px; font-weight: 600; letter-spacing: -.015em; }
+.er-here { transform: translate(-50%, -50%); font-size: 16px; line-height: 24px; color: var(--ink-2); }
+/* entrance: along the line, once; the line reaches every place just before its picture (steps of 1/13, as --d) */
+.er-thread { clip-path: inset(-10% 100% -10% -10%); }
+.er-chip i, .er-lost, .er-stay, .er-here { opacity: 0; }
+.er-chip i { transform: scale(.88); }
+.er-go .er-thread { clip-path: none; animation: er-run 1400ms linear; }
+@keyframes er-run { from { clip-path: inset(-10% 100% -10% -10%); } 16% { clip-path: inset(-10% 84.6% -10% -10%); } 31% { clip-path: inset(-10% 76.9% -10% -10%); } 92% { clip-path: inset(-10% 0 -10% -10%); } to { clip-path: inset(-10%); } }
+.er-go .er-chip i { opacity: 1; transform: none; transition: opacity 260ms var(--d), transform 420ms var(--d) var(--ease-out); }
+.er-go .er-lost { opacity: 1; transition: opacity 320ms 560ms; }
+.er-go .er-here { opacity: 1; transition: opacity 320ms 900ms; }
+.er-go .er-stay { opacity: 1; transition: opacity 320ms 1400ms; }
+.er-done .er-chip i { transition: none; }
+
+/* ------------------------------------------------------ how good is the map */
+.ew-top { display: flex; align-items: flex-end; justify-content: space-between; gap: 8px 32px; margin-bottom: 12px; }
+.ew-line { min-height: 44px; display: flex; align-items: center; color: var(--ink-2); font-size: 17px; line-height: 26px; }
+.ew-switch { flex: none; display: flex; margin-right: -12px; }
+.ew-switch button { position: relative; min-width: 44px; min-height: 44px; padding: 0 12px; color: var(--ink-3); font-size: 16px; line-height: 20px; font-weight: 500; transition: color 140ms; }
+.ew-switch button::after { content: ""; position: absolute; left: 12px; right: 12px; bottom: 8px; height: 2px; background: currentColor; opacity: 0; transition: opacity 140ms; }
+.ew-switch button[aria-pressed="true"] { color: var(--ink); }
+.ew-switch button[aria-pressed="true"]::after { opacity: 1; }
+.ew-grid { position: relative; display: grid; grid-template-columns: repeat(15, minmax(0, 1fr)); gap: 6px; }
+.ew-grid[data-cols="10"] { grid-template-columns: repeat(10, minmax(0, 1fr)); }
+.ew-grid[data-cols="6"] { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 4px; }
+.ew-c { position: relative; aspect-ratio: 1; border-radius: 4px; background: var(--raised); }
+.ew-c i { position: absolute; inset: 0; border-radius: 4px; opacity: 0; transition: opacity 500ms; }
+.ew-ready .ew-c i { opacity: 1; }
+.ew-ready .ew-c .ew-now { opacity: 0; transition: opacity 640ms var(--d) cubic-bezier(.4, 0, .3, 1); }
+.ew-ready .ew-c.ew-today .ew-now { opacity: 1; }
+.ew-fast .ew-c .ew-now { transition-duration: 280ms; }
+.ew-c::after { content: ""; position: absolute; z-index: 1; inset: 0; border-radius: 4px; box-shadow: inset 0 0 0 1px var(--outline); }
+/* not confirmed: a veil in the colour of the page, and a fine outline */
+.ew-no::after { transition: background-color 500ms, box-shadow 500ms; }
+.ew-judged .ew-no::after { background: color-mix(in srgb, var(--page) 64%, transparent); box-shadow: inset 0 0 0 1px var(--ink-3); }
+.ew-c.ev-on::after, .ew-c:focus-visible::after { box-shadow: inset 0 0 0 2px var(--page), 0 0 0 2px var(--ink); }
+.ew-c:focus-visible { outline: none; }
+.ew-rest { margin-top: 8px; text-align: right; font-size: 14px; line-height: 20px; color: var(--ink-2); opacity: 0; transition: opacity 400ms; }
+.ew-judged .ew-rest { opacity: 1; }
+/* pictures not reachable: the curve with plain points and the count stay */
+.ev-plain .er-chip i { width: 11px; height: 11px; margin: calc(var(--s) / 2 - 5.5px); border-radius: 50%; background: var(--ink-3); box-shadow: none; }
+.ev-plain .er-chip.er-hit i { background: var(--c); }
+.ev-plain .er-chip i::after { display: none; }
+.ev-plain .ew-c { background: var(--accent); }
+.ev-plain .ew-c.ew-no { background: none; }
+.ev-pop .tool { min-height: 44px; margin: 0 4px; }
+
+@media (hover: hover) and (pointer: fine) { .ew-switch button:hover { color: var(--ink); } }
+@media (max-width: 640px) {
+  .er-chip::before { content: ""; position: absolute; inset: -6px -4px; }
+  .er-years span { font-size: 13px; line-height: 20px; }
+  .er-name { font-size: 15px; line-height: 20px; }
+  .er-lost { font-size: 17px; line-height: 24px; }
+  .er-stay { font-size: 17px; line-height: 24px; }
+  .er-here { transform: translate(-100%, -50%); font-size: 14px; line-height: 20px; }
+  .ew-top { flex-direction: column; align-items: flex-start; gap: 0; margin-bottom: 8px; }
+  .ew-line { font-size: 16px; line-height: 24px; }
+  .ew-switch { margin: 0 -12px; }
+  .ev-two .ev-pic { width: min(200px, (100vw - 2 * var(--m) - 18px) / 2); }
+}
+@media (prefers-reduced-motion: reduce) { .ev *, .ev *::after { transition-delay: 0s !important; } .er-chip i { transform: none; } }

@@ -1,0 +1,36 @@
+/* Loss by district as a model of the province (blocks.js). The picture reaches into the margins of the page, so that no shadow is cut */
+.bk { position: relative; height: min(31.2vw + 86px, 580px, max(320px, 100 * var(--vh, 1svh) - 168px)); }
+.bk-view { position: absolute; inset: 0 calc(-1 * var(--m)); cursor: grab; touch-action: pan-y pinch-zoom; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
+.bk-view:focus-visible { outline-offset: -2px; border-radius: 12px; }
+.bk[data-turn] .bk-view { cursor: grabbing !important; }
+.bk-gl { width: 100%; height: 100%; display: block; opacity: 0; transition: opacity 500ms var(--ease-out); }
+.bk[data-ready] .bk-gl { opacity: 1; }
+/* a label on a pin: paper of the colour of the page */
+.bk-tag { position: absolute; top: 0; left: 0; padding: 0 8px; border-radius: 4px; background: var(--page); color: var(--ink); font-size: 14px; line-height: 20px; white-space: nowrap; pointer-events: none; opacity: 0; transition: opacity 160ms; }
+.bk-tag.on { opacity: 1; }
+.bk-tag.act { z-index: 1; }
+.bk-tag[data-side="l"] { text-align: right; }
+.bk-tag b { display: block; font-weight: 600; }
+.bk-tag em { display: none; font-style: normal; transition: opacity 160ms; }
+.bk-tag em:not(:empty)::before { content: ", "; }
+.bk-tag.act em { display: inline; }
+@starting-style { .bk-tag.act em { opacity: 0; } }
+.bk-tag i { position: absolute; z-index: -1; top: 0; left: 0; width: 2px; background: var(--ink); box-shadow: 0 0 0 1px var(--page); }
+.bk[data-by="touch"] .bk-tag.act { pointer-events: auto; }
+.bk[data-by="touch"] .bk-tag.act b { text-decoration: underline; text-decoration-color: var(--line-2); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.bk[data-by="touch"] .bk-tag.act:active b { text-decoration-color: currentColor; }
+/* list of the districts, for fingers only: some blocks are smaller than a fingertip */
+.bk-pick { display: none; position: absolute; top: 100%; left: 0; align-items: center; color: var(--ink); }
+.bk-pick select { appearance: none; -webkit-appearance: none; field-sizing: content; min-height: 44px; margin: 0; padding: 0 24px 0 0; border: 0; border-radius: 4px; background: none; color: inherit; font: 500 16px/20px var(--face); cursor: pointer; }
+.bk-pick option { background: var(--page); color: var(--ink); }
+.bk-pick svg { margin-left: -20px; color: var(--ink-3); pointer-events: none; }
+.bk[data-flat] { margin-bottom: 44px; } .bk[data-flat] .bk-pick { display: flex; }
+@media (any-pointer: coarse) { .bk { margin-bottom: 44px; } .bk-pick { display: flex; } }
+/* without WebGL */
+.bk-flat { position: relative; height: 100%; max-width: 100%; aspect-ratio: 168 / 88.2; margin: 0 auto; container-type: inline-size; }
+.bk-flat svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.bk-flat .land { fill: #8d9a7c; } .bk-cut { fill: #7a3f1a; stroke: var(--page); stroke-width: .5; cursor: pointer; }
+.bk-flat span { position: absolute; transform: translate(-50%, -50%); color: #fff; font-size: 14px; line-height: 20px; text-align: center; white-space: nowrap; pointer-events: none; text-shadow: 0 0 3px rgba(6, 14, 10, .9), 0 0 8px rgba(6, 14, 10, .7), 0 1px 2px rgba(6, 14, 10, .8); }
+.bk-flat b { display: block; font-weight: 600; }
+[data-theme="night"] .bk-flat image { filter: brightness(.7); }
+@media (max-width: 560px) { .bk { height: calc(46vw + 96px); } .bk-tag.act em { display: block; } .bk-tag em:not(:empty)::before { content: none; } .bk-flat { height: auto; top: 50%; transform: translateY(-50%); } .bk-flat span:nth-of-type(n+3) { display: none; } }

@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en" class="cut">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<title>GeoChatBot, tree loss in Istanbul</title>
+<meta name="description" content="Ask about tree loss in Istanbul from 2013 to 2026, or choose an area on the map and get it analysed. English and Turkish.">
+<meta name="theme-color" content="#e6ebe8">
+<meta property="og:title" content="GeoChatBot, tree loss in Istanbul">
+<meta property="og:description" content="Questions and area analysis on a map of tree loss in Istanbul, 2013 to 2026.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://istanbul-tree-cover.vercel.app/og.jpg">
+<meta property="og:image:width" content="2400">
+<meta property="og:image:height" content="1260">
+<meta property="og:url" content="https://istanbul-tree-cover.vercel.app/analiz">
+<link rel="canonical" href="https://istanbul-tree-cover.vercel.app/analiz">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg?v=93" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=93">
+<script>
+/* day or night is settled before the first paint */
+(function (r) {
+  var t = null;
+  try { t = localStorage.getItem("theme"); } catch (e) { /* private window */ }
+  r.dataset.theme = t === "day" || t === "night" ? t : matchMedia("(prefers-color-scheme: dark)").matches ? "night" : "day";
+})(document.documentElement);
+</script>
+<style>/* nothing moves until the stylesheets are in (styled() in core.js) */ .cut, .cut *, .cut *::before, .cut *::after { transition: none !important; }</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.css" rel="stylesheet">
+<link href="assets/analiz.css?v=93" rel="stylesheet">
+<script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js" defer></script>
+<script src="assets/core.js?v=93" defer></script>
+<script src="assets/sight.js?v=93" defer></script>
+<script src="assets/bot.js?v=93" defer></script>
+<script src="assets/voice.js?v=93" defer></script>
+<script src="assets/logs.js?v=93" defer></script>
+<script src="assets/ear.js?v=93" defer></script>
+<script src="assets/analiz.js?v=93" defer></script>
+</head>
+<body>
+<a class="skip" href="#q" data-t="skip"></a>
+<main id="main">
+  <section class="panel" id="panel" aria-labelledby="bot-h">
+    <header class="head">
+      <div class="h-row">
+        <a class="home" href="/" data-ta="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 5.5L8 12l6.5 6.5"/></svg><span data-t="home"></span></a>
+        <div class="words"><button type="button" id="theme"></button><button type="button" id="lang"></button></div>
+      </div>
+      <h1 id="bot-h" data-t="bot"></h1>
+    </header>
+    <div class="sheet" id="sheet">
+      <div class="grab" id="grab"><i></i><button type="button" class="tool" id="sheet-x" data-t="tomap"></button></div>
+      <div class="thread" id="thread" role="log" aria-live="polite" tabindex="0" data-ta="thread"></div>
+    </div>
+    <form class="ask" id="ask">
+      <label class="sr" for="q" data-t="ask"></label>
+      <input id="q" name="q" type="text" maxlength="200" autocomplete="off" autocapitalize="sentences" spellcheck="false" enterkeyhint="send">
+      <button type="button" class="mic" id="mic" data-ta="chat" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3.8" width="6" height="10.4" rx="3"/><path d="M5.8 11.6a6.2 6.2 0 0 0 12.4 0M12 17.8v2.6"/></svg><svg class="stop" viewBox="0 0 24 24" aria-hidden="true"><rect x="7.6" y="7.6" width="8.8" height="8.8" rx="2"/></svg></button>
+      <button class="send" data-ta="send"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 18.5V6M6.5 11.2L12 5.7l5.5 5.5"/></svg></button>
+      <p class="voice" aria-hidden="true"><span class="level" id="level"><i></i><i></i><i></i><i></i><i></i></span><span id="state"></span></p>
+      <p class="sr" id="heard" role="status"></p>
+    </form>
+  </section>
+
+  <section class="plate" data-ta="n_map">
+    <div class="tabs">
+      <div class="layers" id="layers" role="group" data-ta="layers">
+        <button type="button" data-layer="loss" data-t="l_loss"></button><button type="button" data-layer="hansen" data-t="l_hansen"></button><button type="button" data-layer="landcover" data-t="l_landcover"></button><button type="button" data-layer="imagery" data-t="l_imagery"></button>
+      </div>
+      <button type="button" class="tool area" id="area"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="1.5" stroke-dasharray="3.4 2.8"/></svg><span></span></button>
+    </div>
+    <div class="view" id="view">
+      <div id="map" role="region" data-ta="n_map"></div>
+      <div class="frame" id="frame" aria-hidden="true"></div>
+      <div class="field" id="field" tabindex="0" role="application" data-ta="pick" aria-describedby="field-hint" hidden><div class="band" id="band" hidden></div><p class="hint" id="field-hint"></p></div>
+      <div class="size" id="size" hidden><span class="num"></span><button type="button" data-ta="unframe"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10M17 7L7 17"/></svg></button></div>
+      <div class="zoom" role="group" data-ta="zoom">
+        <button type="button" id="z-in" data-ta="zin"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 12h12M12 6v12"/></svg></button>
+        <button type="button" id="z-out" data-ta="zout"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 12h12"/></svg></button>
+        <button type="button" id="z-all" data-ta="zall"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9.5V5h4.5M14.5 5H19v4.5M19 14.5V19h-4.5M9.5 19H5v-4.5"/></svg></button>
+      </div>
+    </div>
+    <div class="margin">
+      <span id="scale"></span><span class="source" id="source"></span>
+      <span class="credit"><a href="https://openfreemap.org">OpenFreeMap</a> <a href="https://openmaptiles.org">© OpenMapTiles</a> <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap</a></span>
+    </div>
+  </section>
+
+  <section class="timeline" data-ta="summers">
+    <div class="tl-top">
+      <div class="stat" id="stat"></div>
+      <button type="button" class="tool" id="cmp"></button>
+      <button type="button" class="tool" id="play"></button>
+    </div>
+    <div class="years">
+      <div class="ruler" id="ruler" role="group" data-ta="summers"></div>
+      <p class="key" id="key"></p>
+    </div>
+  </section>
+
+  <aside class="sight" id="sight"></aside>
+</main>
+<div class="tip" id="tip" role="tooltip" hidden></div>
+<noscript><p class="noscript">The map needs JavaScript. / Harita için JavaScript gerekiyor.</p></noscript>
+</body>
+</html>
